@@ -1,0 +1,78 @@
+{"Image": "103_benign.png", "Ground Truth": "103_benign.png", "Description": "One medium oval-shaped regular tumor at the center in the breast ultrasound image."}
+{"Image": "106_normal.png", "Ground Truth": "106_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "107_normal.png", "Ground Truth": "107_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "108_normal.png", "Ground Truth": "108_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "111_malignant.png", "Ground Truth": "111_malignant.png", "Description": "Two medium square-shaped malignant tumors at the center, left in the breast ultrasound image."}
+{"Image": "120_benign.png", "Ground Truth": "120_benign.png", "Description": "One small circle-shaped benign tumor at the top left in the breast ultrasound image."}
+{"Image": "120_normal.png", "Ground Truth": "120_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "121_benign.png", "Ground Truth": "121_benign.png", "Description": "One small circle-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "121_malignant.png", "Ground Truth": "121_malignant.png", "Description": "One small square-shaped irregular tumor at the top right in the breast ultrasound image."}
+{"Image": "121_normal.png", "Ground Truth": "121_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "124_normal.png", "Ground Truth": "124_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "126_normal.png", "Ground Truth": "126_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "132_benign.png", "Ground Truth": "132_benign.png", "Description": "One small circle-shaped benign tumor at the top right in the breast ultrasound image."}
+{"Image": "132_malignant.png", "Ground Truth": "132_malignant.png", "Description": "One large square-shaped irregular tumor at the center in the breast ultrasound image."}
+{"Image": "132_normal.png", "Ground Truth": "132_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "133_malignant.png", "Ground Truth": "133_malignant.png", "Description": "One large circle-shaped malignant tumor at the center in the breast ultrasound image."}
+{"Image": "137_benign.png", "Ground Truth": "137_benign.png", "Description": "One small square-shaped regular tumor at the left in the breast ultrasound image."}
+{"Image": "143_benign.png", "Ground Truth": "143_benign.png", "Description": "One small circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "145_benign.png", "Ground Truth": "145_benign.png", "Description": "Two small circle-shaped regular tumors at the right, right in the breast ultrasound image."}
+{"Image": "148_benign.png", "Ground Truth": "148_benign.png", "Description": "One small oval-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "151_malignant.png", "Ground Truth": "151_malignant.png", "Description": "One medium square-shaped irregular tumor at the right in the breast ultrasound image."}
+{"Image": "158_benign.png", "Ground Truth": "158_benign.png", "Description": "One medium oval-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "158_malignant.png", "Ground Truth": "158_malignant.png", "Description": "One medium square-shaped malignant tumor at the center in the breast ultrasound image."}
+{"Image": "161_malignant.png", "Ground Truth": "161_malignant.png", "Description": "One medium circle-shaped irregular tumor at the top right in the breast ultrasound image."}
+{"Image": "172_benign.png", "Ground Truth": "172_benign.png", "Description": "One small circle-shaped benign tumor at the top left in the breast ultrasound image."}
+{"Image": "174_benign.png", "Ground Truth": "174_benign.png", "Description": "Two medium oval-shaped regular tumors at the top, center in the breast ultrasound image."}
+{"Image": "184_malignant.png", "Ground Truth": "184_malignant.png", "Description": "One medium triangle-shaped malignant tumor at the top in the breast ultrasound image."}
+{"Image": "18_benign.png", "Ground Truth": "18_benign.png", "Description": "Two medium circle-shaped regular tumors at the top right, top right in the breast ultrasound image."}
+{"Image": "192_malignant.png", "Ground Truth": "192_malignant.png", "Description": "One small circle-shaped malignant tumor at the top right in the breast ultrasound image."}
+{"Image": "193_malignant.png", "Ground Truth": "193_malignant.png", "Description": "One small circle-shaped irregular tumor at the top in the breast ultrasound image."}
+{"Image": "19_malignant.png", "Ground Truth": "19_malignant.png", "Description": "Three medium circle-shaped malignant tumors at the center, top right, right in the breast ultrasound image."}
+{"Image": "1_benign.png", "Ground Truth": "1_benign.png", "Description": "One small circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "205_benign.png", "Ground Truth": "205_benign.png", "Description": "One medium square-shaped benign tumor at the center in the breast ultrasound image."}
+{"Image": "206_malignant.png", "Ground Truth": "206_malignant.png", "Description": "One large square-shaped malignant tumor at the center in the breast ultrasound image."}
+{"Image": "222_benign.png", "Ground Truth": "222_benign.png", "Description": "One small square-shaped benign tumor at the center in the breast ultrasound image."}
+{"Image": "229_benign.png", "Ground Truth": "229_benign.png", "Description": "One small circle-shaped regular tumor at the center in the breast ultrasound image."}
+{"Image": "236_benign.png", "Ground Truth": "236_benign.png", "Description": "One large square-shaped benign tumor at the center in the breast ultrasound image."}
+{"Image": "24_malignant.png", "Ground Truth": "24_malignant.png", "Description": "One medium circle-shaped malignant tumor at the center in the breast ultrasound image."}
+{"Image": "256_benign.png", "Ground Truth": "256_benign.png", "Description": "One medium square-shaped regular tumor at the center in the breast ultrasound image."}
+{"Image": "258_benign.png", "Ground Truth": "258_benign.png", "Description": "One small star-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "25_benign.png", "Ground Truth": "25_benign.png", "Description": "Two small circle-shaped benign tumors at the top, top right in the breast ultrasound image."}
+{"Image": "266_benign.png", "Ground Truth": "266_benign.png", "Description": "One small diamond-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "268_benign.png", "Ground Truth": "268_benign.png", "Description": "Two medium star-shaped regular tumors at the top right, top right in the breast ultrasound image."}
+{"Image": "275_benign.png", "Ground Truth": "275_benign.png", "Description": "One small square-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "276_benign.png", "Ground Truth": "276_benign.png", "Description": "One medium circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "28_malignant.png", "Ground Truth": "28_malignant.png", "Description": "Two small circle-shaped malignant tumors at the top right, top right in the breast ultrasound image."}
+{"Image": "296_benign.png", "Ground Truth": "296_benign.png", "Description": "One medium diamond-shaped regular tumor at the top right in the breast ultrasound image."}
+{"Image": "2_normal.png", "Ground Truth": "2_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "312_benign.png", "Ground Truth": "312_benign.png", "Description": "One medium oval-shaped benign tumor at the top left in the breast ultrasound image."}
+{"Image": "31_normal.png", "Ground Truth": "31_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "348_benign.png", "Ground Truth": "348_benign.png", "Description": "One small circle-shaped regular tumor at the right in the breast ultrasound image."}
+{"Image": "34_malignant.png", "Ground Truth": "34_malignant.png", "Description": "One small circle-shaped irregular tumor at the top in the breast ultrasound image."}
+{"Image": "355_benign.png", "Ground Truth": "355_benign.png", "Description": "One medium oval-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "367_benign.png", "Ground Truth": "367_benign.png", "Description": "One medium square-shaped regular tumor at the center in the breast ultrasound image."}
+{"Image": "36_normal.png", "Ground Truth": "36_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "372_benign.png", "Ground Truth": "372_benign.png", "Description": "One small circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "37_benign.png", "Ground Truth": "37_benign.png", "Description": "One small heart-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "386_benign.png", "Ground Truth": "386_benign.png", "Description": "One small circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "390_benign.png", "Ground Truth": "390_benign.png", "Description": "One small circle-shaped regular tumor at the top right in the breast ultrasound image."}
+{"Image": "3_malignant.png", "Ground Truth": "3_malignant.png", "Description": "One small circle-shaped irregular tumor at the left in the breast ultrasound image."}
+{"Image": "405_benign.png", "Ground Truth": "405_benign.png", "Description": "One large circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "422_benign.png", "Ground Truth": "422_benign.png", "Description": "One medium square-shaped regular tumor at the right in the breast ultrasound image."}
+{"Image": "425_benign.png", "Ground Truth": "425_benign.png", "Description": "One small circle-shaped benign tumor at the top right in the breast ultrasound image."}
+{"Image": "437_benign.png", "Ground Truth": "437_benign.png", "Description": "One small square-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "43_normal.png", "Ground Truth": "43_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "45_malignant.png", "Ground Truth": "45_malignant.png", "Description": "One medium circle-shaped malignant tumor at the bottom in the breast ultrasound image."}
+{"Image": "56_benign.png", "Ground Truth": "56_benign.png", "Description": "One small circle-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "58_benign.png", "Ground Truth": "58_benign.png", "Description": "One small circle-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "59_malignant.png", "Ground Truth": "59_malignant.png", "Description": "One medium circle-shaped malignant tumor at the center in the breast ultrasound image."}
+{"Image": "78_benign.png", "Ground Truth": "78_benign.png", "Description": "One small square-shaped regular tumor at the top in the breast ultrasound image."}
+{"Image": "78_normal.png", "Ground Truth": "78_normal.png", "Description": "No tumor in the breast ultrasound image."}
+{"Image": "79_benign.png", "Ground Truth": "79_benign.png", "Description": "One small circle-shaped benign tumor at the top in the breast ultrasound image."}
+{"Image": "7_benign.png", "Ground Truth": "7_benign.png", "Description": "One small circle-shaped benign tumor at the top right in the breast ultrasound image."}
+{"Image": "82_malignant.png", "Ground Truth": "82_malignant.png", "Description": "One medium a rectangle-shaped irregular tumor at the center in the breast ultrasound image."}
+{"Image": "83_malignant.png", "Ground Truth": "83_malignant.png", "Description": "One small circle-shaped irregular tumor at the center in the breast ultrasound image."}
+{"Image": "85_malignant.png", "Ground Truth": "85_malignant.png", "Description": "One medium circle-shaped malignant tumor at the right in the breast ultrasound image."}
+{"Image": "89_benign.png", "Ground Truth": "89_benign.png", "Description": "One small circle-shaped regular tumor at the top left in the breast ultrasound image."}
+{"Image": "97_benign.png", "Ground Truth": "97_benign.png", "Description": "One medium square-shaped regular tumor at the right in the breast ultrasound image."}

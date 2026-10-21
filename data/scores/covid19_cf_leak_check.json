@@ -1,0 +1,44 @@
+{
+ "orig": {
+  "distinct": 269,
+  "mi_tercile": {
+   "mi_bits": 0.8417,
+   "mi_over_H": 0.5311,
+   "null_mean": 0.0517,
+   "null_p95": 0.0567,
+   "p_perm": 0.005
+  },
+  "ridge": {
+   "r2": 0.7446,
+   "r2_shuffled_mean": -0.0012
+  }
+ },
+ "null": {
+  "distinct": 1,
+  "mi_tercile": {
+   "mi_bits": 0.0,
+   "mi_over_H": 0.0,
+   "null_mean": 0.0,
+   "null_p95": 0.0,
+   "p_perm": 1.0
+  },
+  "ridge": {
+   "r2": 0.0,
+   "r2_shuffled_mean": 0.0
+  }
+ },
+ "nolobe": {
+  "distinct": 1,
+  "mi_tercile": {
+   "mi_bits": 0.0,
+   "mi_over_H": 0.0,
+   "null_mean": 0.0,
+   "null_p95": 0.0,
+   "p_perm": 1.0
+  },
+  "ridge": {
+   "r2": 0.0,
+   "r2_shuffled_mean": 0.0
+  }
+ }
+}

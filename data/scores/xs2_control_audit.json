@@ -1,0 +1,23 @@
+{
+ "n_boot": 10000,
+ "seed": 0,
+ "partial": false,
+ "K-XF0": {
+  "delta": 0.13897133693440936,
+  "ci": [
+   -0.8165530363151566,
+   1.0963669935649165
+  ],
+  "n": 581,
+  "verdict": "MISS xs0f_s1 \u2212 xs0_s1 (bar: point \u2265 +0.5, CI excludes 0)"
+ },
+ "K-XF1": {
+  "delta": 1.5265579491769967,
+  "ci": [
+   0.5652943398290302,
+   2.5086366593949325
+  ],
+  "n": 581,
+  "verdict": "PASS xs2f_s1 pred \u2212 xs0f_s1 (bar: point \u2265 +0.5, CI excludes 0)"
+ }
+}

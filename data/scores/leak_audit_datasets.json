@@ -1,0 +1,556 @@
+[
+ {
+  "dataset": "BKAI",
+  "split": "Train",
+  "schema": "polyp",
+  "n": 800,
+  "size": {
+   "accuracy": 0.9761904761904762,
+   "cuts": [
+    0.08145089473684206,
+    0.2884000150375937
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 798,
+   "majority": 0.8571428571428571
+  },
+  "number": {
+   "n": 800,
+   "accuracy": 0.995,
+   "majority": 0.90125,
+   "accuracy_capped": 0.99625
+  },
+  "location": {
+   "n": 729,
+   "accuracy": 0.6776406035665294,
+   "majority": 0.40329218106995884
+  },
+  "shape": {
+   "n": 774,
+   "accuracy_depth3": 0.40568475452196384,
+   "majority": 0.35917312661498707
+  }
+ },
+ {
+  "dataset": "BKAI",
+  "split": "Val",
+  "schema": "polyp",
+  "n": 100,
+  "size": {
+   "accuracy": 0.9696969696969697,
+   "cuts": [
+    0.075298,
+    0.322542
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 99,
+   "majority": 0.8282828282828283
+  },
+  "number": {
+   "n": 100,
+   "accuracy": 0.98,
+   "majority": 0.89,
+   "accuracy_capped": 0.98
+  },
+  "location": {
+   "n": 89,
+   "accuracy": 0.7303370786516854,
+   "majority": 0.48314606741573035
+  },
+  "shape": {
+   "n": 97,
+   "accuracy_depth3": 0.4329896907216495,
+   "majority": 0.28865979381443296
+  }
+ },
+ {
+  "dataset": "BKAI",
+  "split": "Test",
+  "schema": "polyp",
+  "n": 100,
+  "size": {
+   "accuracy": 1.0,
+   "cuts": [
+    0.078553
+   ],
+   "order": [
+    "small",
+    "medium"
+   ],
+   "n": 97,
+   "majority": 0.7938144329896907
+  },
+  "number": {
+   "n": 100,
+   "accuracy": 0.96,
+   "majority": 0.9,
+   "accuracy_capped": 0.96
+  },
+  "location": {
+   "n": 90,
+   "accuracy": 0.6666666666666666,
+   "majority": 0.4
+  },
+  "shape": {
+   "n": 97,
+   "accuracy_depth3": 0.4329896907216495,
+   "majority": 0.30927835051546393
+  }
+ },
+ {
+  "dataset": "BUSI",
+  "split": "Train",
+  "schema": "busi",
+  "n": 624,
+  "size": {
+   "accuracy": 0.9922630560928434,
+   "cuts": [
+    0.07989793233082709,
+    0.2982595714285713
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 517,
+   "majority": 0.6131528046421664
+  },
+  "number": {
+   "n": 624,
+   "accuracy": 0.9487179487179487,
+   "majority": 0.7628205128205128,
+   "accuracy_capped": 0.9487179487179487
+  },
+  "location": {
+   "n": 491,
+   "accuracy": 0.7209775967413442,
+   "majority": 0.3075356415478615
+  },
+  "shape": {
+   "n": 505,
+   "accuracy_depth3": 0.5544554455445545,
+   "majority": 0.4752475247524752
+  }
+ },
+ {
+  "dataset": "BUSI",
+  "split": "Val",
+  "schema": "busi",
+  "n": 78,
+  "size": {
+   "accuracy": 0.9846153846153847,
+   "cuts": [
+    0.091286,
+    0.249194
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 65,
+   "majority": 0.5384615384615384
+  },
+  "number": {
+   "n": 78,
+   "accuracy": 0.9102564102564102,
+   "majority": 0.7307692307692307,
+   "accuracy_capped": 0.9102564102564102
+  },
+  "location": {
+   "n": 61,
+   "accuracy": 0.7377049180327869,
+   "majority": 0.36065573770491804
+  },
+  "shape": {
+   "n": 64,
+   "accuracy_depth3": 0.703125,
+   "majority": 0.546875
+  }
+ },
+ {
+  "dataset": "BUSI",
+  "split": "Test",
+  "schema": "busi",
+  "n": 78,
+  "size": {
+   "accuracy": 1.0,
+   "cuts": [
+    0.080183,
+    0.309869
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 65,
+   "majority": 0.5846153846153846
+  },
+  "number": {
+   "n": 78,
+   "accuracy": 0.9230769230769231,
+   "majority": 0.7564102564102564,
+   "accuracy_capped": 0.9230769230769231
+  },
+  "location": {
+   "n": 63,
+   "accuracy": 0.7619047619047619,
+   "majority": 0.2857142857142857
+  },
+  "shape": {
+   "n": 64,
+   "accuracy_depth3": 0.609375,
+   "majority": 0.453125
+  }
+ },
+ {
+  "dataset": "CVC300",
+  "split": "Train",
+  "schema": "polyp",
+  "n": 6
+ },
+ {
+  "dataset": "CVC300",
+  "split": "Val",
+  "schema": "polyp",
+  "n": 0
+ },
+ {
+  "dataset": "CVC300",
+  "split": "Test",
+  "schema": "polyp",
+  "n": 60,
+  "size": {
+   "accuracy": 1.0,
+   "cuts": [
+    0.096289
+   ],
+   "order": [
+    "small",
+    "medium"
+   ],
+   "n": 60,
+   "majority": 0.9666666666666667
+  },
+  "number": {
+   "n": 60,
+   "accuracy": 0.9833333333333333,
+   "majority": 0.9833333333333333,
+   "accuracy_capped": 0.9833333333333333
+  },
+  "location": {
+   "n": 60,
+   "accuracy": 0.85,
+   "majority": 0.5
+  },
+  "shape": {
+   "n": 60,
+   "accuracy_depth3": 0.9,
+   "majority": 0.7666666666666667
+  }
+ },
+ {
+  "dataset": "ClinicDB",
+  "split": "Train",
+  "schema": "polyp",
+  "n": 490,
+  "size": {
+   "accuracy": 0.9979591836734694,
+   "cuts": [
+    0.08018723809523809,
+    0.31045907268170336
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 490,
+   "majority": 0.5714285714285714
+  },
+  "number": {
+   "n": 490,
+   "accuracy": 0.9346938775510204,
+   "majority": 0.8877551020408163,
+   "accuracy_capped": 0.9346938775510204
+  },
+  "location": {
+   "n": 441,
+   "accuracy": 0.562358276643991,
+   "majority": 0.36961451247165533
+  },
+  "shape": {
+   "n": 473,
+   "accuracy_depth3": 0.4714587737843552,
+   "majority": 0.4080338266384778
+  }
+ },
+ {
+  "dataset": "ClinicDB",
+  "split": "Val",
+  "schema": "polyp",
+  "n": 61,
+  "size": {
+   "accuracy": 1.0,
+   "cuts": [
+    0.078261,
+    0.28994
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 61,
+   "majority": 0.5901639344262295
+  },
+  "number": {
+   "n": 61,
+   "accuracy": 0.9508196721311475,
+   "majority": 0.8852459016393442,
+   "accuracy_capped": 0.9508196721311475
+  },
+  "location": {
+   "n": 55,
+   "accuracy": 0.5454545454545454,
+   "majority": 0.2909090909090909
+  },
+  "shape": {
+   "n": 58,
+   "accuracy_depth3": 0.6551724137931034,
+   "majority": 0.41379310344827586
+  }
+ },
+ {
+  "dataset": "ClinicDB",
+  "split": "Test",
+  "schema": "polyp",
+  "n": 61,
+  "size": {
+   "accuracy": 1.0,
+   "cuts": [
+    0.079346,
+    0.327537
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 61,
+   "majority": 0.6229508196721312
+  },
+  "number": {
+   "n": 61,
+   "accuracy": 0.9180327868852459,
+   "majority": 0.8688524590163934,
+   "accuracy_capped": 0.9180327868852459
+  },
+  "location": {
+   "n": 55,
+   "accuracy": 0.6,
+   "majority": 0.4
+  },
+  "shape": {
+   "n": 59,
+   "accuracy_depth3": 0.6271186440677966,
+   "majority": 0.4067796610169492
+  }
+ },
+ {
+  "dataset": "ColonDB",
+  "split": "Train",
+  "schema": "polyp",
+  "n": 20,
+  "size": {
+   "accuracy": 0.95,
+   "cuts": [
+    0.07178,
+    0.136767
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 20,
+   "majority": 0.75
+  },
+  "number": {
+   "n": 20,
+   "accuracy": 1.0,
+   "majority": 1.0,
+   "accuracy_capped": 1.0
+  },
+  "location": {
+   "n": 20,
+   "accuracy": 0.95,
+   "majority": 0.4
+  },
+  "shape": {
+   "n": 20,
+   "accuracy_depth3": 0.8,
+   "majority": 0.4
+  }
+ },
+ {
+  "dataset": "ColonDB",
+  "split": "Val",
+  "schema": "polyp",
+  "n": 0
+ },
+ {
+  "dataset": "ColonDB",
+  "split": "Test",
+  "schema": "polyp",
+  "n": 360,
+  "size": {
+   "accuracy": 0.9972222222222222,
+   "cuts": [
+    0.080098,
+    0.307808
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 360,
+   "majority": 0.7472222222222222
+  },
+  "number": {
+   "n": 360,
+   "accuracy": 0.9722222222222222,
+   "majority": 0.9722222222222222,
+   "accuracy_capped": 0.9722222222222222
+  },
+  "location": {
+   "n": 353,
+   "accuracy": 0.7252124645892352,
+   "majority": 0.37677053824362605
+  },
+  "shape": {
+   "n": 360,
+   "accuracy_depth3": 0.575,
+   "majority": 0.5027777777777778
+  }
+ },
+ {
+  "dataset": "Kvasir",
+  "split": "Train",
+  "schema": "polyp",
+  "n": 800,
+  "size": {
+   "accuracy": 0.96875,
+   "cuts": [
+    0.082482,
+    0.3059569999999999
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 800,
+   "majority": 0.47625
+  },
+  "number": {
+   "n": 800,
+   "accuracy": 0.855,
+   "majority": 0.81375,
+   "accuracy_capped": 0.85625
+  },
+  "location": {
+   "n": 656,
+   "accuracy": 0.7621951219512195,
+   "majority": 0.4100609756097561
+  },
+  "shape": {
+   "n": 789,
+   "accuracy_depth3": 0.6628643852978454,
+   "majority": 0.6451204055766794
+  }
+ },
+ {
+  "dataset": "Kvasir",
+  "split": "Val",
+  "schema": "polyp",
+  "n": 100,
+  "size": {
+   "accuracy": 0.99,
+   "cuts": [
+    0.083959,
+    0.313991
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 100,
+   "majority": 0.52
+  },
+  "number": {
+   "n": 100,
+   "accuracy": 0.86,
+   "majority": 0.84,
+   "accuracy_capped": 0.86
+  },
+  "location": {
+   "n": 85,
+   "accuracy": 0.7411764705882353,
+   "majority": 0.4
+  },
+  "shape": {
+   "n": 98,
+   "accuracy_depth3": 0.6632653061224489,
+   "majority": 0.6428571428571429
+  }
+ },
+ {
+  "dataset": "Kvasir",
+  "split": "Test",
+  "schema": "polyp",
+  "n": 100,
+  "size": {
+   "accuracy": 0.97,
+   "cuts": [
+    0.07945,
+    0.297904
+   ],
+   "order": [
+    "small",
+    "medium",
+    "large"
+   ],
+   "n": 100,
+   "majority": 0.58
+  },
+  "number": {
+   "n": 100,
+   "accuracy": 0.86,
+   "majority": 0.84,
+   "accuracy_capped": 0.86
+  },
+  "location": {
+   "n": 84,
+   "accuracy": 0.7380952380952381,
+   "majority": 0.36904761904761907
+  },
+  "shape": {
+   "n": 99,
+   "accuracy_depth3": 0.6666666666666666,
+   "majority": 0.6363636363636364
+  }
+ }
+]

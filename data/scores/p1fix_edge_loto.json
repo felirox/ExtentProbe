@@ -1,0 +1,532 @@
+{
+ "rules": [
+  "half",
+  "otsu",
+  "drop",
+  "plateau",
+  "agree",
+  "grad",
+  "compact",
+  "gradimg",
+  "gradcomp",
+  "contrast",
+  "gradwin",
+  "gdrop"
+ ],
+ "sets": [
+  "Kvasir",
+  "ClinicDB",
+  "CVC300",
+  "BKAI",
+  "ColonDB",
+  "BUSI"
+ ],
+ "schemes": {
+  "primary_barepool_pooled": {
+   "folds": {
+    "Kvasir": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.7061860262697154,
+      "grad": 0.7052677685447645,
+      "gdrop": 0.6885804515762384
+     },
+     "heldout_dice": 88.20965971282703,
+     "grad_dice": 87.92735322881326,
+     "n": 100
+    },
+    "ClinicDB": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.7267673314510027,
+      "grad": 0.7239839501163918,
+      "gdrop": 0.7053703431806756
+     },
+     "heldout_dice": 75.90598962585184,
+     "grad_dice": 77.63609101405171,
+     "n": 61
+    },
+    "CVC300": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.7276173172829096,
+      "grad": 0.7269235231133948,
+      "gdrop": 0.7056394462237751
+     },
+     "heldout_dice": 74.96957707302602,
+     "grad_dice": 74.29878340591677,
+     "n": 60
+    },
+    "BKAI": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.7250422873865351,
+      "grad": 0.7215617195039193,
+      "gradwin": 0.7077324111257394
+     },
+     "heldout_dice": 75.78338363684284,
+     "grad_dice": 77.18963954673023,
+     "n": 100
+    },
+    "ColonDB": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7692585442548098,
+      "gradcomp": 0.7684511042457807,
+      "gdrop": 0.7636243957741962
+     },
+     "heldout_dice": 68.26795931726222,
+     "grad_dice": 68.26795931726222,
+     "n": 360
+    },
+    "BUSI": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7383537913066212,
+      "gradcomp": 0.7375208571156507,
+      "gdrop": 0.7183942463821501
+     },
+     "heldout_dice": 63.9485651538513,
+     "grad_dice": 63.9485651538513,
+     "n": 78
+    }
+   },
+   "n_grad_selected": 2,
+   "polyp_all": {
+    "n": 681,
+    "heldout": 73.57446355468414,
+    "grad": 73.83537913066212,
+    "heldout_minus_grad": {
+     "est": -0.2609155759779722,
+     "lo": -0.6576307303106604,
+     "hi": 0.08971154962059594
+    }
+   },
+   "polyp_unseen": {
+    "n": 581,
+    "heldout": 71.05549691817076,
+    "grad": 71.4099102669528,
+    "heldout_minus_grad": {
+     "est": -0.3544133487820603,
+     "lo": -0.7914479053096604,
+     "hi": -0.0013367353451995236
+    }
+   },
+   "all6": {
+    "n": 759,
+    "heldout": 72.58524079412426,
+    "grad": 72.81934291170131,
+    "heldout_minus_grad": {
+     "est": -0.23410211757707391,
+     "lo": -0.5875736950322642,
+     "hi": 0.07451901361374959
+    }
+   }
+  },
+  "secondary_v2select_pooled": {
+   "folds": {
+    "Kvasir": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7385496703573623,
+      "gradcomp": 0.7340296722010102,
+      "gdrop": 0.7133940067952099
+     },
+     "heldout_dice": 87.92735322881326,
+     "grad_dice": 87.92735322881326,
+     "n": 100
+    },
+    "ClinicDB": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.75506139376381,
+      "gradcomp": 0.7525518877707471,
+      "gdrop": 0.7303018381968297
+     },
+     "heldout_dice": 77.63609101405171,
+     "grad_dice": 77.63609101405171,
+     "n": 61
+    },
+    "CVC300": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7579271058819634,
+      "gradcomp": 0.7529701199360992,
+      "gdrop": 0.7302031504537855
+     },
+     "heldout_dice": 74.29878340591677,
+     "grad_dice": 74.29878340591677,
+     "n": 60
+    },
+    "BKAI": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7558395443749504,
+      "gradcomp": 0.7519395952429239,
+      "gradwin": 0.7356531484294869
+     },
+     "heldout_dice": 77.18963954673023,
+     "grad_dice": 77.18963954673023,
+     "n": 100
+    },
+    "ColonDB": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.8113360907069339,
+      "gradcomp": 0.8100599085910756,
+      "gdrop": 0.8025030979318075
+     },
+     "heldout_dice": 68.26795931726222,
+     "grad_dice": 68.26795931726222,
+     "n": 360
+    },
+    "BUSI": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7494220105322869,
+      "gradcomp": 0.7455505662165949,
+      "gdrop": 0.7273991189728823
+     },
+     "heldout_dice": 63.9485651538513,
+     "grad_dice": 63.9485651538513,
+     "n": 78
+    }
+   },
+   "n_grad_selected": 6,
+   "polyp_all": {
+    "n": 681,
+    "heldout": 73.83537913066212,
+    "grad": 73.83537913066212,
+    "heldout_minus_grad": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "polyp_unseen": {
+    "n": 581,
+    "heldout": 71.4099102669528,
+    "grad": 71.4099102669528,
+    "heldout_minus_grad": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   },
+   "all6": {
+    "n": 759,
+    "heldout": 72.81934291170131,
+    "grad": 72.81934291170131,
+    "heldout_minus_grad": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    }
+   }
+  },
+  "secondary_barepool_macro": {
+   "folds": {
+    "Kvasir": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7226820768756245,
+      "gradcomp": 0.7221528675656815,
+      "gdrop": 0.7176285182655121
+     },
+     "heldout_dice": 87.92735322881326,
+     "grad_dice": 87.92735322881326,
+     "n": 100
+    },
+    "ClinicDB": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.746760207739632,
+      "grad": 0.7432646013051475,
+      "gdrop": 0.7352773072415587
+     },
+     "heldout_dice": 75.90598962585184,
+     "grad_dice": 77.63609101405171,
+     "n": 61
+    },
+    "CVC300": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7499392165214174,
+      "gradcomp": 0.7486330328452835,
+      "gdrop": 0.7357128520260574
+     },
+     "heldout_dice": 74.29878340591677,
+     "grad_dice": 74.29878340591677,
+     "n": 60
+    },
+    "BKAI": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.7470054197176499,
+      "grad": 0.7441575042397904,
+      "gdrop": 0.7323233273344538
+     },
+     "heldout_dice": 75.78338363684284,
+     "grad_dice": 77.18963954673023,
+     "n": 100
+    },
+    "ColonDB": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7620008646987266,
+      "gradcomp": 0.761364264529945,
+      "gdrop": 0.757731643311626
+     },
+     "heldout_dice": 68.26795931726222,
+     "grad_dice": 68.26795931726222,
+     "n": 360
+    },
+    "BUSI": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7706396530255484,
+      "gradcomp": 0.766945142558486,
+      "gdrop": 0.7605228229862055
+     },
+     "heldout_dice": 63.9485651538513,
+     "grad_dice": 63.9485651538513,
+     "n": 78
+    }
+   },
+   "n_grad_selected": 4,
+   "polyp_all": {
+    "n": 681,
+    "heldout": 73.47390809443755,
+    "grad": 73.83537913066212,
+    "heldout_minus_grad": {
+     "est": -0.3614710362245684,
+     "lo": -0.7286693424608021,
+     "hi": -0.07236386872125414
+    }
+   },
+   "polyp_unseen": {
+    "n": 581,
+    "heldout": 70.98622390607686,
+    "grad": 71.4099102669528,
+    "heldout_minus_grad": {
+     "est": -0.42368636087595707,
+     "lo": -0.8570926911283022,
+     "hi": -0.07826643244789509
+    }
+   },
+   "all6": {
+    "n": 759,
+    "heldout": 72.49501909659075,
+    "grad": 72.81934291170131,
+    "heldout_minus_grad": {
+     "est": -0.3243238151105811,
+     "lo": -0.6417598041829272,
+     "hi": -0.06674272951445469
+    }
+   }
+  },
+  "secondary_v2select_macro": {
+   "folds": {
+    "Kvasir": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7687766870655193,
+      "gradcomp": 0.7656128926172612,
+      "gdrop": 0.75538377331349
+     },
+     "heldout_dice": 87.92735322881326,
+     "grad_dice": 87.92735322881326,
+     "n": 100
+    },
+    "ClinicDB": {
+     "selected": "gradcomp",
+     "selection_scores_top3": {
+      "gradcomp": 0.7885264209527795,
+      "grad": 0.7879183660330747,
+      "gdrop": 0.7743104554478824
+     },
+     "heldout_dice": 75.90598962585184,
+     "grad_dice": 77.63609101405171,
+     "n": 61
+    },
+    "CVC300": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7944834764443491,
+      "gradcomp": 0.7894368526764517,
+      "gdrop": 0.7739370155855239
+     },
+     "heldout_dice": 74.29878340591677,
+     "grad_dice": 74.29878340591677,
+     "n": 60
+    },
+    "BKAI": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7915647410207003,
+      "gradcomp": 0.7892181711865031,
+      "gradwin": 0.7736918533930499
+     },
+     "heldout_dice": 77.18963954673023,
+     "grad_dice": 77.18963954673023,
+     "n": 100
+    },
+    "ColonDB": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.8059738652526225,
+      "gradcomp": 0.8044658184442557,
+      "gdrop": 0.7974660228389208
+     },
+     "heldout_dice": 68.26795931726222,
+     "grad_dice": 68.26795931726222,
+     "n": 360
+    },
+    "BUSI": {
+     "selected": "grad",
+     "selection_scores_top3": {
+      "grad": 0.7795357353198721,
+      "gradcomp": 0.7771386031368117,
+      "gdrop": 0.7711183658476977
+     },
+     "heldout_dice": 63.9485651538513,
+     "grad_dice": 63.9485651538513,
+     "n": 78
+    }
+   },
+   "n_grad_selected": 5,
+   "polyp_all": {
+    "n": 681,
+    "heldout": 73.68040675961926,
+    "grad": 73.83537913066212,
+    "heldout_minus_grad": {
+     "est": -0.15497237104286615,
+     "lo": -0.43988216228014504,
+     "hi": 0.02488583068518034
+    }
+   },
+   "polyp_unseen": {
+    "n": 581,
+    "heldout": 71.2282645101883,
+    "grad": 71.4099102669528,
+    "heldout_minus_grad": {
+     "est": -0.18164575676452988,
+     "lo": -0.5203485210370339,
+     "hi": 0.02585615198135653
+    }
+   },
+   "all6": {
+    "n": 759,
+    "heldout": 72.68029655507394,
+    "grad": 72.81934291170131,
+    "heldout_minus_grad": {
+     "est": -0.13904635662739376,
+     "lo": -0.39672498044507204,
+     "hi": 0.020998902585579765
+    }
+   }
+  }
+ },
+ "per_set_means_barepool": {
+  "Kvasir": {
+   "half": 85.02786118643546,
+   "otsu": 82.27504865446025,
+   "drop": 82.41687375201957,
+   "plateau": 2.6690994956596494,
+   "agree": 85.10689518791065,
+   "grad": 87.92735322881326,
+   "compact": 73.26053995377826,
+   "gradimg": 75.66801775686746,
+   "gradcomp": 88.20965971282703,
+   "contrast": 79.03006352969359,
+   "gradwin": 86.38430857890368,
+   "gdrop": 85.1053879837853
+  },
+  "ClinicDB": {
+   "half": 75.7894446056166,
+   "otsu": 70.54517539995338,
+   "drop": 74.44262980553805,
+   "plateau": 4.438522151390451,
+   "agree": 75.12592227814785,
+   "grad": 77.63609101405171,
+   "compact": 62.54774806436827,
+   "gradimg": 56.97932708384491,
+   "gradcomp": 75.90598962585184,
+   "contrast": 69.72563401935639,
+   "gradwin": 75.9361102663763,
+   "gdrop": 76.28099349576199
+  },
+  "CVC300": {
+   "half": 71.01393183621767,
+   "otsu": 65.93847265955526,
+   "drop": 77.41842541663667,
+   "plateau": 6.348147214538273,
+   "agree": 70.88062355976672,
+   "grad": 74.29878340591677,
+   "compact": 68.95045401383216,
+   "gradimg": 37.65842051463667,
+   "gradcomp": 74.96957707302602,
+   "contrast": 78.92280454226437,
+   "gradwin": 73.16862879846823,
+   "gdrop": 76.06322110351262
+  },
+  "BKAI": {
+   "half": 62.98309506188205,
+   "otsu": 51.08171896847916,
+   "drop": 77.6244514129581,
+   "plateau": 5.0825898581334386,
+   "agree": 62.95588027843759,
+   "grad": 77.18963954673023,
+   "compact": 55.25182202731151,
+   "gradimg": 52.66015011688373,
+   "gradcomp": 75.78338363684284,
+   "contrast": 75.86477353728436,
+   "gradwin": 65.7727410731792,
+   "gdrop": 77.75798344931445
+  },
+  "ColonDB": {
+   "half": 64.84041429434313,
+   "otsu": 58.25165517798839,
+   "drop": 63.24722331340039,
+   "plateau": 7.073875830014656,
+   "agree": 65.02349256921944,
+   "grad": 68.26795931726222,
+   "compact": 60.94408158367444,
+   "gradimg": 43.1467032632857,
+   "gradcomp": 68.60396123069528,
+   "contrast": 60.08150437861433,
+   "gradwin": 66.94244415388914,
+   "gdrop": 65.05382546072838
+  },
+  "BUSI": {
+   "half": 63.05902940295709,
+   "otsu": 62.68414962627151,
+   "drop": 62.840336764425,
+   "plateau": 4.0693896838370645,
+   "agree": 62.92049352246334,
+   "grad": 63.9485651538513,
+   "compact": 36.4664034042935,
+   "gradimg": 57.013282932696505,
+   "gradcomp": 65.81352221642483,
+   "contrast": 60.21201804947264,
+   "gradwin": 62.55941904793237,
+   "gdrop": 63.6582356234386
+  }
+ },
+ "qata_context": {
+  "n": 2113,
+  "null": 60.234955477395246,
+  "oracle": 83.40842036494564,
+  "gt_area_cut": 81.9255935673691,
+  "best": 83.72423880792356,
+  "half": 76.04495681562943,
+  "otsu": 76.21651016923586,
+  "drop": 75.04600922764286,
+  "plateau": 5.285740116164049,
+  "agree": 76.13194072239958,
+  "grad": 75.65655585088471,
+  "gdrop": 75.39741950046869,
+  "grad_rank_among_scored_rules": 4,
+  "n_rules_scored": 7
+ }
+}

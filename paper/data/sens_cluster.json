@@ -1,0 +1,3635 @@
+{
+ "busi_hier": {
+  "all78": {
+   "G_nosize": {
+    "hierarchical": {
+     "est": 14.742461,
+     "hi": 22.460536,
+     "lo": 8.037899
+    },
+    "image_only": {
+     "est": 14.742461,
+     "hi": 21.182388,
+     "lo": 9.024267
+    },
+    "point": 14.742461,
+    "seed_only": {
+     "est": 14.742461,
+     "hi": 17.506042,
+     "lo": 10.352883
+    }
+   },
+   "G_orig": {
+    "hierarchical": {
+     "est": 19.415744,
+     "hi": 25.892155,
+     "lo": 13.327331
+    },
+    "image_only": {
+     "est": 19.415744,
+     "hi": 25.222467,
+     "lo": 13.89659
+    },
+    "point": 19.415744,
+    "seed_only": {
+     "est": 19.415744,
+     "hi": 20.259826,
+     "lo": 18.178204
+    }
+   },
+   "G_sizeonly": {
+    "hierarchical": {
+     "est": 18.23861,
+     "hi": 25.847068,
+     "lo": 11.646277
+    },
+    "image_only": {
+     "est": 18.23861,
+     "hi": 24.558731,
+     "lo": 12.281045
+    },
+    "point": 18.23861,
+    "seed_only": {
+     "est": 18.23861,
+     "hi": 20.272438,
+     "lo": 15.527736
+    }
+   },
+   "R2": {
+    "hierarchical": {
+     "est": 0.759304,
+     "hi": 1.155943,
+     "lo": 0.433926
+    },
+    "image_only": {
+     "est": 0.759304,
+     "hi": 1.049689,
+     "lo": 0.509389
+    },
+    "pairings": [
+     0.569522,
+     0.511006,
+     0.52263,
+     0.963024,
+     0.864077,
+     0.883733,
+     0.900444,
+     0.807927,
+     0.826306
+    ],
+    "pairs_met": 0,
+    "point": 0.759304,
+    "seed_only": {
+     "est": 0.759304,
+     "hi": 0.914804,
+     "lo": 0.537378
+    }
+   },
+   "R3": {
+    "hierarchical": {
+     "est": 0.939372,
+     "hi": 1.349069,
+     "lo": 0.654473
+    },
+    "image_only": {
+     "est": 0.939372,
+     "hi": 1.21638,
+     "lo": 0.719167
+    },
+    "pairings": [
+     1.040568,
+     0.933654,
+     0.954892,
+     1.115206,
+     1.000623,
+     1.023385,
+     0.854195,
+     0.76643,
+     0.783865
+    ],
+    "pairs_met": 9,
+    "point": 0.939372,
+    "seed_only": {
+     "est": 0.939372,
+     "hi": 1.058664,
+     "lo": 0.79975
+    }
+   },
+   "n": 78,
+   "pairings_order": "arm seed i (1..3) outer, Original seed j (1..3) inner",
+   "rho_Mismatched": {
+    "hierarchical": {
+     "est": 15.582473,
+     "hi": 21.702255,
+     "lo": 9.795332
+    },
+    "image_only": {
+     "est": 15.582473,
+     "hi": 20.905778,
+     "lo": 10.387415
+    },
+    "pairings": [
+     15.23095,
+     16.758166,
+     17.050354,
+     14.284295,
+     15.811511,
+     16.103699,
+     13.885553,
+     15.412769,
+     15.704957
+    ],
+    "point": 15.582473,
+    "seed_only": {
+     "est": 15.582473,
+     "hi": 16.637406,
+     "lo": 14.466933
+    }
+   },
+   "rho_SizeBlind": {
+    "hierarchical": {
+     "est": 4.029545,
+     "hi": 11.167971,
+     "lo": -3.018274
+    },
+    "image_only": {
+     "est": 4.029545,
+     "hi": 9.453528,
+     "lo": -1.470902
+    },
+    "pairings": [
+     6.666486,
+     8.193702,
+     8.48589,
+     0.6036,
+     2.130816,
+     2.423004,
+     1.47193,
+     2.999146,
+     3.291334
+    ],
+    "point": 4.029545,
+    "seed_only": {
+     "est": 4.029545,
+     "hi": 7.68463,
+     "lo": 1.402115
+    }
+   },
+   "rho_SizeOnly": {
+    "hierarchical": {
+     "est": 0.479628,
+     "hi": 6.501865,
+     "lo": -6.49151
+    },
+    "image_only": {
+     "est": 0.479628,
+     "hi": 4.820392,
+     "lo": -4.236887
+    },
+    "pairings": [
+     -2.238023,
+     -0.710807,
+     -0.418619,
+     -1.919868,
+     -0.392652,
+     -0.100464,
+     2.250155,
+     3.777371,
+     4.069558
+    ],
+    "point": 0.479628,
+    "seed_only": {
+     "est": 0.479628,
+     "hi": 3.365695,
+     "lo": -1.622899
+    }
+   },
+   "rho_TextFree": {
+    "hierarchical": {
+     "est": 15.037635,
+     "hi": 21.412238,
+     "lo": 8.845552
+    },
+    "image_only": {
+     "est": 15.037635,
+     "hi": 20.564816,
+     "lo": 9.584336
+    },
+    "pairings": [
+     14.675657,
+     16.202873,
+     16.495061,
+     12.883579,
+     14.410795,
+     14.702983,
+     14.207051,
+     15.734267,
+     16.026455
+    ],
+    "point": 15.037635,
+    "seed_only": {
+     "est": 15.037635,
+     "hi": 16.202873,
+     "lo": 13.833808
+    }
+   }
+  },
+  "lesion65": {
+   "G_nosize": {
+    "hierarchical": {
+     "est": 5.896081,
+     "hi": 9.68592,
+     "lo": 2.716468
+    },
+    "image_only": {
+     "est": 5.896081,
+     "hi": 9.328182,
+     "lo": 2.968502
+    },
+    "point": 5.896081,
+    "seed_only": {
+     "est": 5.896081,
+     "hi": 7.161096,
+     "lo": 4.731152
+    }
+   },
+   "G_orig": {
+    "hierarchical": {
+     "est": 15.093764,
+     "hi": 24.504547,
+     "lo": 7.250477
+    },
+    "image_only": {
+     "est": 15.093764,
+     "hi": 20.501718,
+     "lo": 9.958135
+    },
+    "point": 15.093764,
+    "seed_only": {
+     "est": 15.093764,
+     "hi": 22.23258,
+     "lo": 7.967691
+    }
+   },
+   "G_sizeonly": {
+    "hierarchical": {
+     "est": 7.527358,
+     "hi": 16.479382,
+     "lo": 1.963776
+    },
+    "image_only": {
+     "est": 7.527358,
+     "hi": 11.016007,
+     "lo": 4.279886
+    },
+    "point": 7.527358,
+    "seed_only": {
+     "est": 7.527358,
+     "hi": 15.55636,
+     "lo": 2.698789
+    }
+   },
+   "R2": {
+    "hierarchical": {
+     "est": 0.39063,
+     "hi": 0.796912,
+     "lo": 0.181153
+    },
+    "image_only": {
+     "est": 0.39063,
+     "hi": 0.583346,
+     "lo": 0.219215
+    },
+    "pairings": [
+     0.593792,
+     0.313716,
+     0.212803,
+     0.898767,
+     0.474842,
+     0.322099,
+     0.727437,
+     0.384324,
+     0.260698
+    ],
+    "pairs_met": 6,
+    "point": 0.39063,
+    "seed_only": {
+     "est": 0.39063,
+     "hi": 0.69545,
+     "lo": 0.256243
+    }
+   },
+   "R3": {
+    "hierarchical": {
+     "est": 0.498706,
+     "hi": 1.243552,
+     "lo": 0.127387
+    },
+    "image_only": {
+     "est": 0.498706,
+     "hi": 0.607235,
+     "lo": 0.376316
+    },
+    "pairings": [
+     0.338717,
+     0.178953,
+     0.121389,
+     0.543059,
+     0.286912,
+     0.194621,
+     1.95243,
+     1.031519,
+     0.69971
+    ],
+    "pairs_met": 2,
+    "point": 0.498706,
+    "seed_only": {
+     "est": 0.498706,
+     "hi": 1.14261,
+     "lo": 0.16331
+    }
+   },
+   "n": 65,
+   "pairings_order": "arm seed i (1..3) outer, Original seed j (1..3) inner",
+   "rho_Mismatched": {
+    "hierarchical": {
+     "est": 13.570762,
+     "hi": 23.095021,
+     "lo": 5.810188
+    },
+    "image_only": {
+     "est": 13.570762,
+     "hi": 18.75522,
+     "lo": 8.716249
+    },
+    "pairings": [
+     7.507909,
+     13.955953,
+     21.998886,
+     6.371923,
+     12.819967,
+     20.8629,
+     5.893433,
+     12.341477,
+     20.38441
+    ],
+    "point": 13.570762,
+    "seed_only": {
+     "est": 13.570762,
+     "hi": 20.922569,
+     "lo": 6.591088
+    }
+   },
+   "rho_SizeBlind": {
+    "hierarchical": {
+     "est": 8.425198,
+     "hi": 17.651413,
+     "lo": 1.123667
+    },
+    "image_only": {
+     "est": 8.425198,
+     "hi": 13.019765,
+     "lo": 4.377947
+    },
+    "pairings": [
+     1.845938,
+     8.293981,
+     16.336915,
+     0.72432,
+     7.172364,
+     15.215297,
+     1.766316,
+     8.21436,
+     16.257293
+    ],
+    "point": 8.425198,
+    "seed_only": {
+     "est": 8.425198,
+     "hi": 15.909961,
+     "lo": 1.472065
+    }
+   },
+   "rho_SizeOnly": {
+    "hierarchical": {
+     "est": 6.7294,
+     "hi": 17.007666,
+     "lo": -3.011605
+    },
+    "image_only": {
+     "est": 6.7294,
+     "hi": 9.376243,
+     "lo": 4.377326
+    },
+    "pairings": [
+     3.468219,
+     9.916263,
+     17.959196,
+     3.850005,
+     10.298049,
+     18.340982,
+     -8.069045,
+     -1.621002,
+     6.421932
+    ],
+    "point": 6.7294,
+    "seed_only": {
+     "est": 6.7294,
+     "hi": 15.532742,
+     "lo": -2.073943
+    }
+   },
+   "rho_TextFree": {
+    "hierarchical": {
+     "est": 13.429778,
+     "hi": 22.997548,
+     "lo": 5.725428
+    },
+    "image_only": {
+     "est": 13.429778,
+     "hi": 18.735371,
+     "lo": 8.405201
+    },
+    "pairings": [
+     6.841557,
+     13.289601,
+     21.332534,
+     6.229525,
+     12.677569,
+     20.720503,
+     6.27923,
+     12.727274,
+     20.770207
+    ],
+    "point": 13.429778,
+    "seed_only": {
+     "est": 13.429778,
+     "hi": 20.924513,
+     "lo": 6.466673
+    }
+   }
+  }
+ },
+ "busi_hier_replication_check": {
+  "max_abs_diff_all_stats_bounds_pairings": 0.0,
+  "n": 681,
+  "reproduced": true,
+  "source": "data/scores/p1fix_hier_bootstrap.json"
+ },
+ "cluster": {
+  "clu05": {
+   "all": {
+    "G": {
+     "est": 14.018104,
+     "hi": 16.796028,
+     "image_hi": 15.634835,
+     "image_lo": 12.405779,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.11484,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "N_ext": {
+     "est": 68.813691,
+     "hi": 77.212585,
+     "image_hi": 74.201235,
+     "image_lo": 63.304192,
+     "label": "extent necessity (abl_size)",
+     "lo": 61.735446,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "P": {
+     "est": 5.561771,
+     "hi": 9.555882,
+     "image_hi": 7.613,
+     "image_lo": 3.528886,
+     "label": "published prior gain (shuffled - null)",
+     "lo": -0.077899,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "R2": {
+     "est": 37.422881,
+     "hi": 51.428462,
+     "image_hi": 46.831933,
+     "image_lo": 28.494899,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 26.741178,
+     "n": 681,
+     "n_clusters": 266,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 89.709213,
+     "hi": 101.882574,
+     "image_hi": 99.754839,
+     "image_lo": 80.573535,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 79.182765,
+     "n": 681,
+     "n_clusters": 266,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 93.492931,
+     "hi": 100.059453,
+     "image_hi": 96.997978,
+     "image_lo": 90.023995,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 88.631734,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "n": 681,
+    "n_clusters": 266,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 4,
+     "ClinicDB": 46,
+     "ColonDB": 16,
+     "Kvasir": 100
+    },
+    "pi": {
+     "est": 39.675632,
+     "hi": 59.643596,
+     "image_hi": 50.844752,
+     "image_lo": 27.291195,
+     "label": "published prior share P/G",
+     "lo": -0.668251,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "rho_Mismatched": {
+     "est": 3.136654,
+     "hi": 3.998757,
+     "image_hi": 3.861265,
+     "image_lo": 2.405136,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 1.982932,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "rho_SizeBlind": {
+     "est": 2.387432,
+     "hi": 3.389022,
+     "image_hi": 3.160935,
+     "image_lo": 1.62337,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.748566,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "rho_SizeOnly": {
+     "est": -0.087347,
+     "hi": 0.935266,
+     "image_hi": 0.480045,
+     "image_lo": -0.656687,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -1.171592,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "rho_TextFree": {
+     "est": 2.82459,
+     "hi": 3.605483,
+     "image_hi": 3.534779,
+     "image_lo": 2.111287,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.671951,
+     "n": 681,
+     "n_clusters": 266
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 72.38172,
+      "est": -4.843664,
+      "hi": -2.846055,
+      "image_hi": -3.802582,
+      "image_lo": -5.910902,
+      "label": "released + image-only describer",
+      "lo": -7.968248,
+      "n": 681,
+      "n_clusters": 266
+     },
+     "EdgeCut": {
+      "dsc": 73.835379,
+      "est": -3.390005,
+      "hi": -1.890207,
+      "image_hi": -2.385709,
+      "image_lo": -4.448709,
+      "label": "edge-aligned cut",
+      "lo": -4.658752,
+      "n": 681,
+      "n_clusters": 266
+     },
+     "RelEmpty": {
+      "dsc": 63.20728,
+      "est": -14.018104,
+      "hi": -11.11484,
+      "image_hi": -12.405779,
+      "image_lo": -15.634835,
+      "label": "released, empty caption",
+      "lo": -16.796028,
+      "n": 681,
+      "n_clusters": 266
+     },
+     "RetLeak": {
+      "dsc": 76.002684,
+      "est": -1.2227,
+      "hi": 0.263667,
+      "image_hi": -0.436951,
+      "image_lo": -2.006022,
+      "label": "retrained, leaked caption",
+      "lo": -2.513117,
+      "n": 681,
+      "n_clusters": 266
+     },
+     "TextFree": {
+      "dsc": 72.652136,
+      "est": -4.573247,
+      "hi": -3.076774,
+      "image_hi": -3.516308,
+      "image_lo": -5.674285,
+      "label": "text-free training",
+      "lo": -6.640374,
+      "n": 681,
+      "n_clusters": 266
+     },
+     "XS": {
+      "dsc": 74.591387,
+      "est": -2.633997,
+      "hi": -1.380681,
+      "image_hi": -1.677427,
+      "image_lo": -3.616094,
+      "label": "ExtentSeg",
+      "lo": -4.042065,
+      "n": 681,
+      "n_clusters": 266,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 73.848687,
+      "est": -3.376696,
+      "hi": -2.253457,
+      "image_hi": -2.351964,
+      "image_lo": -4.39279,
+      "label": "ExtentSeg, no area loss",
+      "lo": -4.874168,
+      "n": 681,
+      "n_clusters": 266,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 74.086463,
+      "est": -3.138921,
+      "hi": -1.817917,
+      "image_hi": -2.100021,
+      "image_lo": -4.193596,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -5.037176,
+      "n": 681,
+      "n_clusters": 266,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 75.8472,
+      "est": -1.378184,
+      "hi": -0.171946,
+      "image_hi": -0.499035,
+      "image_lo": -2.266712,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.45912,
+      "n": 681,
+      "n_clusters": 266,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 73.684708,
+      "est": -3.540676,
+      "hi": -2.346732,
+      "image_hi": -2.521203,
+      "image_lo": -4.577026,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -5.047596,
+      "n": 681,
+      "n_clusters": 266,
+      "seeds": 3
+     }
+    }
+   },
+   "dg": {
+    "G": {
+     "est": 14.862113,
+     "hi": 18.16237,
+     "image_hi": 16.715263,
+     "image_lo": 13.038397,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.584575,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "N_ext": {
+     "est": 70.604666,
+     "hi": 80.512557,
+     "image_hi": 76.155578,
+     "image_lo": 64.923987,
+     "label": "extent necessity (abl_size)",
+     "lo": 63.172287,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "P": {
+     "est": 6.519922,
+     "hi": 11.095435,
+     "image_hi": 8.817731,
+     "image_lo": 4.235607,
+     "label": "published prior gain (shuffled - null)",
+     "lo": -0.072314,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "R2": {
+     "est": 34.895216,
+     "hi": 49.30537,
+     "image_hi": 44.600404,
+     "image_lo": 25.777375,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 23.929884,
+     "n": 581,
+     "n_clusters": 166,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 88.715283,
+     "hi": 101.932041,
+     "image_hi": 99.270206,
+     "image_lo": 79.212135,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 77.409135,
+     "n": 581,
+     "n_clusters": 166,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 94.101782,
+     "hi": 101.598172,
+     "image_hi": 97.824686,
+     "image_lo": 90.405556,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 88.799975,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "n": 581,
+    "n_clusters": 166,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 4,
+     "ClinicDB": 46,
+     "ColonDB": 16
+    },
+    "pi": {
+     "est": 43.869417,
+     "hi": 64.387968,
+     "image_hi": 55.22372,
+     "image_lo": 30.895641,
+     "label": "published prior share P/G",
+     "lo": -0.611126,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "rho_Mismatched": {
+     "est": 3.368111,
+     "hi": 4.33993,
+     "image_hi": 4.189527,
+     "image_lo": 2.541139,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.054325,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "rho_SizeBlind": {
+     "est": 2.700507,
+     "hi": 3.756311,
+     "image_hi": 3.58233,
+     "image_lo": 1.821593,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.788748,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "rho_SizeOnly": {
+     "est": -0.016505,
+     "hi": 1.202676,
+     "image_hi": 0.633661,
+     "image_lo": -0.633088,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -1.3013,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "rho_TextFree": {
+     "est": 3.094986,
+     "hi": 3.928896,
+     "image_hi": 3.90978,
+     "image_lo": 2.311307,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.795169,
+     "n": 581,
+     "n_clusters": 166
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 69.714515,
+      "est": -5.285506,
+      "hi": -2.959305,
+      "image_hi": -4.088615,
+      "image_lo": -6.540807,
+      "label": "released + image-only describer",
+      "lo": -9.242956,
+      "n": 581,
+      "n_clusters": 166
+     },
+     "EdgeCut": {
+      "dsc": 71.40991,
+      "est": -3.590111,
+      "hi": -1.893582,
+      "image_hi": -2.459678,
+      "image_lo": -4.753564,
+      "label": "edge-aligned cut",
+      "lo": -4.967253,
+      "n": 581,
+      "n_clusters": 166
+     },
+     "RelEmpty": {
+      "dsc": 60.137909,
+      "est": -14.862113,
+      "hi": -11.584575,
+      "image_hi": -13.038397,
+      "image_lo": -16.715263,
+      "label": "released, empty caption",
+      "lo": -18.16237,
+      "n": 581,
+      "n_clusters": 166
+     },
+     "RetLeak": {
+      "dsc": 73.64608,
+      "est": -1.353941,
+      "hi": 0.406275,
+      "image_hi": -0.429102,
+      "image_lo": -2.248407,
+      "label": "retrained, leaked caption",
+      "lo": -2.818942,
+      "n": 581,
+      "n_clusters": 166
+     },
+     "TextFree": {
+      "dsc": 70.140242,
+      "est": -4.85978,
+      "hi": -3.125965,
+      "image_hi": -3.610471,
+      "image_lo": -6.121654,
+      "label": "text-free training",
+      "lo": -7.437021,
+      "n": 581,
+      "n_clusters": 166
+     },
+     "XS": {
+      "dsc": 72.260398,
+      "est": -2.739623,
+      "hi": -1.260421,
+      "image_hi": -1.60527,
+      "image_lo": -3.838227,
+      "label": "ExtentSeg",
+      "lo": -4.465683,
+      "n": 581,
+      "n_clusters": 166,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 71.424152,
+      "est": -3.57587,
+      "hi": -2.284702,
+      "image_hi": -2.357221,
+      "image_lo": -4.756031,
+      "label": "ExtentSeg, no area loss",
+      "lo": -5.442643,
+      "n": 581,
+      "n_clusters": 166,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 71.673515,
+      "est": -3.326506,
+      "hi": -1.783766,
+      "image_hi": -2.090039,
+      "image_lo": -4.506617,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -5.731063,
+      "n": 581,
+      "n_clusters": 166,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 73.638884,
+      "est": -1.361137,
+      "hi": 0.074207,
+      "image_hi": -0.332969,
+      "image_lo": -2.357702,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.616792,
+      "n": 581,
+      "n_clusters": 166,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 71.263828,
+      "est": -3.736193,
+      "hi": -2.346246,
+      "image_hi": -2.526402,
+      "image_lo": -4.901757,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -5.603404,
+      "n": 581,
+      "n_clusters": 166,
+      "seeds": 3
+     }
+    }
+   }
+  },
+  "clu06": {
+   "all": {
+    "G": {
+     "est": 14.018104,
+     "hi": 16.571793,
+     "image_hi": 15.634835,
+     "image_lo": 12.405779,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.31836,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "N_ext": {
+     "est": 68.813691,
+     "hi": 77.147028,
+     "image_hi": 74.201235,
+     "image_lo": 63.304192,
+     "label": "extent necessity (abl_size)",
+     "lo": 62.166974,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "P": {
+     "est": 5.561771,
+     "hi": 9.169568,
+     "image_hi": 7.613,
+     "image_lo": 3.528886,
+     "label": "published prior gain (shuffled - null)",
+     "lo": 0.587116,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "R2": {
+     "est": 37.422881,
+     "hi": 51.484154,
+     "image_hi": 46.831933,
+     "image_lo": 28.494899,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 26.279114,
+     "n": 681,
+     "n_clusters": 273,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 89.709213,
+     "hi": 101.805868,
+     "image_hi": 99.754839,
+     "image_lo": 80.573535,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 77.867034,
+     "n": 681,
+     "n_clusters": 273,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 93.492931,
+     "hi": 99.354289,
+     "image_hi": 96.997978,
+     "image_lo": 90.023995,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 88.876576,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "n": 681,
+    "n_clusters": 273,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 4,
+     "ClinicDB": 46,
+     "ColonDB": 23,
+     "Kvasir": 100
+    },
+    "pi": {
+     "est": 39.675632,
+     "hi": 58.559795,
+     "image_hi": 50.844752,
+     "image_lo": 27.291195,
+     "label": "published prior share P/G",
+     "lo": 4.911402,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "rho_Mismatched": {
+     "est": 3.136654,
+     "hi": 3.956675,
+     "image_hi": 3.861265,
+     "image_lo": 2.405136,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.055317,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "rho_SizeBlind": {
+     "est": 2.387432,
+     "hi": 3.458575,
+     "image_hi": 3.160935,
+     "image_lo": 1.62337,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.788346,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "rho_SizeOnly": {
+     "est": -0.087347,
+     "hi": 0.934787,
+     "image_hi": 0.480045,
+     "image_lo": -0.656687,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -0.997375,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "rho_TextFree": {
+     "est": 2.82459,
+     "hi": 3.621607,
+     "image_hi": 3.534779,
+     "image_lo": 2.111287,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.661466,
+     "n": 681,
+     "n_clusters": 273
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 72.38172,
+      "est": -4.843664,
+      "hi": -2.914935,
+      "image_hi": -3.802582,
+      "image_lo": -5.910902,
+      "label": "released + image-only describer",
+      "lo": -7.709653,
+      "n": 681,
+      "n_clusters": 273
+     },
+     "EdgeCut": {
+      "dsc": 73.835379,
+      "est": -3.390005,
+      "hi": -1.726498,
+      "image_hi": -2.385709,
+      "image_lo": -4.448709,
+      "label": "edge-aligned cut",
+      "lo": -4.730962,
+      "n": 681,
+      "n_clusters": 273
+     },
+     "RelEmpty": {
+      "dsc": 63.20728,
+      "est": -14.018104,
+      "hi": -11.31836,
+      "image_hi": -12.405779,
+      "image_lo": -15.634835,
+      "label": "released, empty caption",
+      "lo": -16.571793,
+      "n": 681,
+      "n_clusters": 273
+     },
+     "RetLeak": {
+      "dsc": 76.002684,
+      "est": -1.2227,
+      "hi": 0.24851,
+      "image_hi": -0.436951,
+      "image_lo": -2.006022,
+      "label": "retrained, leaked caption",
+      "lo": -2.609466,
+      "n": 681,
+      "n_clusters": 273
+     },
+     "TextFree": {
+      "dsc": 72.652136,
+      "est": -4.573247,
+      "hi": -3.166803,
+      "image_hi": -3.516308,
+      "image_lo": -5.674285,
+      "label": "text-free training",
+      "lo": -6.53535,
+      "n": 681,
+      "n_clusters": 273
+     },
+     "XS": {
+      "dsc": 74.591387,
+      "est": -2.633997,
+      "hi": -1.458757,
+      "image_hi": -1.677427,
+      "image_lo": -3.616094,
+      "label": "ExtentSeg",
+      "lo": -3.954768,
+      "n": 681,
+      "n_clusters": 273,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 73.848687,
+      "est": -3.376696,
+      "hi": -2.286981,
+      "image_hi": -2.351964,
+      "image_lo": -4.39279,
+      "label": "ExtentSeg, no area loss",
+      "lo": -4.886123,
+      "n": 681,
+      "n_clusters": 273,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 74.086463,
+      "est": -3.138921,
+      "hi": -1.846501,
+      "image_hi": -2.100021,
+      "image_lo": -4.193596,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -4.9124,
+      "n": 681,
+      "n_clusters": 273,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 75.8472,
+      "est": -1.378184,
+      "hi": -0.313468,
+      "image_hi": -0.499035,
+      "image_lo": -2.266712,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.383203,
+      "n": 681,
+      "n_clusters": 273,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 73.684708,
+      "est": -3.540676,
+      "hi": -2.402112,
+      "image_hi": -2.521203,
+      "image_lo": -4.577026,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -5.022315,
+      "n": 681,
+      "n_clusters": 273,
+      "seeds": 3
+     }
+    }
+   },
+   "dg": {
+    "G": {
+     "est": 14.862113,
+     "hi": 18.009794,
+     "image_hi": 16.715263,
+     "image_lo": 13.038397,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.871632,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "N_ext": {
+     "est": 70.604666,
+     "hi": 80.353388,
+     "image_hi": 76.155578,
+     "image_lo": 64.923987,
+     "label": "extent necessity (abl_size)",
+     "lo": 63.399681,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "P": {
+     "est": 6.519922,
+     "hi": 10.615258,
+     "image_hi": 8.817731,
+     "image_lo": 4.235607,
+     "label": "published prior gain (shuffled - null)",
+     "lo": 0.738856,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "R2": {
+     "est": 34.895216,
+     "hi": 49.386464,
+     "image_hi": 44.600404,
+     "image_lo": 25.777375,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 23.67221,
+     "n": 581,
+     "n_clusters": 173,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 88.715283,
+     "hi": 101.721478,
+     "image_hi": 99.270206,
+     "image_lo": 79.212135,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 76.087585,
+     "n": 581,
+     "n_clusters": 173,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 94.101782,
+     "hi": 100.70066,
+     "image_hi": 97.824686,
+     "image_lo": 90.405556,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 89.095414,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "n": 581,
+    "n_clusters": 173,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 4,
+     "ClinicDB": 46,
+     "ColonDB": 23
+    },
+    "pi": {
+     "est": 43.869417,
+     "hi": 63.069569,
+     "image_hi": 55.22372,
+     "image_lo": 30.895641,
+     "label": "published prior share P/G",
+     "lo": 5.997846,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "rho_Mismatched": {
+     "est": 3.368111,
+     "hi": 4.292415,
+     "image_hi": 4.189527,
+     "image_lo": 2.541139,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.134756,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "rho_SizeBlind": {
+     "est": 2.700507,
+     "hi": 3.848142,
+     "image_hi": 3.58233,
+     "image_lo": 1.821593,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.843777,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "rho_SizeOnly": {
+     "est": -0.016505,
+     "hi": 1.189078,
+     "image_hi": 0.633661,
+     "image_lo": -0.633088,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -1.084843,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "rho_TextFree": {
+     "est": 3.094986,
+     "hi": 3.949837,
+     "image_hi": 3.90978,
+     "image_lo": 2.311307,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.809202,
+     "n": 581,
+     "n_clusters": 173
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 69.714515,
+      "est": -5.285506,
+      "hi": -3.036116,
+      "image_hi": -4.088615,
+      "image_lo": -6.540807,
+      "label": "released + image-only describer",
+      "lo": -8.92408,
+      "n": 581,
+      "n_clusters": 173
+     },
+     "EdgeCut": {
+      "dsc": 71.40991,
+      "est": -3.590111,
+      "hi": -1.658108,
+      "image_hi": -2.459678,
+      "image_lo": -4.753564,
+      "label": "edge-aligned cut",
+      "lo": -5.101011,
+      "n": 581,
+      "n_clusters": 173
+     },
+     "RelEmpty": {
+      "dsc": 60.137909,
+      "est": -14.862113,
+      "hi": -11.871632,
+      "image_hi": -13.038397,
+      "image_lo": -16.715263,
+      "label": "released, empty caption",
+      "lo": -18.009794,
+      "n": 581,
+      "n_clusters": 173
+     },
+     "RetLeak": {
+      "dsc": 73.64608,
+      "est": -1.353941,
+      "hi": 0.398675,
+      "image_hi": -0.429102,
+      "image_lo": -2.248407,
+      "label": "retrained, leaked caption",
+      "lo": -2.962867,
+      "n": 581,
+      "n_clusters": 173
+     },
+     "TextFree": {
+      "dsc": 70.140242,
+      "est": -4.85978,
+      "hi": -3.22693,
+      "image_hi": -3.610471,
+      "image_lo": -6.121654,
+      "label": "text-free training",
+      "lo": -7.368475,
+      "n": 581,
+      "n_clusters": 173
+     },
+     "XS": {
+      "dsc": 72.260398,
+      "est": -2.739623,
+      "hi": -1.365581,
+      "image_hi": -1.60527,
+      "image_lo": -3.838227,
+      "label": "ExtentSeg",
+      "lo": -4.358172,
+      "n": 581,
+      "n_clusters": 173,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 71.424152,
+      "est": -3.57587,
+      "hi": -2.321105,
+      "image_hi": -2.357221,
+      "image_lo": -4.756031,
+      "label": "ExtentSeg, no area loss",
+      "lo": -5.497887,
+      "n": 581,
+      "n_clusters": 173,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 71.673515,
+      "est": -3.326506,
+      "hi": -1.820494,
+      "image_hi": -2.090039,
+      "image_lo": -4.506617,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -5.557675,
+      "n": 581,
+      "n_clusters": 173,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 73.638884,
+      "est": -1.361137,
+      "hi": -0.11553,
+      "image_hi": -0.332969,
+      "image_lo": -2.357702,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.548369,
+      "n": 581,
+      "n_clusters": 173,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 71.263828,
+      "est": -3.736193,
+      "hi": -2.415813,
+      "image_hi": -2.526402,
+      "image_lo": -4.901757,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -5.574788,
+      "n": 581,
+      "n_clusters": 173,
+      "seeds": 3
+     }
+    }
+   }
+  },
+  "clu06_split": {
+   "all": {
+    "G": {
+     "est": 14.018104,
+     "hi": 16.569956,
+     "image_hi": 15.634835,
+     "image_lo": 12.405779,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.467403,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "N_ext": {
+     "est": 68.813691,
+     "hi": 76.301334,
+     "image_hi": 74.201235,
+     "image_lo": 63.304192,
+     "label": "extent necessity (abl_size)",
+     "lo": 62.103182,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "P": {
+     "est": 5.561771,
+     "hi": 9.120845,
+     "image_hi": 7.613,
+     "image_lo": 3.528886,
+     "label": "published prior gain (shuffled - null)",
+     "lo": 1.048971,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "R2": {
+     "est": 37.422881,
+     "hi": 51.11052,
+     "image_hi": 46.831933,
+     "image_lo": 28.494899,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 26.156687,
+     "n": 681,
+     "n_clusters": 275,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 89.709213,
+     "hi": 101.641231,
+     "image_hi": 99.754839,
+     "image_lo": 80.573535,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 78.127056,
+     "n": 681,
+     "n_clusters": 275,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 93.492931,
+     "hi": 98.930086,
+     "image_hi": 96.997978,
+     "image_lo": 90.023995,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 88.865692,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "n": 681,
+    "n_clusters": 275,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 6,
+     "ClinicDB": 46,
+     "ColonDB": 23,
+     "Kvasir": 100
+    },
+    "pi": {
+     "est": 39.675632,
+     "hi": 57.935012,
+     "image_hi": 50.844752,
+     "image_lo": 27.291195,
+     "label": "published prior share P/G",
+     "lo": 8.837226,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "rho_Mismatched": {
+     "est": 3.136654,
+     "hi": 3.969741,
+     "image_hi": 3.861265,
+     "image_lo": 2.405136,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.15956,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "rho_SizeBlind": {
+     "est": 2.387432,
+     "hi": 3.468938,
+     "image_hi": 3.160935,
+     "image_lo": 1.62337,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.971472,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "rho_SizeOnly": {
+     "est": -0.087347,
+     "hi": 0.853647,
+     "image_hi": 0.480045,
+     "image_lo": -0.656687,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -0.991575,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "rho_TextFree": {
+     "est": 2.82459,
+     "hi": 3.603057,
+     "image_hi": 3.534779,
+     "image_lo": 2.111287,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.814965,
+     "n": 681,
+     "n_clusters": 275
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 72.38172,
+      "est": -4.843664,
+      "hi": -2.937984,
+      "image_hi": -3.802582,
+      "image_lo": -5.910902,
+      "label": "released + image-only describer",
+      "lo": -7.427064,
+      "n": 681,
+      "n_clusters": 275
+     },
+     "EdgeCut": {
+      "dsc": 73.835379,
+      "est": -3.390005,
+      "hi": -1.953956,
+      "image_hi": -2.385709,
+      "image_lo": -4.448709,
+      "label": "edge-aligned cut",
+      "lo": -4.71743,
+      "n": 681,
+      "n_clusters": 275
+     },
+     "RelEmpty": {
+      "dsc": 63.20728,
+      "est": -14.018104,
+      "hi": -11.467403,
+      "image_hi": -12.405779,
+      "image_lo": -15.634835,
+      "label": "released, empty caption",
+      "lo": -16.569956,
+      "n": 681,
+      "n_clusters": 275
+     },
+     "RetLeak": {
+      "dsc": 76.002684,
+      "est": -1.2227,
+      "hi": 0.037817,
+      "image_hi": -0.436951,
+      "image_lo": -2.006022,
+      "label": "retrained, leaked caption",
+      "lo": -2.546298,
+      "n": 681,
+      "n_clusters": 275
+     },
+     "TextFree": {
+      "dsc": 72.652136,
+      "est": -4.573247,
+      "hi": -3.232111,
+      "image_hi": -3.516308,
+      "image_lo": -5.674285,
+      "label": "text-free training",
+      "lo": -6.252768,
+      "n": 681,
+      "n_clusters": 275
+     },
+     "XS": {
+      "dsc": 74.591387,
+      "est": -2.633997,
+      "hi": -1.556159,
+      "image_hi": -1.677427,
+      "image_lo": -3.616094,
+      "label": "ExtentSeg",
+      "lo": -3.857944,
+      "n": 681,
+      "n_clusters": 275,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 73.848687,
+      "est": -3.376696,
+      "hi": -2.405113,
+      "image_hi": -2.351964,
+      "image_lo": -4.39279,
+      "label": "ExtentSeg, no area loss",
+      "lo": -4.581747,
+      "n": 681,
+      "n_clusters": 275,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 74.086463,
+      "est": -3.138921,
+      "hi": -1.93079,
+      "image_hi": -2.100021,
+      "image_lo": -4.193596,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -4.63993,
+      "n": 681,
+      "n_clusters": 275,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 75.8472,
+      "est": -1.378184,
+      "hi": -0.408901,
+      "image_hi": -0.499035,
+      "image_lo": -2.266712,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.338227,
+      "n": 681,
+      "n_clusters": 275,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 73.684708,
+      "est": -3.540676,
+      "hi": -2.441485,
+      "image_hi": -2.521203,
+      "image_lo": -4.577026,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -4.88891,
+      "n": 681,
+      "n_clusters": 275,
+      "seeds": 3
+     }
+    }
+   },
+   "dg": {
+    "G": {
+     "est": 14.862113,
+     "hi": 17.891264,
+     "image_hi": 16.715263,
+     "image_lo": 13.038397,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.957196,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "N_ext": {
+     "est": 70.604666,
+     "hi": 79.096236,
+     "image_hi": 76.155578,
+     "image_lo": 64.923987,
+     "label": "extent necessity (abl_size)",
+     "lo": 63.355853,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "P": {
+     "est": 6.519922,
+     "hi": 10.65035,
+     "image_hi": 8.817731,
+     "image_lo": 4.235607,
+     "label": "published prior gain (shuffled - null)",
+     "lo": 1.385727,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "R2": {
+     "est": 34.895216,
+     "hi": 49.079897,
+     "image_hi": 44.600404,
+     "image_lo": 25.777375,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 23.290158,
+     "n": 581,
+     "n_clusters": 175,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 88.715283,
+     "hi": 101.416744,
+     "image_hi": 99.270206,
+     "image_lo": 79.212135,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 76.054988,
+     "n": 581,
+     "n_clusters": 175,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 94.101782,
+     "hi": 100.091214,
+     "image_hi": 97.824686,
+     "image_lo": 90.405556,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 89.130231,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "n": 581,
+    "n_clusters": 175,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 6,
+     "ClinicDB": 46,
+     "ColonDB": 23
+    },
+    "pi": {
+     "est": 43.869417,
+     "hi": 62.833277,
+     "image_hi": 55.22372,
+     "image_lo": 30.895641,
+     "label": "published prior share P/G",
+     "lo": 10.824798,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "rho_Mismatched": {
+     "est": 3.368111,
+     "hi": 4.310072,
+     "image_hi": 4.189527,
+     "image_lo": 2.541139,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.260832,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "rho_SizeBlind": {
+     "est": 2.700507,
+     "hi": 3.900484,
+     "image_hi": 3.58233,
+     "image_lo": 1.821593,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 1.098017,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "rho_SizeOnly": {
+     "est": -0.016505,
+     "hi": 1.094722,
+     "image_hi": 0.633661,
+     "image_lo": -0.633088,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -1.077786,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "rho_TextFree": {
+     "est": 3.094986,
+     "hi": 3.926523,
+     "image_hi": 3.90978,
+     "image_lo": 2.311307,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.980244,
+     "n": 581,
+     "n_clusters": 175
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 69.714515,
+      "est": -5.285506,
+      "hi": -3.059496,
+      "image_hi": -4.088615,
+      "image_lo": -6.540807,
+      "label": "released + image-only describer",
+      "lo": -8.439354,
+      "n": 581,
+      "n_clusters": 175
+     },
+     "EdgeCut": {
+      "dsc": 71.40991,
+      "est": -3.590111,
+      "hi": -1.915803,
+      "image_hi": -2.459678,
+      "image_lo": -4.753564,
+      "label": "edge-aligned cut",
+      "lo": -5.076322,
+      "n": 581,
+      "n_clusters": 175
+     },
+     "RelEmpty": {
+      "dsc": 60.137909,
+      "est": -14.862113,
+      "hi": -11.957196,
+      "image_hi": -13.038397,
+      "image_lo": -16.715263,
+      "label": "released, empty caption",
+      "lo": -17.891264,
+      "n": 581,
+      "n_clusters": 175
+     },
+     "RetLeak": {
+      "dsc": 73.64608,
+      "est": -1.353941,
+      "hi": 0.135386,
+      "image_hi": -0.429102,
+      "image_lo": -2.248407,
+      "label": "retrained, leaked caption",
+      "lo": -2.881554,
+      "n": 581,
+      "n_clusters": 175
+     },
+     "TextFree": {
+      "dsc": 70.140242,
+      "est": -4.85978,
+      "hi": -3.309373,
+      "image_hi": -3.610471,
+      "image_lo": -6.121654,
+      "label": "text-free training",
+      "lo": -6.938693,
+      "n": 581,
+      "n_clusters": 175
+     },
+     "XS": {
+      "dsc": 72.260398,
+      "est": -2.739623,
+      "hi": -1.485535,
+      "image_hi": -1.60527,
+      "image_lo": -3.838227,
+      "label": "ExtentSeg",
+      "lo": -4.186611,
+      "n": 581,
+      "n_clusters": 175,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 71.424152,
+      "est": -3.57587,
+      "hi": -2.443347,
+      "image_hi": -2.357221,
+      "image_lo": -4.756031,
+      "label": "ExtentSeg, no area loss",
+      "lo": -5.077043,
+      "n": 581,
+      "n_clusters": 175,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 71.673515,
+      "est": -3.326506,
+      "hi": -1.919298,
+      "image_hi": -2.090039,
+      "image_lo": -4.506617,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -5.157469,
+      "n": 581,
+      "n_clusters": 175,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 73.638884,
+      "est": -1.361137,
+      "hi": -0.225465,
+      "image_hi": -0.332969,
+      "image_lo": -2.357702,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.481921,
+      "n": 581,
+      "n_clusters": 175,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 71.263828,
+      "est": -3.736193,
+      "hi": -2.458062,
+      "image_hi": -2.526402,
+      "image_lo": -4.901757,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -5.34063,
+      "n": 581,
+      "n_clusters": 175,
+      "seeds": 3
+     }
+    }
+   }
+  },
+  "clu07": {
+   "all": {
+    "G": {
+     "est": 14.018104,
+     "hi": 16.39191,
+     "image_hi": 15.634835,
+     "image_lo": 12.405779,
+     "label": "published text gain (oracle - null)",
+     "lo": 11.515334,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "N_ext": {
+     "est": 68.813691,
+     "hi": 75.251604,
+     "image_hi": 74.201235,
+     "image_lo": 63.304192,
+     "label": "extent necessity (abl_size)",
+     "lo": 62.092601,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "P": {
+     "est": 5.561771,
+     "hi": 8.91861,
+     "image_hi": 7.613,
+     "image_lo": 3.528886,
+     "label": "published prior gain (shuffled - null)",
+     "lo": 1.203525,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "R2": {
+     "est": 37.422881,
+     "hi": 53.112334,
+     "image_hi": 46.831933,
+     "image_lo": 28.494899,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 25.009415,
+     "n": 681,
+     "n_clusters": 298,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 89.709213,
+     "hi": 101.433976,
+     "image_hi": 99.754839,
+     "image_lo": 80.573535,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 78.001673,
+     "n": 681,
+     "n_clusters": 298,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 93.492931,
+     "hi": 99.457642,
+     "image_hi": 96.997978,
+     "image_lo": 90.023995,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 88.742166,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "n": 681,
+    "n_clusters": 298,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 5,
+     "ClinicDB": 46,
+     "ColonDB": 47,
+     "Kvasir": 100
+    },
+    "pi": {
+     "est": 39.675632,
+     "hi": 57.954492,
+     "image_hi": 50.844752,
+     "image_lo": 27.291195,
+     "label": "published prior share P/G",
+     "lo": 9.971526,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "rho_Mismatched": {
+     "est": 3.136654,
+     "hi": 4.108069,
+     "image_hi": 3.861265,
+     "image_lo": 2.405136,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.00334,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "rho_SizeBlind": {
+     "est": 2.387432,
+     "hi": 3.666148,
+     "image_hi": 3.160935,
+     "image_lo": 1.62337,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.822658,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "rho_SizeOnly": {
+     "est": -0.087347,
+     "hi": 0.968649,
+     "image_hi": 0.480045,
+     "image_lo": -0.656687,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -0.958671,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "rho_TextFree": {
+     "est": 2.82459,
+     "hi": 3.766997,
+     "image_hi": 3.534779,
+     "image_lo": 2.111287,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.706399,
+     "n": 681,
+     "n_clusters": 298
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 72.38172,
+      "est": -4.843664,
+      "hi": -3.101288,
+      "image_hi": -3.802582,
+      "image_lo": -5.910902,
+      "label": "released + image-only describer",
+      "lo": -7.327452,
+      "n": 681,
+      "n_clusters": 298
+     },
+     "EdgeCut": {
+      "dsc": 73.835379,
+      "est": -3.390005,
+      "hi": -1.750431,
+      "image_hi": -2.385709,
+      "image_lo": -4.448709,
+      "label": "edge-aligned cut",
+      "lo": -4.944081,
+      "n": 681,
+      "n_clusters": 298
+     },
+     "RelEmpty": {
+      "dsc": 63.20728,
+      "est": -14.018104,
+      "hi": -11.515334,
+      "image_hi": -12.405779,
+      "image_lo": -15.634835,
+      "label": "released, empty caption",
+      "lo": -16.39191,
+      "n": 681,
+      "n_clusters": 298
+     },
+     "RetLeak": {
+      "dsc": 76.002684,
+      "est": -1.2227,
+      "hi": 0.224494,
+      "image_hi": -0.436951,
+      "image_lo": -2.006022,
+      "label": "retrained, leaked caption",
+      "lo": -2.538505,
+      "n": 681,
+      "n_clusters": 298
+     },
+     "TextFree": {
+      "dsc": 72.652136,
+      "est": -4.573247,
+      "hi": -3.196993,
+      "image_hi": -3.516308,
+      "image_lo": -5.674285,
+      "label": "text-free training",
+      "lo": -6.238714,
+      "n": 681,
+      "n_clusters": 298
+     },
+     "XS": {
+      "dsc": 74.591387,
+      "est": -2.633997,
+      "hi": -1.445357,
+      "image_hi": -1.677427,
+      "image_lo": -3.616094,
+      "label": "ExtentSeg",
+      "lo": -3.859526,
+      "n": 681,
+      "n_clusters": 298,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 73.848687,
+      "est": -3.376696,
+      "hi": -2.200836,
+      "image_hi": -2.351964,
+      "image_lo": -4.39279,
+      "label": "ExtentSeg, no area loss",
+      "lo": -4.732773,
+      "n": 681,
+      "n_clusters": 298,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 74.086463,
+      "est": -3.138921,
+      "hi": -1.766407,
+      "image_hi": -2.100021,
+      "image_lo": -4.193596,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -4.772917,
+      "n": 681,
+      "n_clusters": 298,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 75.8472,
+      "est": -1.378184,
+      "hi": -0.262992,
+      "image_hi": -0.499035,
+      "image_lo": -2.266712,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.366515,
+      "n": 681,
+      "n_clusters": 298,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 73.684708,
+      "est": -3.540676,
+      "hi": -2.24996,
+      "image_hi": -2.521203,
+      "image_lo": -4.577026,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -4.907337,
+      "n": 681,
+      "n_clusters": 298,
+      "seeds": 3
+     }
+    }
+   },
+   "dg": {
+    "G": {
+     "est": 14.862113,
+     "hi": 17.630347,
+     "image_hi": 16.715263,
+     "image_lo": 13.038397,
+     "label": "published text gain (oracle - null)",
+     "lo": 12.039926,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "N_ext": {
+     "est": 70.604666,
+     "hi": 77.690168,
+     "image_hi": 76.155578,
+     "image_lo": 64.923987,
+     "label": "extent necessity (abl_size)",
+     "lo": 63.633706,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "P": {
+     "est": 6.519922,
+     "hi": 10.292337,
+     "image_hi": 8.817731,
+     "image_lo": 4.235607,
+     "label": "published prior gain (shuffled - null)",
+     "lo": 1.534402,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "R2": {
+     "est": 34.895216,
+     "hi": 51.328528,
+     "image_hi": 44.600404,
+     "image_lo": 25.777375,
+     "label": "G_nosize / G_orig (seed means)",
+     "lo": 21.882811,
+     "n": 581,
+     "n_clusters": 198,
+     "seeds": 3
+    },
+    "R3": {
+     "est": 88.715283,
+     "hi": 101.300361,
+     "image_hi": 99.270206,
+     "image_lo": 79.212135,
+     "label": "G_sizeonly / G_orig (seed means)",
+     "lo": 76.143998,
+     "n": 581,
+     "n_clusters": 198,
+     "seeds": 3
+    },
+    "S_ext": {
+     "est": 94.101782,
+     "hi": 100.740807,
+     "image_hi": 97.824686,
+     "image_lo": 90.405556,
+     "label": "extent sufficiency (x_sizeonly)",
+     "lo": 88.881505,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "n": 581,
+    "n_clusters": 198,
+    "n_clusters_per_stratum": {
+     "BKAI": 100,
+     "CVC300": 5,
+     "ClinicDB": 46,
+     "ColonDB": 47
+    },
+    "pi": {
+     "est": 43.869417,
+     "hi": 62.70216,
+     "image_hi": 55.22372,
+     "image_lo": 30.895641,
+     "label": "published prior share P/G",
+     "lo": 11.824956,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "rho_Mismatched": {
+     "est": 3.368111,
+     "hi": 4.477571,
+     "image_hi": 4.189527,
+     "image_lo": 2.541139,
+     "label": "null_shuffled - null_orig (seed means)",
+     "lo": 2.10443,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "rho_SizeBlind": {
+     "est": 2.700507,
+     "hi": 4.114347,
+     "image_hi": 3.58233,
+     "image_lo": 1.821593,
+     "label": "null_nosize - null_orig (seed means)",
+     "lo": 0.896852,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "rho_SizeOnly": {
+     "est": -0.016505,
+     "hi": 1.241466,
+     "image_hi": 0.633661,
+     "image_lo": -0.633088,
+     "label": "null_sizeonly - null_orig (seed means)",
+     "lo": -1.017829,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "rho_TextFree": {
+     "est": 3.094986,
+     "hi": 4.153821,
+     "image_hi": 3.90978,
+     "image_lo": 2.311307,
+     "label": "null_null - null_orig (seed means)",
+     "lo": 1.809519,
+     "n": 581,
+     "n_clusters": 198
+    },
+    "table5": {
+     "Describer": {
+      "dsc": 69.714515,
+      "est": -5.285506,
+      "hi": -3.24746,
+      "image_hi": -4.088615,
+      "image_lo": -6.540807,
+      "label": "released + image-only describer",
+      "lo": -8.347354,
+      "n": 581,
+      "n_clusters": 198
+     },
+     "EdgeCut": {
+      "dsc": 71.40991,
+      "est": -3.590111,
+      "hi": -1.690411,
+      "image_hi": -2.459678,
+      "image_lo": -4.753564,
+      "label": "edge-aligned cut",
+      "lo": -5.33398,
+      "n": 581,
+      "n_clusters": 198
+     },
+     "RelEmpty": {
+      "dsc": 60.137909,
+      "est": -14.862113,
+      "hi": -12.039926,
+      "image_hi": -13.038397,
+      "image_lo": -16.715263,
+      "label": "released, empty caption",
+      "lo": -17.630347,
+      "n": 581,
+      "n_clusters": 198
+     },
+     "RetLeak": {
+      "dsc": 73.64608,
+      "est": -1.353941,
+      "hi": 0.364934,
+      "image_hi": -0.429102,
+      "image_lo": -2.248407,
+      "label": "retrained, leaked caption",
+      "lo": -2.878556,
+      "n": 581,
+      "n_clusters": 198
+     },
+     "TextFree": {
+      "dsc": 70.140242,
+      "est": -4.85978,
+      "hi": -3.271514,
+      "image_hi": -3.610471,
+      "image_lo": -6.121654,
+      "label": "text-free training",
+      "lo": -6.860965,
+      "n": 581,
+      "n_clusters": 198
+     },
+     "XS": {
+      "dsc": 72.260398,
+      "est": -2.739623,
+      "hi": -1.338992,
+      "image_hi": -1.60527,
+      "image_lo": -3.838227,
+      "label": "ExtentSeg",
+      "lo": -4.19908,
+      "n": 581,
+      "n_clusters": 198,
+      "seeds": 3
+     },
+     "XSnoA": {
+      "dsc": 71.424152,
+      "est": -3.57587,
+      "hi": -2.206669,
+      "image_hi": -2.357221,
+      "image_lo": -4.756031,
+      "label": "ExtentSeg, no area loss",
+      "lo": -5.248734,
+      "n": 581,
+      "n_clusters": 198,
+      "seeds": 3
+     },
+     "XSnoE": {
+      "dsc": 71.673515,
+      "est": -3.326506,
+      "hi": -1.741676,
+      "image_hi": -2.090039,
+      "image_lo": -4.506617,
+      "label": "ExtentSeg architecture, no extent input",
+      "lo": -5.326996,
+      "n": 581,
+      "n_clusters": 198,
+      "seeds": 3
+     },
+     "XStrue": {
+      "dsc": 73.638884,
+      "est": -1.361137,
+      "hi": -0.030112,
+      "image_hi": -0.332969,
+      "image_lo": -2.357702,
+      "label": "ExtentSeg, true extent",
+      "lo": -2.517398,
+      "n": 581,
+      "n_clusters": 198,
+      "seeds": 3
+     },
+     "XSwithheld": {
+      "dsc": 71.263828,
+      "est": -3.736193,
+      "hi": -2.237449,
+      "image_hi": -2.526402,
+      "image_lo": -4.901757,
+      "label": "ExtentSeg, extent withheld",
+      "lo": -5.389024,
+      "n": 581,
+      "n_clusters": 198,
+      "seeds": 3
+     }
+    }
+   }
+  }
+ },
+ "inputs": {
+  "data/scores/area_rules_barepool.parquet": "46b9de68dbafa992320c1c1f781b3d300b79d906ae0d317f2b596cf0ecbf3036",
+  "data/scores/image_dims.json": "c9dee0d320e73f664705671e4d14be1dce714ad94ae173dae29ea4230902b695",
+  "data/scores/p1fix_amend1.json": "2920867e27efa820f5be5de130c83e8e055f8d152f73176f2a39a6204954a9de",
+  "data/scores/p1fix_hier_bootstrap.json": "5ef16e1aac59e1e08ba96229cdcf988635f1c14c87c7934c7b5b59745af8dae8",
+  "data/scores/p1fix_suff_nec.json": "c0e88ecde140b556787dcaf1b1fcd405d2a378460418ecfc10ff5a0255520108",
+  "data/scores/reclmis_scores/null.csv": "a1bfa965669d806797609a472ab0fbec3a9434925483565b7444fc0f80c96eb9",
+  "data/scores/reclmis_scores/oracle.csv": "7501ff5c1b0e675b4ee5a419eb77efa7815ad396fc9a5228c21051a789609726",
+  "data/scores/reclmis_scores/shuffled.csv": "0f1cfb876defb37765355ae7f78185ab02323ba826cbda0202a5da0bbf44e1d7",
+  "data/scores/reclmis_scores/x_abllobe.csv": "0f6f4027a7d75ce659ebb0c54126e781a3665d0338e245e47836c994b3df4c42",
+  "data/scores/reclmis_scores/x_abllobe_lvit.csv": "d37dcfbbef666312b56f895c6b2f6e32c37f36e4f7b2273102407e63b569e9da",
+  "data/scores/reclmis_scores/x_lobeonly_lvit.csv": "e3553c94d8076c9197bbfd56dbad63265fd724738949bfbeeb60313035b70eee",
+  "data/scores/reclmis_scores/x_lvit_original.csv": "f105aa396a01e6538d583fde4229e0001e50344965185b97df438f9caeb14e4b",
+  "data/scores/scores_BUSI__BUSI__brt_nosize_s1.parquet": "e68b52c152e59dc11a4238f1949033720a71727ecb69fde970063c20babf75fb",
+  "data/scores/scores_BUSI__BUSI__brt_nosize_s2.parquet": "1183314304ac2e2d8b065884e4898fc7a1d1bfe37b5980af48b66c745c8bc47a",
+  "data/scores/scores_BUSI__BUSI__brt_nosize_s3.parquet": "af701d1ba570af942a85bf956ef9adcc3f80ea4e22fc2f4ad7fba61cf7ee2b4b",
+  "data/scores/scores_BUSI__BUSI__brt_null_s1.parquet": "65165a836a39f49751a5c3b5b57f7f036a1962a1624dee69baf8c933d6bf60b0",
+  "data/scores/scores_BUSI__BUSI__brt_null_s2.parquet": "1a617df7934e5fdda8e6b9f5117e29b9a9d45f313529fcf083000319808dd138",
+  "data/scores/scores_BUSI__BUSI__brt_null_s3.parquet": "b98955496cd621267f73545fb1de4f68420d772ba9e4c528ec33753762c9e6cc",
+  "data/scores/scores_BUSI__BUSI__brt_orig_s1.parquet": "87d46f84e06a8c13719d6ba39c44c6681e479a25ed9a8f45e7823a1bfd5cf0a4",
+  "data/scores/scores_BUSI__BUSI__brt_orig_s2.parquet": "c04a7f71da9947c96628048d2e74ca979a2b215f61df9e21d0c235cc50814b21",
+  "data/scores/scores_BUSI__BUSI__brt_orig_s3.parquet": "4532e1fe4002f9b61996e2f353609748554eb6f96fc20106ff6e909e0d9ff647",
+  "data/scores/scores_BUSI__BUSI__brt_shuffled_s1.parquet": "275fba6c598ef9dc923f39185960a13cd5a455814cb4bca9ded12d20c972e8b2",
+  "data/scores/scores_BUSI__BUSI__brt_shuffled_s2.parquet": "77c14ee2c968856104fe60190f238a0694109e89f2eabb1d906e6a9f4838351e",
+  "data/scores/scores_BUSI__BUSI__brt_shuffled_s3.parquet": "907db199dd8a469071d0e27557fc1b6d5edb584db8e51d11bffcb1781c88c3fb",
+  "data/scores/scores_BUSI__BUSI__brt_sizeonly_s1.parquet": "8b3dcc8b002b644d08dc5e3e766cb2469157413d52aa9ee285c81a110c488948",
+  "data/scores/scores_BUSI__BUSI__brt_sizeonly_s2.parquet": "f15d3d644fcc6d3602e3052ab3f5cce20f10f9a51a5fbaa8589c2be85f7621dd",
+  "data/scores/scores_BUSI__BUSI__brt_sizeonly_s3.parquet": "1cb385679aaed2c427a91bca2d8d233cf9ea9eb90cc8fb792d811493537e5aa1",
+  "data/scores/scores_Covid19__Covid19.parquet": "ba5d0c0446cec75afc29aeb9eb3f244cb03bcf16750370941cdaf0f90789114e",
+  "data/scores/scores_Covid19__Covid19__p1fix_qata.parquet": "577fc46b1882759f99fa54f90ac0a2ac297d15b4c5d8691d5e0d8e46e2762e4c",
+  "data/scores/scores_Covid19__Covid19__qrt_null_s1.parquet": "4308284f8763d6bfd8ed091c948c5c115d1d240ff39271502f97217245949e90",
+  "data/scores/scores_Covid19__Covid19__qrt_null_s2.parquet": "cf31888e4e9385d0bf619a2960e9c07ae0e68dfddcef31e80d0201df5429ff89",
+  "data/scores/scores_Covid19__Covid19__qrt_null_s3.parquet": "551c6befcfdf940a1063bc641159eed31d35a1f50683bfef44819ce17fd2b238",
+  "data/scores/scores_Covid19__Covid19__qrt_orig_s1.parquet": "906acc49c3397b19d9e38d4f5d63e40ced463797bf123700b92053e1aeea1b10",
+  "data/scores/scores_Covid19__Covid19__qrt_orig_s2.parquet": "f8b24aa2008139ba31addefbe3d21102194c7124a54999800297e63e43775afe",
+  "data/scores/scores_Covid19__Covid19__qrt_orig_s3.parquet": "8efe61e6773f4ad0d215a5021627021b0b3fa196e4170ecccdccd419f76b2569",
+  "data/scores/scores_Covid19__Covid19__qrt_zoneblind_s1.parquet": "08ca16c8211f840391ba4bcdbadea6b8d4aae1838c5ca66efa093b061cb6dd90",
+  "data/scores/scores_Covid19__Covid19__qrt_zoneblind_s2.parquet": "d2fa02f7d3ca95aa62b03552037cfbff4da92a799dfec9695c39684a20728ed7",
+  "data/scores/scores_Covid19__Covid19__qrt_zoneblind_s3.parquet": "5644940b11183cb2e74fecb29a3d08a07b9c336eb426d37c52d59a5f74b06dfc",
+  "data/scores/scores_Covid19__Covid19__qrt_zoneonly_s1.parquet": "a71ee59bcc622aefb6cb11cb40c0c0bd2231a737a2dcc3116bba2fdc76064a4f",
+  "data/scores/scores_Covid19__Covid19__qrt_zoneonly_s2.parquet": "9751387b7768ac67504b7557867d633c2f1cdb9eda1f73540e1f9fe555476183",
+  "data/scores/scores_Covid19__Covid19__qrt_zoneonly_s3.parquet": "2798cd977713e8bf30b495aaecd970a992b696fcf842700b89088f9677c1e6c7",
+  "data/scores/scores_Kvasir__BKAI.parquet": "ddaa3b5fb4210b5818e6432c0b11e55bee42c70a1bf8cbd933f9b63e929e4047",
+  "data/scores/scores_Kvasir__BKAI__rt_nosize_s1.parquet": "d5656df8dbb44e7808053cae8acc019a4c52194713280425312ae6ab891aa039",
+  "data/scores/scores_Kvasir__BKAI__rt_nosize_s2.parquet": "778bd59cd59a6f3a4c63d4faa3cbb9ab277d105f1f5e4a4a18bb12fcb5d2728a",
+  "data/scores/scores_Kvasir__BKAI__rt_nosize_s3.parquet": "12d0ca0afae17f584ce2212b29f2f280d8d2efe8ede478ffa5388e9676210bf5",
+  "data/scores/scores_Kvasir__BKAI__rt_null_s1.parquet": "f01e58541ed25642096a6e9b216a0197c7e2f86468cf509bcebe61c4ea021f80",
+  "data/scores/scores_Kvasir__BKAI__rt_null_s2.parquet": "6cf92ec30f22fb678ed98413f1088da1802a49e6966fba42705a06488654529a",
+  "data/scores/scores_Kvasir__BKAI__rt_null_s3.parquet": "31a9596415e96b1f47edd4a24004610136c859bc95bbd4d75313661ea63643a0",
+  "data/scores/scores_Kvasir__BKAI__rt_orig_s1.parquet": "bfc8e8894437819b3fe19451d19c748e8c234f401a275a756fc4fac664dd1922",
+  "data/scores/scores_Kvasir__BKAI__rt_orig_s2.parquet": "24d6f342d07af5a551dd0a29e6b5110f8f7f91fb8f067a188da51d694e35f105",
+  "data/scores/scores_Kvasir__BKAI__rt_orig_s3.parquet": "bd39ad6fd865a4a62c16c331b0dbe9554c28b30048ad445bff8884e9367a20f3",
+  "data/scores/scores_Kvasir__BKAI__rt_shuffled_s1.parquet": "c5c40ff753048262779db40a760992fd12e0e187441bc20ed4568602e5a3eba2",
+  "data/scores/scores_Kvasir__BKAI__rt_shuffled_s2.parquet": "3397220480b05fc14d49b847fc0c7963a32c65026e4595b996809cae8fab2aa7",
+  "data/scores/scores_Kvasir__BKAI__rt_shuffled_s3.parquet": "18887a2208180ef999aefeafbeb70e52320b6ba58b68385ea94c75f676b108bc",
+  "data/scores/scores_Kvasir__BKAI__rt_sizeonly_s1.parquet": "c7550bcd8433d02198a9de9807e14675d949fc3e06675ef41ce2bc9a6e483180",
+  "data/scores/scores_Kvasir__BKAI__rt_sizeonly_s2.parquet": "ddb7731bcdc3a33890122d89f2f2aad35014cf0cc90ed5d843616e411569db2d",
+  "data/scores/scores_Kvasir__BKAI__rt_sizeonly_s3.parquet": "f625ab0e0f53b4fcc45550e0325ea8a85fd7598dca8ec71d0eb49b5fd9d26ef1",
+  "data/scores/scores_Kvasir__BKAI__xs0f_s1.parquet": "6031f60bcd04df2a60eedea66d2d4326861b574b84efe340d264a2b4476a9b0a",
+  "data/scores/scores_Kvasir__BKAI__xs0f_s2.parquet": "bcef4616faae88dd7c4dfb2338393b499062c66b52ae8fde34e08d88a50f4f2d",
+  "data/scores/scores_Kvasir__BKAI__xs0f_s3.parquet": "de8fe7228c3aa97620b3f0aa3808ad102869f5e80217926f6c300ec54d722930",
+  "data/scores/scores_Kvasir__BKAI__xs2_s1.parquet": "d432b620757367368bab121d9311821fcc0c33d75f881eb6ea4f33d0b9110ac3",
+  "data/scores/scores_Kvasir__BKAI__xs2_s2.parquet": "472cb2f6386cf713834b28d4ddd9d948c15c26259999bd48b5393c753d69461d",
+  "data/scores/scores_Kvasir__BKAI__xs2_s3.parquet": "3526ace1aee452a26af670da9c433a279c4cbb5c3676628c054d851cea6915ab",
+  "data/scores/scores_Kvasir__BKAI__xs2f_s1.parquet": "16f247dadfe65ce1f68da82c26c8ebfd120e18c28b1165ce73ec3670661ca0c8",
+  "data/scores/scores_Kvasir__BKAI__xs2f_s2.parquet": "ddb25f23c1061e6d418c79a065afb9f705c0be4dd5d6495c792a2cb967140af8",
+  "data/scores/scores_Kvasir__BKAI__xs2f_s3.parquet": "4da2ba103883b84aa692d5081ad3cf237f5b6fc42559d00bd16274d755e0e1c7",
+  "data/scores/scores_Kvasir__CVC300.parquet": "5672e69849903d00714add3a93f00d50ee97558d63ce05f7338ca11bb66ba8b1",
+  "data/scores/scores_Kvasir__CVC300__rt_nosize_s1.parquet": "0ee0da72521a4a4617c610d33bb4cca1f3bca4e9cef0eb7a3804004bbcb8f076",
+  "data/scores/scores_Kvasir__CVC300__rt_nosize_s2.parquet": "2c700db2ae1d95555a6ebddd5299d71b6c86f2d9710306f01a17802593988da4",
+  "data/scores/scores_Kvasir__CVC300__rt_nosize_s3.parquet": "1d056dc30847e8b1c41fd384ce0b650e6790ec992fd433ab4926677aa11d512f",
+  "data/scores/scores_Kvasir__CVC300__rt_null_s1.parquet": "848aacfed92c566a95a9001965f50ca8a1bc36926980cc0da61caf2cc4a9c45f",
+  "data/scores/scores_Kvasir__CVC300__rt_null_s2.parquet": "58a99c636ef4e1955a43e28b5c0af628e1bb4e3ab48bb733bb286eee33c88002",
+  "data/scores/scores_Kvasir__CVC300__rt_null_s3.parquet": "6ee6ea255efc44c51c59b89d0dc0041c25604f2ada9df49275e39c917debb34d",
+  "data/scores/scores_Kvasir__CVC300__rt_orig_s1.parquet": "fb2f0480d17af8311135d538a7dc38397af7c69f660c53ef08933549d43b4201",
+  "data/scores/scores_Kvasir__CVC300__rt_orig_s2.parquet": "687a504bf4a585176fcd5f85db6768e7d4daadcbbd9ab61d5f5b514a00d4dd4d",
+  "data/scores/scores_Kvasir__CVC300__rt_orig_s3.parquet": "5440a4687e81923352cf33f1fcc0f1273f9bba8973eb0224514d54b5a67a9f75",
+  "data/scores/scores_Kvasir__CVC300__rt_shuffled_s1.parquet": "74ba047f68f6a7696ac96d019bf121e10de043335ded1a7eaaee5fda4c815849",
+  "data/scores/scores_Kvasir__CVC300__rt_shuffled_s2.parquet": "29ba4a4c9f43b550e7e98b0b946a2d2c32377dd986a3d23e205bc64feab08439",
+  "data/scores/scores_Kvasir__CVC300__rt_shuffled_s3.parquet": "f17726b5310e0d9c9cf991d5af07b7ffe9d7be77c9ac82e8babf48f35b1492f1",
+  "data/scores/scores_Kvasir__CVC300__rt_sizeonly_s1.parquet": "97453183cdc8dac24b2c08f2e711d47e571e10f7060150f815c0474eddd58eb7",
+  "data/scores/scores_Kvasir__CVC300__rt_sizeonly_s2.parquet": "cb930f35fd85bd9c6e5d77e7498279abf97b6e6e8746dcf4389fa0db60710a94",
+  "data/scores/scores_Kvasir__CVC300__rt_sizeonly_s3.parquet": "dc0336dbe2e9fc4990c532bf02e998d7ed28081169f34f1b0d1ccfcc8bf97b52",
+  "data/scores/scores_Kvasir__CVC300__xs0f_s1.parquet": "abd2c65f65adab685d4dec656c7af899dc5ac5ddb93c58910259a8eefd7b9a79",
+  "data/scores/scores_Kvasir__CVC300__xs0f_s2.parquet": "a80fd6f573c0b213aae73c9c9865588b063919efbcc518697dd59e3ee902aa15",
+  "data/scores/scores_Kvasir__CVC300__xs0f_s3.parquet": "8cf3597d6684530a2eb90e8977c31ef5a2b187136f74b244a3c85a26eb5bb0c5",
+  "data/scores/scores_Kvasir__CVC300__xs2_s1.parquet": "5ea2aaf22a978b376199c1aaad09ac99c65a4445497cf638b60d32d41148e2bb",
+  "data/scores/scores_Kvasir__CVC300__xs2_s2.parquet": "2a537261151064c864df5235e8569d6ee5336b78e4812fbcc7691841b3881cfd",
+  "data/scores/scores_Kvasir__CVC300__xs2_s3.parquet": "cdda44a09e41da7df29472abd6a58d0155e73dbdd4fa0ef4686e5b1c9a65c526",
+  "data/scores/scores_Kvasir__CVC300__xs2f_s1.parquet": "3821408d76fdcd6bf6000a055140de79281b174d14cdd38f106f42752af7a4eb",
+  "data/scores/scores_Kvasir__CVC300__xs2f_s2.parquet": "9546fe81661ddb1611925dc070f045cb92a554e18cd7ba82c0305c8eda10699a",
+  "data/scores/scores_Kvasir__CVC300__xs2f_s3.parquet": "19013410c63a8df8be7d1cdd293634c3469abcfafaaff54cdea0967f895f1851",
+  "data/scores/scores_Kvasir__ClinicDB.parquet": "83dd60ec04690f06c7077547ccd7fa4238b39e6eb8ad08e05e9346549c602574",
+  "data/scores/scores_Kvasir__ClinicDB__rt_nosize_s1.parquet": "3b9d44475aaebbf138e39aaa79236f9a00da2e3e6d021c2c44249e4773b111f1",
+  "data/scores/scores_Kvasir__ClinicDB__rt_nosize_s2.parquet": "7965b7914848d8cbe625300a1e2c78b616bb2cafc998d3eb9af52b9678b8e201",
+  "data/scores/scores_Kvasir__ClinicDB__rt_nosize_s3.parquet": "aeb86c5f5ca2663db377dadf6e6d53672faa2494613073d0f81ed45236371b24",
+  "data/scores/scores_Kvasir__ClinicDB__rt_null_s1.parquet": "659e18004d26d9a9a904ea6ef404b99d15488e39fc1b9c2e9a45020321b7f217",
+  "data/scores/scores_Kvasir__ClinicDB__rt_null_s2.parquet": "7d2d0bce7fbc37d55133319f744336388fe79be616f8c65184a6fbb305f2bd77",
+  "data/scores/scores_Kvasir__ClinicDB__rt_null_s3.parquet": "9d059c358ba38adc2bce365927ea3252de14230026cd8aa78ef87d029078201d",
+  "data/scores/scores_Kvasir__ClinicDB__rt_orig_s1.parquet": "d4fbf4e7b6935c1c2ad841020445143e62458f3812eadb8ac95feda1279f6adb",
+  "data/scores/scores_Kvasir__ClinicDB__rt_orig_s2.parquet": "2954cec22381f6dc3e1b0e1d4d1aa8ad1aeff6da717ad9f715fbea833eb20498",
+  "data/scores/scores_Kvasir__ClinicDB__rt_orig_s3.parquet": "b87325f9bd7e6a9b90a620e7030f31f746530df0dea2f4a08339d767b2dadf28",
+  "data/scores/scores_Kvasir__ClinicDB__rt_shuffled_s1.parquet": "a095115b11d13a092c7b6b3cd5d9db87a003f091d653edb7da514da5b8b4c61a",
+  "data/scores/scores_Kvasir__ClinicDB__rt_shuffled_s2.parquet": "4274aba16c992e3d5e33c377cf234bdbd566e800b9273c9c90b82bbca7fa2fda",
+  "data/scores/scores_Kvasir__ClinicDB__rt_shuffled_s3.parquet": "cb5eb097956285a632b535baff81bfaaaf6c7e48cea63dbfcc2f063c8f1706f7",
+  "data/scores/scores_Kvasir__ClinicDB__rt_sizeonly_s1.parquet": "7d2634c897d3ea4139e1019ee87e666dc2d72d6a8c1d1600002deaa45e601762",
+  "data/scores/scores_Kvasir__ClinicDB__rt_sizeonly_s2.parquet": "8d16b933be730c7ac9f5aeb3cac237edc22710bfd676e7ba56adbaefc7699f68",
+  "data/scores/scores_Kvasir__ClinicDB__rt_sizeonly_s3.parquet": "2e47f89f27847a7489d91a6a0ada33e4dd19f1e05382b5c3891eb4d826b53dba",
+  "data/scores/scores_Kvasir__ClinicDB__xs0f_s1.parquet": "e754d535c49c0b991f752a256550b762161b1010dbc5c8630a6506838fc8033b",
+  "data/scores/scores_Kvasir__ClinicDB__xs0f_s2.parquet": "e5576d425db649449e8a888b155901baff750ee04965612a01677a0ce5c978cb",
+  "data/scores/scores_Kvasir__ClinicDB__xs0f_s3.parquet": "52d39557ce168259d3a053f416795b2b725c78886a315df29d7dca0902c2f512",
+  "data/scores/scores_Kvasir__ClinicDB__xs2_s1.parquet": "411e1975c452ef95fcf73d031fe606d804a23350a79a4f6a2c8847f2f1203b26",
+  "data/scores/scores_Kvasir__ClinicDB__xs2_s2.parquet": "1bdbb8dfe1564055b5755d7b4c6592537290e214c96b4f8bf6fa109030d7295a",
+  "data/scores/scores_Kvasir__ClinicDB__xs2_s3.parquet": "a973dd4a29aef6b50bd3a2fc8d9c592d7e5fbbb2b28b2d87bd2663fadb6eae26",
+  "data/scores/scores_Kvasir__ClinicDB__xs2f_s1.parquet": "791d8f27b2cb3b76a29de4e01b28355b76e936504f5166afda37c30115a98a2a",
+  "data/scores/scores_Kvasir__ClinicDB__xs2f_s2.parquet": "6ea0a8b578a0550c0b31082dbe0c922a0e23de8e0c154a6f8567f743c37dea2d",
+  "data/scores/scores_Kvasir__ClinicDB__xs2f_s3.parquet": "802babd49048dbc9d4793439d9119cf1bcee9a3e068aa4d8730045dd6142feac",
+  "data/scores/scores_Kvasir__ColonDB.parquet": "7c92ae407bfc36edef28e6316b6b576ed7ab27f9f5cb57131ea266d739b16a34",
+  "data/scores/scores_Kvasir__ColonDB__rt_nosize_s1.parquet": "de8983a99e16f33ee5e764ee3cc396649e7ab522329ce125b2142ef7181b5f94",
+  "data/scores/scores_Kvasir__ColonDB__rt_nosize_s2.parquet": "e8b64bb163c77e0f73c7b469a02c1a28ce6cb82b5e39a51298395f3d1a06c482",
+  "data/scores/scores_Kvasir__ColonDB__rt_nosize_s3.parquet": "ec03983b5e1ce441b77a26e539617cf6264fd7efe8b0817884baef62fbb5424d",
+  "data/scores/scores_Kvasir__ColonDB__rt_null_s1.parquet": "2bff2aaea3af6361a75d1d24aade1b8e04f5a77dcd052999a15b24fab49d92d4",
+  "data/scores/scores_Kvasir__ColonDB__rt_null_s2.parquet": "796f7c9d197c86d9caee6d6bf7087da9dd621641c639fcf8ad61c9fc8cf440fd",
+  "data/scores/scores_Kvasir__ColonDB__rt_null_s3.parquet": "568de212c46a7fc3e13636c9262c507058b53e852c388257736cdd97a9b87b83",
+  "data/scores/scores_Kvasir__ColonDB__rt_orig_s1.parquet": "543c0cf13b014709b91f3e614ead4e918fe997e28faaaf7ed963056b5f733f76",
+  "data/scores/scores_Kvasir__ColonDB__rt_orig_s2.parquet": "52f850a2b7b65ea907dbcda0f62eca34f82b349d8c0f6dea234a2f955508c0c2",
+  "data/scores/scores_Kvasir__ColonDB__rt_orig_s3.parquet": "e607ad88fce522dd907929b5bb53bc10b5f871335fc2fcf1d110f35438b455d1",
+  "data/scores/scores_Kvasir__ColonDB__rt_shuffled_s1.parquet": "ef9ac091dc19adf2bab711dbf41f766848336390378aa9824d08f80a2d7ab949",
+  "data/scores/scores_Kvasir__ColonDB__rt_shuffled_s2.parquet": "96ade63ca5856292b9a635eb6d51438231e076bdc03f334964b15cb102fa3430",
+  "data/scores/scores_Kvasir__ColonDB__rt_shuffled_s3.parquet": "c029a13a0166baf0541c3645200a1489adfde2ab962f1832e890f84c585df68c",
+  "data/scores/scores_Kvasir__ColonDB__rt_sizeonly_s1.parquet": "2f5fe1ae542ccf31dd0593dd9a8fdd4d1e62579d19b69d73351a7ad4f125e1a5",
+  "data/scores/scores_Kvasir__ColonDB__rt_sizeonly_s2.parquet": "ea71c5b4d7a7a10fe31545116d5355ede1c988f56ea92c7e709946ddb2b504bb",
+  "data/scores/scores_Kvasir__ColonDB__rt_sizeonly_s3.parquet": "8d41ed5ba73b8706c07ef661bce6f20911ceb6d38d96b2335271a36bda56093f",
+  "data/scores/scores_Kvasir__ColonDB__xs0f_s1.parquet": "c1d031b50459a70b7990dcf7675783e2092f048acdb39c72efe12ff452232091",
+  "data/scores/scores_Kvasir__ColonDB__xs0f_s2.parquet": "b4715bbd28ddf8db0ae68e30190e369b64553c1394bcbd6905b33caa2315e157",
+  "data/scores/scores_Kvasir__ColonDB__xs0f_s3.parquet": "ee40436452d7927cfdd4bbb8aa036288d1497470faef0a742f1fdf5b9ecf2fd5",
+  "data/scores/scores_Kvasir__ColonDB__xs2_s1.parquet": "5dc6a43f1419df1674bb947af0fb4d4f724575184e439be2ecba40cbe9ce5621",
+  "data/scores/scores_Kvasir__ColonDB__xs2_s2.parquet": "1832005087daed7b3fee0d714b195a9563eb55adb7b03c00ab9c5f2586cf26c5",
+  "data/scores/scores_Kvasir__ColonDB__xs2_s3.parquet": "69cbb2d5e80bc376a3d581fc710bcfd2e9d416d72f18a2ea6f076d54662babb0",
+  "data/scores/scores_Kvasir__ColonDB__xs2f_s1.parquet": "ce06975a80fb7d64bbfd18b390d1438d3d2fc0aa2f84a9cdfca8d9aa2a7f6c9b",
+  "data/scores/scores_Kvasir__ColonDB__xs2f_s2.parquet": "cf134555510983f5c02dde3fa93140b075558a2dc3d8d0894d6fa8d81255d186",
+  "data/scores/scores_Kvasir__ColonDB__xs2f_s3.parquet": "5abeb137a6870fb66a45ff6f783447feaea0dee5c731cb07cb742b0032837813",
+  "data/scores/scores_Kvasir__Kvasir.parquet": "d7063694a736e993379e361a0160a6956fb807fdc83b357c8945606a3bf9554a",
+  "data/scores/scores_Kvasir__Kvasir__rt_nosize_s1.parquet": "3aad409793a738efa29590234f8c0d860fd12f612808338ccc9445892a074e27",
+  "data/scores/scores_Kvasir__Kvasir__rt_nosize_s2.parquet": "b4aec7f689792ea9a8505a18aa1a42937d91801edb5ca9e5738f18cbf17f1a89",
+  "data/scores/scores_Kvasir__Kvasir__rt_nosize_s3.parquet": "f44c2bd1331d8d7c1558f7b4170c3d949e78cb974c6fcb7e03a2309c37943f6d",
+  "data/scores/scores_Kvasir__Kvasir__rt_null_s1.parquet": "73e11afb1931a6f1110ce9dfa9e56d53d0c0b21b988df12387c772ae3e207aae",
+  "data/scores/scores_Kvasir__Kvasir__rt_null_s2.parquet": "13ded2844eb2009fc9aa5367610eea82dc1fb07d87d87abf6f24a57d5165ea84",
+  "data/scores/scores_Kvasir__Kvasir__rt_null_s3.parquet": "b60cbe5bd78c5ec90f7c07f6db387312bc6b17658e2e1198eddf6c43b8bf5633",
+  "data/scores/scores_Kvasir__Kvasir__rt_orig_s1.parquet": "8efc8d9f4f07fa83b2906662056d23c1d0161c3f2290b5529ceb7a8c6c94e1d0",
+  "data/scores/scores_Kvasir__Kvasir__rt_orig_s2.parquet": "2bf46113e678c176d1cb927d6eca88c6bc30a9aa6f9b48e229cf59384bfccb1b",
+  "data/scores/scores_Kvasir__Kvasir__rt_orig_s3.parquet": "4f2339301a7e334dd1c6eed648904ce02eff7fdaf3607bfaac7337b8e0378a63",
+  "data/scores/scores_Kvasir__Kvasir__rt_shuffled_s1.parquet": "8a032f04326aa5703732df1ab0ec918364963995cfbf65eea6cc93a48ecaa4f0",
+  "data/scores/scores_Kvasir__Kvasir__rt_shuffled_s2.parquet": "a44c3da7b3e31455c4006cca0d8d6c3285372c5b841b5b11a836874dd1991691",
+  "data/scores/scores_Kvasir__Kvasir__rt_shuffled_s3.parquet": "f530e596874cfc2aac73fd37e507459f6af53e1bd412fa1a0d68c30e9983ad52",
+  "data/scores/scores_Kvasir__Kvasir__rt_sizeonly_s1.parquet": "23461646641d10742937f5e36aafcc960d7530efe46e2a56e8d91d8616dfb166",
+  "data/scores/scores_Kvasir__Kvasir__rt_sizeonly_s2.parquet": "d3fe3dfc09bd1fb40d178798b5cc8e552c321880a297d55fa32285daa22da7d1",
+  "data/scores/scores_Kvasir__Kvasir__rt_sizeonly_s3.parquet": "7ef70f601a09fd2b3b8049a8ea514090773dec21a2dbd51377d592db57cbee1a",
+  "data/scores/scores_Kvasir__Kvasir__xs0f_s1.parquet": "f305cad9dc2c457a7916b68c4802542357722b327ea9dfc7f174e8571097ad95",
+  "data/scores/scores_Kvasir__Kvasir__xs0f_s2.parquet": "3cb37568016d338b4fb5b045556991319c03f3b8b5a8aa0e8a963ae39c85d114",
+  "data/scores/scores_Kvasir__Kvasir__xs0f_s3.parquet": "69b90fd930435f39bd533211586ee7d2bad1490433ce6391bce350e34b401c80",
+  "data/scores/scores_Kvasir__Kvasir__xs2_s1.parquet": "0196b714c18b7f165c6a01da0a0003f9cb0250d529d257f497ca1f61ff1a619e",
+  "data/scores/scores_Kvasir__Kvasir__xs2_s2.parquet": "58ff8f92c841a32118a5e5c571d79f0c3dc52498171ac36d39fc98a0b548af22",
+  "data/scores/scores_Kvasir__Kvasir__xs2_s3.parquet": "b92550d2f975b31043e830fcf39d2148992b3125e055ed2c91aec664e25a97a3",
+  "data/scores/scores_Kvasir__Kvasir__xs2f_s1.parquet": "d231475f14252f61ae24b9f1b1b96c595db76e334b99ac9731f281cb8814672c",
+  "data/scores/scores_Kvasir__Kvasir__xs2f_s2.parquet": "7c20737fe1fc9c60a02ad9f6b373ec01e2ac3714837565f43aeeb8e5c7432fea",
+  "data/scores/scores_Kvasir__Kvasir__xs2f_s3.parquet": "2a13df3ed192dd30b05796c71f1894daba71bdc4e790fe7a26927dcb6c9c0740",
+  "data/scores/seq_clusters_v2.parquet": "625772b466b2c29b76af0775d1dc4756caa0be953be32c827c48dd963bd21774",
+  "data/scores/seq_clusters_v2_summary.json": "92b482c4bbcc2f55b2e34db938ab2cf9c45e8b26fd0a631d6f2e9b3e2c9fff64",
+  "data/scores/sufficiency_table.json": "9935f238a30624bbc76424e15504bf635d6e479c6c3fe008917083f316fff564",
+  "paper/data/numbers.json": "3d2887685fa9395d5fd97e23731c4dbee1df8b41bb5dd878071f3f204e790a92"
+ },
+ "nboot": 10000,
+ "qata_subject": {
+  "R2": {
+   "est": 8.998739,
+   "hi": 11.434151,
+   "image_hi": 11.011683,
+   "image_lo": 7.09538,
+   "label": "G_zoneblind / G_orig (seed means)",
+   "lo": 6.840228,
+   "n": 2113,
+   "n_clusters": 474
+  },
+  "R3": {
+   "est": 91.038201,
+   "hi": 93.663964,
+   "image_hi": 93.221459,
+   "image_lo": 88.818527,
+   "label": "G_zoneonly / G_orig (seed means)",
+   "lo": 88.479959,
+   "n": 2113,
+   "n_clusters": 474
+  },
+  "medclipseg": {
+   "G": {
+    "est": 23.170905,
+    "hi": 24.467222,
+    "image_hi": 24.087137,
+    "image_lo": 22.265248,
+    "label": "published text gain",
+    "lo": 21.905142,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "N_ext": {
+    "est": 63.365004,
+    "hi": 66.280912,
+    "image_hi": 65.66758,
+    "image_lo": 61.084691,
+    "label": "extent necessity (x_zoneblind, p1fix_qata run's own null/oracle)",
+    "lo": 60.551599,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "P": {
+    "est": 10.434,
+    "hi": 11.812005,
+    "image_hi": 11.508239,
+    "image_lo": 9.348185,
+    "label": "published prior gain",
+    "lo": 9.022355,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "S_ext": {
+    "est": 90.871103,
+    "hi": 92.811273,
+    "image_hi": 92.371056,
+    "image_lo": 89.298082,
+    "label": "extent sufficiency (x_lobeonly)",
+    "lo": 88.838301,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "pi": {
+    "est": 45.030611,
+    "hi": 49.392403,
+    "image_hi": 48.491559,
+    "image_lo": 41.336474,
+    "label": "published prior share",
+    "lo": 40.193611,
+    "n": 2113,
+    "n_clusters": 474
+   }
+  },
+  "n_images": 2113,
+  "n_subjects": 474,
+  "reclmis": {
+   "G": {
+    "est": 14.683589,
+    "hi": 15.745173,
+    "image_hi": 15.375083,
+    "image_lo": 13.965067,
+    "label": "RecLMIS text gain (x_lvit_original - null)",
+    "lo": 13.661638,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "N_ext": {
+    "est": 57.956502,
+    "hi": 61.50588,
+    "image_hi": 60.177401,
+    "image_lo": 55.716381,
+    "label": "RecLMIS extent necessity (x_abllobe_lvit)",
+    "lo": 54.597629,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "P": {
+    "est": 2.126038,
+    "hi": 3.468492,
+    "image_hi": 2.986649,
+    "image_lo": 1.261445,
+    "label": "RecLMIS prior gain (shuffled - null)",
+    "lo": 0.723629,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "S_ext": {
+    "est": 87.82759,
+    "hi": 90.060767,
+    "image_hi": 89.43082,
+    "image_lo": 86.119428,
+    "label": "RecLMIS extent sufficiency (x_lobeonly_lvit)",
+    "lo": 85.292373,
+    "n": 2113,
+    "n_clusters": 474
+   },
+   "pi": {
+    "est": 14.479005,
+    "hi": 22.788102,
+    "image_hi": 19.828785,
+    "image_lo": 8.825704,
+    "label": "RecLMIS prior share",
+    "lo": 5.094677,
+    "n": 2113,
+    "n_clusters": 474
+   }
+  },
+  "rho_TextFree": {
+   "est": 11.312294,
+   "hi": 12.199425,
+   "image_hi": 11.984874,
+   "image_lo": 10.648132,
+   "label": "null_textfree - null_orig",
+   "lo": 10.430624,
+   "n": 2113,
+   "n_clusters": 474
+  },
+  "rho_ZoneBlind": {
+   "est": 11.2796,
+   "hi": 12.237861,
+   "image_hi": 12.004034,
+   "image_lo": 10.55162,
+   "label": "null_zoneblind - null_orig",
+   "lo": 10.311793,
+   "n": 2113,
+   "n_clusters": 474
+  },
+  "rho_ZoneOnly": {
+   "est": -0.385681,
+   "hi": 0.002202,
+   "image_hi": -0.073304,
+   "image_lo": -0.698146,
+   "label": "null_zoneonly - null_orig",
+   "lo": -0.785568,
+   "n": 2113,
+   "n_clusters": 474
+  }
+ },
+ "reference": {
+  "busi.lesion65.R2": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 39.063026,
+    "hi": 58.334632,
+    "lo": 21.921502
+   },
+   "paper": {
+    "est": 39.063026,
+    "hi": 58.334632,
+    "lo": 21.921502
+   },
+   "source": "numbers.json brt.criteria.test_lesion.B-R2",
+   "within_tolerance": true
+  },
+  "busi.lesion65.R3": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 49.870649,
+    "hi": 60.723487,
+    "lo": 37.631648
+   },
+   "paper": {
+    "est": 49.870649,
+    "hi": 60.723487,
+    "lo": 37.631648
+   },
+   "source": "numbers.json brt.criteria.test_lesion.B-R3",
+   "within_tolerance": true
+  },
+  "busi.lesion65.rho_SizeBlind": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 8.425198,
+    "hi": 13.019765,
+    "lo": 4.377947
+   },
+   "paper": {
+    "est": 8.425198,
+    "hi": 13.019765,
+    "lo": 4.377947
+   },
+   "source": "numbers.json brt (B-rho / text_crutch_descriptive / brt_rho_sizeonly)",
+   "within_tolerance": true
+  },
+  "busi.lesion65.rho_SizeOnly": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 6.7294,
+    "hi": 9.376243,
+    "lo": 4.377326
+   },
+   "paper": {
+    "est": 6.7294,
+    "hi": 9.376243,
+    "lo": 4.377326
+   },
+   "source": "numbers.json brt (B-rho / text_crutch_descriptive / brt_rho_sizeonly)",
+   "within_tolerance": true
+  },
+  "busi.lesion65.rho_TextFree": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 13.429778,
+    "hi": 18.735371,
+    "lo": 8.405201
+   },
+   "paper": {
+    "est": 13.429778,
+    "hi": 18.735371,
+    "lo": 8.405201
+   },
+   "source": "numbers.json brt (B-rho / text_crutch_descriptive / brt_rho_sizeonly)",
+   "within_tolerance": true
+  },
+  "polyp.G": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": null,
+   "note": "",
+   "ours": {
+    "est": 14.018104,
+    "hi": 15.634835,
+    "lo": 12.405779
+   },
+   "paper": {
+    "est": 14.018104,
+    "hi": null,
+    "lo": null
+   },
+   "source": "numbers.json polyp_pooled.gain (no CI)",
+   "within_tolerance": true
+  },
+  "polyp.N_ext": {
+   "abs_diff_est": 0.0,
+   "exact_expected": false,
+   "max_abs_diff_bounds": 0.150764,
+   "note": "second draw of sufficiency_table.py's shared generator; bounds differ by construction",
+   "ours": {
+    "est": 68.813691,
+    "hi": 74.201235,
+    "lo": 63.304192
+   },
+   "paper": {
+    "est": 68.813691,
+    "hi": 74.050471,
+    "lo": 63.261121
+   },
+   "source": "index/sufficiency_table.json",
+   "within_tolerance": true
+  },
+  "polyp.R2": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "first draw of retrain_audit_kvasir's shared generator",
+   "ours": {
+    "est": 37.422881,
+    "hi": 46.831933,
+    "lo": 28.494899
+   },
+   "paper": {
+    "est": 37.422881,
+    "hi": 46.831933,
+    "lo": 28.494899
+   },
+   "source": "numbers.json krt.K-RT2 (retrain_audit_kvasir.py)",
+   "within_tolerance": true
+  },
+  "polyp.R3": {
+   "abs_diff_est": 0.0,
+   "exact_expected": false,
+   "max_abs_diff_bounds": 0.147596,
+   "note": "second draw of retrain_audit_kvasir's shared generator; bounds differ by construction",
+   "ours": {
+    "est": 89.709213,
+    "hi": 99.754839,
+    "lo": 80.573535
+   },
+   "paper": {
+    "est": 89.709213,
+    "hi": 99.815795,
+    "lo": 80.425939
+   },
+   "source": "numbers.json krt.K-RT3 (retrain_audit_kvasir.py)",
+   "within_tolerance": true
+  },
+  "polyp.S_ext": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "first draw of sufficiency_table.py's shared generator",
+   "ours": {
+    "est": 93.492931,
+    "hi": 96.997978,
+    "lo": 90.023995
+   },
+   "paper": {
+    "est": 93.492931,
+    "hi": 96.997978,
+    "lo": 90.023995
+   },
+   "source": "index/sufficiency_table.json",
+   "within_tolerance": true
+  },
+  "polyp.pi": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 39.675632,
+    "hi": 50.844752,
+    "lo": 27.291195
+   },
+   "paper": {
+    "est": 39.675632,
+    "hi": 50.844752,
+    "lo": 27.291195
+   },
+   "source": "numbers.json polyp_pooled.prior_share (fresh rng)",
+   "within_tolerance": true
+  },
+  "polyp.rho_Mismatched": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 3.136654,
+    "hi": 3.861265,
+    "lo": 2.405136
+   },
+   "paper": {
+    "est": 3.136654,
+    "hi": 3.861265,
+    "lo": 2.405136
+   },
+   "source": "numbers.json reliance.shuffled.delta",
+   "within_tolerance": true
+  },
+  "polyp.rho_SizeBlind": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 2.387432,
+    "hi": 3.160935,
+    "lo": 1.62337
+   },
+   "paper": {
+    "est": 2.387432,
+    "hi": 3.160935,
+    "lo": 1.62337
+   },
+   "source": "numbers.json reliance.nosize.delta",
+   "within_tolerance": true
+  },
+  "polyp.rho_SizeOnly": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -0.087347,
+    "hi": 0.480045,
+    "lo": -0.656687
+   },
+   "paper": {
+    "est": -0.087347,
+    "hi": 0.480045,
+    "lo": -0.656687
+   },
+   "source": "numbers.json reliance.sizeonly.delta",
+   "within_tolerance": true
+  },
+  "polyp.rho_TextFree": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 2.82459,
+    "hi": 3.534779,
+    "lo": 2.111287
+   },
+   "paper": {
+    "est": 2.82459,
+    "hi": 3.534779,
+    "lo": 2.111287
+   },
+   "source": "numbers.json reliance.null.delta",
+   "within_tolerance": true
+  },
+  "qata.R2": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 8.998739,
+    "hi": 11.011683,
+    "lo": 7.09538
+   },
+   "paper": {
+    "est": 8.998739,
+    "hi": 11.011683,
+    "lo": 7.09538
+   },
+   "source": "numbers.json qrt.criteria.all.Q-R2",
+   "within_tolerance": true
+  },
+  "qata.R3": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 91.038201,
+    "hi": 93.221459,
+    "lo": 88.818527
+   },
+   "paper": {
+    "est": 91.038201,
+    "hi": 93.221459,
+    "lo": 88.818527
+   },
+   "source": "numbers.json qrt.criteria.all.Q-R3",
+   "within_tolerance": true
+  },
+  "qata.medclipseg.G": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 23.170905,
+    "hi": 24.087137,
+    "lo": 22.265248
+   },
+   "paper": {
+    "est": 23.170905,
+    "hi": 24.087137,
+    "lo": 22.265248
+   },
+   "source": "numbers.json decomp_ci['MedCLIPSeg Covid19->Covid19'].G",
+   "within_tolerance": true
+  },
+  "qata.medclipseg.N_ext": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 63.365004,
+    "hi": 65.66758,
+    "lo": 61.084691
+   },
+   "paper": {
+    "est": 63.365004,
+    "hi": 65.66758,
+    "lo": 61.084691
+   },
+   "source": "data/scores/p1fix_amend1.json QaTa_rescored_zoneblind.N_ext (\\nQataNec)",
+   "within_tolerance": true
+  },
+  "qata.medclipseg.P": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 10.434,
+    "hi": 11.508239,
+    "lo": 9.348185
+   },
+   "paper": {
+    "est": 10.434,
+    "hi": 11.508239,
+    "lo": 9.348185
+   },
+   "source": "numbers.json decomp_ci['MedCLIPSeg Covid19->Covid19'].P",
+   "within_tolerance": true
+  },
+  "qata.medclipseg.S_ext": {
+   "abs_diff_est": 0.0,
+   "exact_expected": false,
+   "max_abs_diff_bounds": 0.030665,
+   "note": "a later draw of sufficiency_table.py's shared generator",
+   "ours": {
+    "est": 90.871103,
+    "hi": 92.371056,
+    "lo": 89.298082
+   },
+   "paper": {
+    "est": 90.871103,
+    "hi": 92.401721,
+    "lo": 89.291242
+   },
+   "source": "index/sufficiency_table.json QaTa-COV19",
+   "within_tolerance": true
+  },
+  "qata.medclipseg.pi": {
+   "abs_diff_est": 0.0,
+   "exact_expected": false,
+   "max_abs_diff_bounds": 0.043486,
+   "note": "leakage_protocol.py draws from one shared generator",
+   "ours": {
+    "est": 45.030611,
+    "hi": 48.491559,
+    "lo": 41.336474
+   },
+   "paper": {
+    "est": 45.030611,
+    "hi": 48.487167,
+    "lo": 41.37996
+   },
+   "source": "numbers.json protocol['MedCLIPSeg Covid19->Covid19'].L (leakage_protocol.py)",
+   "within_tolerance": true
+  },
+  "qata.reclmis.G": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 14.683589,
+    "hi": 15.375083,
+    "lo": 13.965067
+   },
+   "paper": {
+    "est": 14.683589,
+    "hi": 15.375083,
+    "lo": 13.965067
+   },
+   "source": "numbers.json decomp_ci['RecLMIS Covid19->Covid19'].G",
+   "within_tolerance": true
+  },
+  "qata.reclmis.N_ext": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 57.956502,
+    "hi": 60.177401,
+    "lo": 55.716381
+   },
+   "paper": {
+    "est": 57.956502,
+    "hi": 60.177401,
+    "lo": 55.716381
+   },
+   "source": "data/scores/p1fix_suff_nec.json rows['RecLMIS QaTa-COV19'].N_ext",
+   "within_tolerance": true
+  },
+  "qata.reclmis.P": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 2.126038,
+    "hi": 2.986649,
+    "lo": 1.261445
+   },
+   "paper": {
+    "est": 2.126038,
+    "hi": 2.986649,
+    "lo": 1.261445
+   },
+   "source": "numbers.json decomp_ci['RecLMIS Covid19->Covid19'].P",
+   "within_tolerance": true
+  },
+  "qata.reclmis.S_ext": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 87.82759,
+    "hi": 89.43082,
+    "lo": 86.119428
+   },
+   "paper": {
+    "est": 87.82759,
+    "hi": 89.43082,
+    "lo": 86.119428
+   },
+   "source": "data/scores/p1fix_suff_nec.json rows['RecLMIS QaTa-COV19'].S_ext",
+   "within_tolerance": true
+  },
+  "qata.rho_TextFree": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 11.312294,
+    "hi": 11.984874,
+    "lo": 10.648132
+   },
+   "paper": {
+    "est": 11.312294,
+    "hi": 11.984874,
+    "lo": 10.648132
+   },
+   "source": "numbers.json qrt.criteria.all.text_crutch_descriptive",
+   "within_tolerance": true
+  },
+  "qata.rho_ZoneBlind": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": 11.2796,
+    "hi": 12.004034,
+    "lo": 10.55162
+   },
+   "paper": {
+    "est": 11.2796,
+    "hi": 12.004034,
+    "lo": 10.55162
+   },
+   "source": "numbers.json qrt.criteria.all.Q-rho",
+   "within_tolerance": true
+  },
+  "qata.rho_ZoneOnly": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -0.385681,
+    "hi": -0.073304,
+    "lo": -0.698146
+   },
+   "paper": {
+    "est": -0.385681,
+    "hi": -0.073304,
+    "lo": -0.698146
+   },
+   "source": "numbers.json qrt_rho_zoneonly",
+   "within_tolerance": true
+  },
+  "table5.all.Describer": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -4.843664,
+    "hi": -3.802582,
+    "lo": -5.910902
+   },
+   "paper": {
+    "est": -4.843664,
+    "hi": -3.802582,
+    "lo": -5.910902
+   },
+   "source": "numbers.json honest.all['released + image-only describer'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.EdgeCut": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.390005,
+    "hi": -2.385709,
+    "lo": -4.448709
+   },
+   "paper": {
+    "est": -3.390005,
+    "hi": -2.385709,
+    "lo": -4.448709
+   },
+   "source": "numbers.json honest.all['edge-aligned cut'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.RelEmpty": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -14.018104,
+    "hi": -12.405779,
+    "lo": -15.634835
+   },
+   "paper": {
+    "est": -14.018104,
+    "hi": -12.405779,
+    "lo": -15.634835
+   },
+   "source": "numbers.json honest.all['released, empty caption'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.RetLeak": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -1.2227,
+    "hi": -0.436951,
+    "lo": -2.006022
+   },
+   "paper": {
+    "est": -1.2227,
+    "hi": -0.436951,
+    "lo": -2.006022
+   },
+   "source": "numbers.json honest.all['retrained, leaked caption'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.TextFree": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -4.573247,
+    "hi": -3.516308,
+    "lo": -5.674285
+   },
+   "paper": {
+    "est": -4.573247,
+    "hi": -3.516308,
+    "lo": -5.674285
+   },
+   "source": "numbers.json honest.all['text-free training'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.XS": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -2.633997,
+    "hi": -1.677427,
+    "lo": -3.616094
+   },
+   "paper": {
+    "est": -2.633997,
+    "hi": -1.677427,
+    "lo": -3.616094
+   },
+   "source": "numbers.json honest.all['ExtentSeg'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.XSnoA": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.376696,
+    "hi": -2.351964,
+    "lo": -4.39279
+   },
+   "paper": {
+    "est": -3.376696,
+    "hi": -2.351964,
+    "lo": -4.39279
+   },
+   "source": "numbers.json honest.all['ExtentSeg, no area loss'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.XSnoE": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.138921,
+    "hi": -2.100021,
+    "lo": -4.193596
+   },
+   "paper": {
+    "est": -3.138921,
+    "hi": -2.100021,
+    "lo": -4.193596
+   },
+   "source": "numbers.json honest.all['ExtentSeg architecture, no extent input'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.XStrue": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -1.378184,
+    "hi": -0.499035,
+    "lo": -2.266712
+   },
+   "paper": {
+    "est": -1.378184,
+    "hi": -0.499035,
+    "lo": -2.266712
+   },
+   "source": "numbers.json honest.all['ExtentSeg, true extent'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.all.XSwithheld": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.540676,
+    "hi": -2.521203,
+    "lo": -4.577026
+   },
+   "paper": {
+    "est": -3.540676,
+    "hi": -2.521203,
+    "lo": -4.577026
+   },
+   "source": "numbers.json honest.all['ExtentSeg, extent withheld'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.Describer": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -5.285506,
+    "hi": -4.088615,
+    "lo": -6.540807
+   },
+   "paper": {
+    "est": -5.285506,
+    "hi": -4.088615,
+    "lo": -6.540807
+   },
+   "source": "numbers.json honest.dg['released + image-only describer'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.EdgeCut": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.590111,
+    "hi": -2.459678,
+    "lo": -4.753564
+   },
+   "paper": {
+    "est": -3.590111,
+    "hi": -2.459678,
+    "lo": -4.753564
+   },
+   "source": "numbers.json honest.dg['edge-aligned cut'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.RelEmpty": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -14.862113,
+    "hi": -13.038397,
+    "lo": -16.715263
+   },
+   "paper": {
+    "est": -14.862113,
+    "hi": -13.038397,
+    "lo": -16.715263
+   },
+   "source": "numbers.json honest.dg['released, empty caption'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.RetLeak": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -1.353941,
+    "hi": -0.429102,
+    "lo": -2.248407
+   },
+   "paper": {
+    "est": -1.353941,
+    "hi": -0.429102,
+    "lo": -2.248407
+   },
+   "source": "numbers.json honest.dg['retrained, leaked caption'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.TextFree": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -4.85978,
+    "hi": -3.610471,
+    "lo": -6.121654
+   },
+   "paper": {
+    "est": -4.85978,
+    "hi": -3.610471,
+    "lo": -6.121654
+   },
+   "source": "numbers.json honest.dg['text-free training'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.XS": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -2.739623,
+    "hi": -1.60527,
+    "lo": -3.838227
+   },
+   "paper": {
+    "est": -2.739623,
+    "hi": -1.60527,
+    "lo": -3.838227
+   },
+   "source": "numbers.json honest.dg['ExtentSeg'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.XSnoA": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.57587,
+    "hi": -2.357221,
+    "lo": -4.756031
+   },
+   "paper": {
+    "est": -3.57587,
+    "hi": -2.357221,
+    "lo": -4.756031
+   },
+   "source": "numbers.json honest.dg['ExtentSeg, no area loss'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.XSnoE": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.326506,
+    "hi": -2.090039,
+    "lo": -4.506617
+   },
+   "paper": {
+    "est": -3.326506,
+    "hi": -2.090039,
+    "lo": -4.506617
+   },
+   "source": "numbers.json honest.dg['ExtentSeg architecture, no extent input'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.XStrue": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -1.361137,
+    "hi": -0.332969,
+    "lo": -2.357702
+   },
+   "paper": {
+    "est": -1.361137,
+    "hi": -0.332969,
+    "lo": -2.357702
+   },
+   "source": "numbers.json honest.dg['ExtentSeg, true extent'].vs_leaked",
+   "within_tolerance": true
+  },
+  "table5.dg.XSwithheld": {
+   "abs_diff_est": 0.0,
+   "exact_expected": true,
+   "max_abs_diff_bounds": 0.0,
+   "note": "",
+   "ours": {
+    "est": -3.736193,
+    "hi": -2.526402,
+    "lo": -4.901757
+   },
+   "paper": {
+    "est": -3.736193,
+    "hi": -2.526402,
+    "lo": -4.901757
+   },
+   "source": "numbers.json honest.dg['ExtentSeg, extent withheld'].vs_leaked",
+   "within_tolerance": true
+  }
+ },
+ "rng": "numpy.random.default_rng(0) for images, clusters and subjects (fresh per quantity / per population draw, see rules.cluster_draw_order); default_rng(1) for the B5 seed draws",
+ "rules": {
+  "bootstrap_cluster_plan": "Within each target, draw as many clusters as the target has, with replacement, default_rng(0), 10 000 draws; every image of a drawn cluster enters with that multiplicity; the statistic is the same function of the resampled images as in the image bootstrap (seed-mean per image first; seeds not resampled).",
+  "bootstrap_image": "Paired percentile bootstrap over test images, 10 000 resamples, numpy.random.default_rng(0) (fresh per quantity), 2.5 and 97.5 percentiles; a ratio resamples numerator and denominator jointly; retrained arms are averaged over seeds per image first (common.py, Section 4.9).",
+  "busi_hier": "Copy of extentprobe/robustness_checks._hier (images default_rng(0) integers(0, n, (10000, n)) shared by all arms; seeds default_rng(1) integers(0, 3, (10000, 3)) drawn independently per arm in arm order orig, nosize, sizeonly, null, shuffled), restricted to a population of sorted keys; lesion65 = n_gt > 0 (asserted equal to 'normal' not in the image name), all78 = every BUSI test image.",
+  "cluster_draw_order": "One numpy.random.default_rng(0) per (population, clustering); strata sorted by target name; units within a stratum sorted by label; all strata are drawn with rng.integers(0, K_T, (10000, K_T)) in that order. The draw depends only on the population's cluster structure, so sharing it across the population's quantities equals a fresh default_rng(0) per quantity. Single-stage: images within a drawn cluster are not redrawn.",
+  "clusters_v2_amendment": "Merge clusters that contain byte-identical decoded images (md5 of RGB) within and across targets\n(union-find over the clu05/clu06/clu07 labels of seq_clusters.parquet). Exact copies are one observation.\nWrites data/scores/seq_clusters_v2.parquet (same columns) and seq_clusters_v2_summary.json.",
+  "cross_target_choice": "'Home' strata: a v2 cluster that spans targets (clu06: ColonDB|ColonDB:c010 = 51 CVC300 + 78 ColonDB images, ColonDB|ColonDB:c014 = 4 + 57) is drawn in the stratum of its majority target within the population (ties: the target in the label's root, then alphabetical) and carries all its images in every target when drawn, so exact copies stay one observation. The literal per-target split (each copy resampled independently in its own target) is reported for clu06 as the diagnostic 'clu06_split'.",
+  "qata_subject": "subject = re.search(r'sub-(S\\d+)', image).group(1); one stratum; 474 subjects drawn with replacement, default_rng(0), 10 000 draws; every image of a drawn subject enters with that multiplicity."
+ },
+ "script": {
+  "path": "paper/scripts/sens_cluster.py",
+  "sha256": "5f1b4f862b1bb14750f375aff8358664648880da304f16e7de544660333d4f77"
+ },
+ "units": "ratios (pi, S_ext, N_ext, R2, R3) in percent; G, P, rho, Table 5 Delta in Dice points; busi_hier ratios as fractions and differences in points (as p1fix_hier_bootstrap.json)",
+ "written": "2026-10-21T17:53:33+09:00"
+}

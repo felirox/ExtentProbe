@@ -1,0 +1,30 @@
+{
+ "rule": "Merge clusters that contain byte-identical decoded images (md5 of RGB) within and across targets\n(union-find over the clu05/clu06/clu07 labels of seq_clusters.parquet). Exact copies are one observation.\nWrites data/scores/seq_clusters_v2.parquet (same columns) and seq_clusters_v2_summary.json.",
+ "counts": {
+  "clu05": {
+   "BKAI": 100,
+   "CVC300": 6,
+   "ClinicDB": 46,
+   "ColonDB": 16,
+   "Kvasir": 100,
+   "shared481": 66
+  },
+  "clu06": {
+   "BKAI": 100,
+   "CVC300": 6,
+   "ClinicDB": 46,
+   "ColonDB": 23,
+   "Kvasir": 100,
+   "shared481": 73
+  },
+  "clu07": {
+   "BKAI": 100,
+   "CVC300": 6,
+   "ClinicDB": 46,
+   "ColonDB": 48,
+   "Kvasir": 100,
+   "shared481": 98
+  }
+ },
+ "n_md5_groups_with_copies": 66
+}

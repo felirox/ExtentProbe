@@ -1,0 +1,94 @@
+{
+ "A4_describer_eq1": {
+  "edges_eq1": [
+   0.08,
+   0.3
+  ],
+  "edges_tercile": [
+   0.07553106318169983,
+   0.166576808631333
+  ],
+  "targets": {
+   "Kvasir": {
+    "n": 100,
+    "n_lesion": 100,
+    "size_word_acc_eq1_vs_eq1_truth": 86.0,
+    "size_word_acc_tercile_vs_tercile_truth": 84.0,
+    "n_word_changed_vs_honest_B": 18,
+    "word_counts_eq1_small_medium_large": [
+     33,
+     59,
+     8
+    ]
+   },
+   "ClinicDB": {
+    "n": 61,
+    "n_lesion": 61,
+    "size_word_acc_eq1_vs_eq1_truth": 77.04918032786885,
+    "size_word_acc_tercile_vs_tercile_truth": 67.21311475409836,
+    "n_word_changed_vs_honest_B": 3,
+    "word_counts_eq1_small_medium_large": [
+     48,
+     13,
+     0
+    ]
+   },
+   "CVC300": {
+    "n": 60,
+    "n_lesion": 60,
+    "size_word_acc_eq1_vs_eq1_truth": 96.66666666666667,
+    "size_word_acc_tercile_vs_tercile_truth": 96.66666666666667,
+    "n_word_changed_vs_honest_B": 0,
+    "word_counts_eq1_small_medium_large": [
+     60,
+     0,
+     0
+    ]
+   },
+   "ColonDB": {
+    "n": 360,
+    "n_lesion": 360,
+    "size_word_acc_eq1_vs_eq1_truth": 77.22222222222223,
+    "size_word_acc_tercile_vs_tercile_truth": 75.83333333333333,
+    "n_word_changed_vs_honest_B": 8,
+    "word_counts_eq1_small_medium_large": [
+     337,
+     23,
+     0
+    ]
+   },
+   "BKAI": {
+    "n": 100,
+    "n_lesion": 100,
+    "size_word_acc_eq1_vs_eq1_truth": 87.0,
+    "size_word_acc_tercile_vs_tercile_truth": 87.0,
+    "n_word_changed_vs_honest_B": 4,
+    "word_counts_eq1_small_medium_large": [
+     74,
+     25,
+     1
+    ]
+   }
+  }
+ },
+ "A5_busi_sizeword": {
+  "n": 78,
+  "n_with_class_word": 30,
+  "n_with_shape_word": 2,
+  "n_plural_singularised": 6,
+  "primary_vocab": {
+   "medium tumor in the breast ultrasound image.": 21,
+   "tumor in the breast ultrasound image.": 13,
+   "small tumor in the breast ultrasound image.": 38,
+   "large tumor in the breast ultrasound image.": 6
+  },
+  "secondary_vocab": {
+   "medium tumor in the breast ultrasound image.": 18,
+   "tumor in the breast ultrasound image.": 13,
+   "small tumor in the breast ultrasound image.": 35,
+   "large tumor in the breast ultrasound image.": 6,
+   "medium tumors in the breast ultrasound image.": 3,
+   "small tumors in the breast ultrasound image.": 3
+  }
+ }
+}

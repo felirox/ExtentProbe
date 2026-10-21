@@ -1,0 +1,107 @@
+{
+ "n": 78,
+ "reproduction_vs_stored": {
+  "null": {
+   "rescored": 71.8482113338297,
+   "stored": 71.73434592598282,
+   "diff": 0.11386540784686225
+  },
+  "oracle": {
+   "rescored": 85.73724866453972,
+   "stored": 85.73044892299559,
+   "diff": 0.006799741544136271
+  },
+  "x_sizeonly": {
+   "rescored": 83.01591274713947,
+   "stored": 83.04289731339918,
+   "diff": -0.0269845662597176
+  }
+ },
+ "G": 13.88903733071003,
+ "S_ext_x_sizeonly": {
+  "est": 80.40659080537496,
+  "ci": [
+   63.49646177592556,
+   92.05222852272618
+  ],
+  "dice": 83.01591274713947
+ },
+ "S_ext_x_sizeword_only": {
+  "est": 56.22992399005069,
+  "ci": [
+   17.089498155879134,
+   79.4334982305745
+  ],
+  "dice": 79.65800646783771
+ },
+ "S_ext_x_sizeonly_noclass": {
+  "est": 56.15341170940433,
+  "ci": [
+   17.022310229475423,
+   79.39737228151972
+  ],
+  "dice": 79.64737964861614
+ },
+ "sizeword_only_minus_sizeonly_dice": {
+  "est": -3.3579062793017704,
+  "lo": -6.848515196196999,
+  "hi": -0.7376774654278364
+ },
+ "S_ext_x_sizeonly_stored_fresh_rng": {
+  "est": 80.7978577310412,
+  "ci": [
+   64.1297483075079,
+   92.38731907998518
+  ]
+ },
+ "paper": {
+  "S_ext": {
+   "value": 80.7978577310412,
+   "ci": [
+    64.31824004682753,
+    92.37495074990004
+   ],
+   "delta": 11.308551387416363,
+   "n": 78
+  },
+  "N_ext": {
+   "value": 35.46927322654901,
+   "ci": [
+    18.96871857256116,
+    65.79792781426373
+   ],
+   "delta": 4.96431601307967,
+   "n": 78
+  }
+ },
+ "class_word_subset": {
+  "n": 30,
+  "x_sizeonly": 81.87840017629365,
+  "x_sizeword_only": 73.22465799658997,
+  "diff": {
+   "est": -8.653742179703688,
+   "lo": -17.302972702074484,
+   "hi": -2.097088310515646
+  }
+ },
+ "captions": {
+  "n": 78,
+  "n_with_class_word": 30,
+  "n_with_shape_word": 2,
+  "n_plural_singularised": 6,
+  "primary_vocab": {
+   "medium tumor in the breast ultrasound image.": 21,
+   "tumor in the breast ultrasound image.": 13,
+   "small tumor in the breast ultrasound image.": 38,
+   "large tumor in the breast ultrasound image.": 6
+  },
+  "secondary_vocab": {
+   "medium tumor in the breast ultrasound image.": 18,
+   "tumor in the breast ultrasound image.": 13,
+   "small tumor in the breast ultrasound image.": 35,
+   "large tumor in the breast ultrasound image.": 6,
+   "medium tumors in the breast ultrasound image.": 3,
+   "small tumors in the breast ultrasound image.": 3
+  }
+ }
+}

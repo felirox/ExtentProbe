@@ -1,0 +1,118 @@
+{
+ "cv": {
+  "E1_pooled_ridge": {
+   "cv_logMAE": 0.510918070162267,
+   "alpha": 1172.1022975334818
+  },
+  "E2_dense_probe": {
+   "cv_logMAE": 0.5578823894238133,
+   "alpha": 7.880462815669913
+  },
+  "E3_blend": {
+   "cv_logMAE": 0.49824417847789076
+  }
+ },
+ "selected": "E3_blend",
+ "targets": {
+  "Kvasir": {
+   "n": 100,
+   "location_acc": 0.45,
+   "count_acc": 0.66,
+   "E1_pooled_ridge": {
+    "logMAE": 0.44740336646889467,
+    "bin3_acc": 60.0,
+    "bin20_acc": 14.000000000000002
+   },
+   "E2_dense_probe": {
+    "logMAE": 0.5108677700142084,
+    "bin3_acc": 54.0,
+    "bin20_acc": 8.0
+   },
+   "E3_blend": {
+    "logMAE": 0.4450001273380394,
+    "bin3_acc": 63.0,
+    "bin20_acc": 13.0
+   }
+  },
+  "ClinicDB": {
+   "n": 61,
+   "location_acc": 0.3114754098360656,
+   "count_acc": 0.5245901639344263,
+   "E1_pooled_ridge": {
+    "logMAE": 0.5813908798733513,
+    "bin3_acc": 57.377049180327866,
+    "bin20_acc": 6.557377049180328
+   },
+   "E2_dense_probe": {
+    "logMAE": 0.6255574560362616,
+    "bin3_acc": 45.90163934426229,
+    "bin20_acc": 8.19672131147541
+   },
+   "E3_blend": {
+    "logMAE": 0.5920414892724819,
+    "bin3_acc": 49.18032786885246,
+    "bin20_acc": 4.918032786885246
+   }
+  },
+  "CVC300": {
+   "n": 60,
+   "location_acc": 0.36666666666666664,
+   "count_acc": 0.16666666666666666,
+   "E1_pooled_ridge": {
+    "logMAE": 0.8769008656091606,
+    "bin3_acc": 70.0,
+    "bin20_acc": 0.0
+   },
+   "E2_dense_probe": {
+    "logMAE": 0.9702734337302928,
+    "bin3_acc": 60.0,
+    "bin20_acc": 1.6666666666666667
+   },
+   "E3_blend": {
+    "logMAE": 0.9201213762771323,
+    "bin3_acc": 70.0,
+    "bin20_acc": 1.6666666666666667
+   }
+  },
+  "ColonDB": {
+   "n": 360,
+   "location_acc": 0.24444444444444444,
+   "count_acc": 0.2638888888888889,
+   "E1_pooled_ridge": {
+    "logMAE": 0.9890032377366901,
+    "bin3_acc": 53.888888888888886,
+    "bin20_acc": 4.166666666666666
+   },
+   "E2_dense_probe": {
+    "logMAE": 1.0191150196355436,
+    "bin3_acc": 50.27777777777778,
+    "bin20_acc": 2.5
+   },
+   "E3_blend": {
+    "logMAE": 0.9966128535226949,
+    "bin3_acc": 54.166666666666664,
+    "bin20_acc": 4.166666666666666
+   }
+  },
+  "BKAI": {
+   "n": 100,
+   "location_acc": 0.3,
+   "count_acc": 0.08,
+   "E1_pooled_ridge": {
+    "logMAE": 0.8540710226799983,
+    "bin3_acc": 67.0,
+    "bin20_acc": 8.0
+   },
+   "E2_dense_probe": {
+    "logMAE": 1.1664922307242938,
+    "bin3_acc": 36.0,
+    "bin20_acc": 5.0
+   },
+   "E3_blend": {
+    "logMAE": 0.9740026296519778,
+    "bin3_acc": 54.0,
+    "bin20_acc": 9.0
+   }
+  }
+ }
+}

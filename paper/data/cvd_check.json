@@ -1,0 +1,394 @@
+{
+ "method": "Machado et al. 2009 (daltonlens), severity 1.0; CIEDE2000; threshold 20.0",
+ "groups": {
+  "concept palette (plots.py: attributes, decomposition, axis, ladder, retraining, leak (d))": [
+   {
+    "a": "MASK D55E00",
+    "b": "SIZEONLY E69F00",
+    "normal": 22.2,
+    "deuteranopia": 12.6,
+    "protanopia": 18.4,
+    "below_threshold": true,
+    "cue": "every arm or method carries a text label (row labels, tick labels or direct labels); fig_leak (d) with BUSI/QaTa-COV19 draws extent-only arms with open markers"
+   },
+   {
+    "a": "MASK D55E00",
+    "b": "IMAGE 0072B2",
+    "normal": 49.6,
+    "deuteranopia": 56.5,
+    "protanopia": 49.9,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "MASK D55E00",
+    "b": "PRIOR 999999",
+    "normal": 29.3,
+    "deuteranopia": 27.3,
+    "protanopia": 28.6,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "MASK D55E00",
+    "b": "TEXTFREE 009E73",
+    "normal": 54.4,
+    "deuteranopia": 20.4,
+    "protanopia": 18.2,
+    "below_threshold": true,
+    "cue": "every arm or method carries a text label (row labels, tick labels or direct labels)"
+   },
+   {
+    "a": "SIZEONLY E69F00",
+    "b": "IMAGE 0072B2",
+    "normal": 55.3,
+    "deuteranopia": 62.6,
+    "protanopia": 55.6,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "SIZEONLY E69F00",
+    "b": "PRIOR 999999",
+    "normal": 28.7,
+    "deuteranopia": 29.7,
+    "protanopia": 27.3,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "SIZEONLY E69F00",
+    "b": "TEXTFREE 009E73",
+    "normal": 42.9,
+    "deuteranopia": 26.5,
+    "protanopia": 17.9,
+    "below_threshold": true,
+    "cue": "every arm or method carries a text label (row labels, tick labels or direct labels)"
+   },
+   {
+    "a": "IMAGE 0072B2",
+    "b": "PRIOR 999999",
+    "normal": 27.0,
+    "deuteranopia": 29.5,
+    "protanopia": 24.6,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "IMAGE 0072B2",
+    "b": "TEXTFREE 009E73",
+    "normal": 38.4,
+    "deuteranopia": 34.5,
+    "protanopia": 38.4,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "PRIOR 999999",
+    "b": "TEXTFREE 009E73",
+    "normal": 25.1,
+    "deuteranopia": 10.7,
+    "protanopia": 13.6,
+    "below_threshold": true,
+    "cue": "every arm or method carries a text label (row labels, tick labels or direct labels); fig_leak (d) with BUSI/QaTa-COV19 draws Text-free arms with open markers"
+   }
+  ],
+  "error overlay (viz.py: TP/FP/FN on images)": [
+   {
+    "a": "TP F0E442",
+    "b": "FP D55E00",
+    "normal": 43.7,
+    "deuteranopia": 24.0,
+    "protanopia": 32.9,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "TP F0E442",
+    "b": "FN 0072B2",
+    "normal": 70.4,
+    "deuteranopia": 68.1,
+    "protanopia": 63.2,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "FP D55E00",
+    "b": "FN 0072B2",
+    "normal": 49.6,
+    "deuteranopia": 56.5,
+    "protanopia": 49.9,
+    "below_threshold": false,
+    "cue": null
+   }
+  ],
+  "outline overlay (viz.py: prediction / reference)": [
+   {
+    "a": "PRED 00E5FF",
+    "b": "REF FFD600",
+    "normal": 48.4,
+    "deuteranopia": 52.2,
+    "protanopia": 45.6,
+    "below_threshold": false,
+    "cue": null
+   }
+  ],
+  "size-word shades (plots_v2.fig_leak (a)-(c))": [
+   {
+    "a": "small F6C7A6",
+    "b": "medium E88A4A",
+    "normal": 16.8,
+    "deuteranopia": 15.0,
+    "protanopia": 17.9,
+    "below_threshold": true,
+    "cue": "ordinal shades of one hue; the size band is also read off the x position (true area), and the key names each shade"
+   },
+   {
+    "a": "small F6C7A6",
+    "b": "large D55E00",
+    "normal": 27.9,
+    "deuteranopia": 24.3,
+    "protanopia": 30.8,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "small F6C7A6",
+    "b": "no size word 0072B2",
+    "normal": 48.7,
+    "deuteranopia": 54.5,
+    "protanopia": 46.5,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "medium E88A4A",
+    "b": "large D55E00",
+    "normal": 11.8,
+    "deuteranopia": 10.1,
+    "protanopia": 13.8,
+    "below_threshold": true,
+    "cue": "as for small/medium"
+   },
+   {
+    "a": "medium E88A4A",
+    "b": "no size word 0072B2",
+    "normal": 49.8,
+    "deuteranopia": 57.3,
+    "protanopia": 49.0,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "large D55E00",
+    "b": "no size word 0072B2",
+    "normal": 49.6,
+    "deuteranopia": 56.5,
+    "protanopia": 49.9,
+    "below_threshold": false,
+    "cue": null
+   }
+  ],
+  "caption-attribute colours (plots_v2.C_ATTR, fig_attributes)": [
+   {
+    "a": "count 6A3D9A",
+    "b": "size D55E00",
+    "normal": 49.8,
+    "deuteranopia": 58.1,
+    "protanopia": 54.1,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "count 6A3D9A",
+    "b": "colour 8C6D31",
+    "normal": 50.9,
+    "deuteranopia": 48.5,
+    "protanopia": 49.6,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "count 6A3D9A",
+    "b": "shape 1B7F6B",
+    "normal": 40.8,
+    "deuteranopia": 23.8,
+    "protanopia": 33.5,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "count 6A3D9A",
+    "b": "location 0072B2",
+    "normal": 28.1,
+    "deuteranopia": 7.0,
+    "protanopia": 12.8,
+    "below_threshold": true,
+    "cue": "fig_attributes: each column header names its attribute in text; the 'extent only' and 'colour only' lines spell out the kept word"
+   },
+   {
+    "a": "size D55E00",
+    "b": "colour 8C6D31",
+    "normal": 20.6,
+    "deuteranopia": 11.6,
+    "protanopia": 5.2,
+    "below_threshold": true,
+    "cue": "fig_attributes: column headers name the attribute in text"
+   },
+   {
+    "a": "size D55E00",
+    "b": "shape 1B7F6B",
+    "normal": 49.8,
+    "deuteranopia": 28.7,
+    "protanopia": 19.7,
+    "below_threshold": true,
+    "cue": "fig_attributes: column headers name the attribute in text"
+   },
+   {
+    "a": "size D55E00",
+    "b": "location 0072B2",
+    "normal": 49.6,
+    "deuteranopia": 56.5,
+    "protanopia": 49.9,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "colour 8C6D31",
+    "b": "shape 1B7F6B",
+    "normal": 31.1,
+    "deuteranopia": 20.7,
+    "protanopia": 15.8,
+    "below_threshold": true,
+    "cue": "fig_attributes: column headers name the attribute in text"
+   },
+   {
+    "a": "colour 8C6D31",
+    "b": "location 0072B2",
+    "normal": 43.3,
+    "deuteranopia": 47.9,
+    "protanopia": 45.8,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "shape 1B7F6B",
+    "b": "location 0072B2",
+    "normal": 29.6,
+    "deuteranopia": 22.7,
+    "protanopia": 28.5,
+    "below_threshold": false,
+    "cue": null
+   }
+  ],
+  "architecture diagram (fig4_tikz.py)": [
+   {
+    "a": "leak B8332A",
+    "b": "img 2B6A9E",
+    "normal": 44.2,
+    "deuteranopia": 46.6,
+    "protanopia": 39.3,
+    "below_threshold": false,
+    "cue": null
+   },
+   {
+    "a": "leak B8332A",
+    "b": "okgreen 00795A",
+    "normal": 58.4,
+    "deuteranopia": 17.5,
+    "protanopia": 12.7,
+    "below_threshold": true,
+    "cue": "fig_extentseg: trained blocks carry a flame icon and the key names both; the mask-derived caption is labelled 'written from the mask'"
+   },
+   {
+    "a": "img 2B6A9E",
+    "b": "okgreen 00795A",
+    "normal": 32.0,
+    "deuteranopia": 27.4,
+    "protanopia": 31.5,
+    "below_threshold": false,
+    "cue": null
+   }
+  ]
+ },
+ "flagged": [
+  {
+   "group": "concept palette (plots.py: attributes, decomposition, axis, ladder, retraining, leak (d))",
+   "a": "MASK D55E00",
+   "b": "SIZEONLY E69F00",
+   "min_dE": 12.6,
+   "cue": "every arm or method carries a text label (row labels, tick labels or direct labels); fig_leak (d) with BUSI/QaTa-COV19 draws extent-only arms with open markers"
+  },
+  {
+   "group": "concept palette (plots.py: attributes, decomposition, axis, ladder, retraining, leak (d))",
+   "a": "MASK D55E00",
+   "b": "TEXTFREE 009E73",
+   "min_dE": 18.2,
+   "cue": "every arm or method carries a text label (row labels, tick labels or direct labels)"
+  },
+  {
+   "group": "concept palette (plots.py: attributes, decomposition, axis, ladder, retraining, leak (d))",
+   "a": "SIZEONLY E69F00",
+   "b": "TEXTFREE 009E73",
+   "min_dE": 17.9,
+   "cue": "every arm or method carries a text label (row labels, tick labels or direct labels)"
+  },
+  {
+   "group": "concept palette (plots.py: attributes, decomposition, axis, ladder, retraining, leak (d))",
+   "a": "PRIOR 999999",
+   "b": "TEXTFREE 009E73",
+   "min_dE": 10.7,
+   "cue": "every arm or method carries a text label (row labels, tick labels or direct labels); fig_leak (d) with BUSI/QaTa-COV19 draws Text-free arms with open markers"
+  },
+  {
+   "group": "size-word shades (plots_v2.fig_leak (a)-(c))",
+   "a": "small F6C7A6",
+   "b": "medium E88A4A",
+   "min_dE": 15.0,
+   "cue": "ordinal shades of one hue; the size band is also read off the x position (true area), and the key names each shade"
+  },
+  {
+   "group": "size-word shades (plots_v2.fig_leak (a)-(c))",
+   "a": "medium E88A4A",
+   "b": "large D55E00",
+   "min_dE": 10.1,
+   "cue": "as for small/medium"
+  },
+  {
+   "group": "caption-attribute colours (plots_v2.C_ATTR, fig_attributes)",
+   "a": "count 6A3D9A",
+   "b": "location 0072B2",
+   "min_dE": 7.0,
+   "cue": "fig_attributes: each column header names its attribute in text; the 'extent only' and 'colour only' lines spell out the kept word"
+  },
+  {
+   "group": "caption-attribute colours (plots_v2.C_ATTR, fig_attributes)",
+   "a": "size D55E00",
+   "b": "colour 8C6D31",
+   "min_dE": 5.2,
+   "cue": "fig_attributes: column headers name the attribute in text"
+  },
+  {
+   "group": "caption-attribute colours (plots_v2.C_ATTR, fig_attributes)",
+   "a": "size D55E00",
+   "b": "shape 1B7F6B",
+   "min_dE": 19.7,
+   "cue": "fig_attributes: column headers name the attribute in text"
+  },
+  {
+   "group": "caption-attribute colours (plots_v2.C_ATTR, fig_attributes)",
+   "a": "colour 8C6D31",
+   "b": "shape 1B7F6B",
+   "min_dE": 15.8,
+   "cue": "fig_attributes: column headers name the attribute in text"
+  },
+  {
+   "group": "architecture diagram (fig4_tikz.py)",
+   "a": "leak B8332A",
+   "b": "okgreen 00795A",
+   "min_dE": 12.7,
+   "cue": "fig_extentseg: trained blocks carry a flame icon and the key names both; the mask-derived caption is labelled 'written from the mask'"
+  }
+ ],
+ "flagged_without_cue": []
+}

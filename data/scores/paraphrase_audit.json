@@ -1,0 +1,129 @@
+{
+ "per_pair": {
+  "BUSI->BUSI": {
+   "n": 78,
+   "dsc.x_para_terse": 0.853946610451178,
+   "dsc.x_para_verbose": 0.8540635077537666,
+   "dsc.x_para_clinical": 0.8152009945526756,
+   "dsc.x_para_list": 0.7893333569402933,
+   "dsc.x_para_clinical_frame": 0.7191232937986063,
+   "dsc.x_para_list_frame": 0.7373367405512874,
+   "dsc.null": 0.7173434592598282,
+   "dsc.shuffled": 0.5950433348211597,
+   "dsc.oracle": 0.8573044892299561,
+   "dsc.abl_size": 0.8076613290991593
+  },
+  "Kvasir->Kvasir": {
+   "n": 100,
+   "dsc.x_para_terse": 0.900359546614174,
+   "dsc.x_para_verbose": 0.9004362503594479,
+   "dsc.x_para_clinical": 0.8897425041807299,
+   "dsc.x_para_list": 0.8944911628736153,
+   "dsc.x_para_clinical_frame": 0.8051504844284793,
+   "dsc.x_para_list_frame": 0.8373148032068162,
+   "dsc.null": 0.8104032974695237,
+   "dsc.shuffled": 0.8103524345582866,
+   "dsc.oracle": 0.901547402824314,
+   "dsc.abl_size": 0.8542926518086545
+  },
+  "Kvasir->ClinicDB": {
+   "n": 61,
+   "dsc.x_para_terse": 0.8017419122776214,
+   "dsc.x_para_verbose": 0.8034016936657621,
+   "dsc.x_para_clinical": 0.81184287168078,
+   "dsc.x_para_list": 0.8084541087665923,
+   "dsc.x_para_clinical_frame": 0.6873005300325914,
+   "dsc.x_para_list_frame": 0.7221548061370041,
+   "dsc.null": 0.6992389299564938,
+   "dsc.shuffled": 0.7606319587358252,
+   "dsc.oracle": 0.8079798263624745,
+   "dsc.abl_size": 0.7346706496245876
+  },
+  "Kvasir->CVC300": {
+   "n": 60,
+   "dsc.x_para_terse": 0.8084393147541625,
+   "dsc.x_para_verbose": 0.8094937436766759,
+   "dsc.x_para_clinical": 0.7713874284390827,
+   "dsc.x_para_list": 0.782651757053092,
+   "dsc.x_para_clinical_frame": 0.630762595231587,
+   "dsc.x_para_list_frame": 0.6776068697249158,
+   "dsc.null": 0.6531605618066947,
+   "dsc.shuffled": 0.7948669385812793,
+   "dsc.oracle": 0.8084243692693424,
+   "dsc.abl_size": 0.7040958353008175
+  },
+  "Kvasir->BKAI": {
+   "n": 100,
+   "dsc.x_para_terse": 0.7937241328109564,
+   "dsc.x_para_verbose": 0.7926468895058463,
+   "dsc.x_para_clinical": 0.7564129610896374,
+   "dsc.x_para_list": 0.7711651821863807,
+   "dsc.x_para_clinical_frame": 0.5417710280368222,
+   "dsc.x_para_list_frame": 0.6001884566503886,
+   "dsc.null": 0.5455295342753791,
+   "dsc.shuffled": 0.7375029501238989,
+   "dsc.oracle": 0.7915927651905379,
+   "dsc.abl_size": 0.6016572480244736
+  },
+  "Kvasir->ColonDB": {
+   "n": 360,
+   "dsc.x_para_terse": 0.7186354779468294,
+   "dsc.x_para_verbose": 0.7268278709099049,
+   "dsc.x_para_clinical": 0.7281327273191072,
+   "dsc.x_para_list": 0.7332581223412067,
+   "dsc.x_para_clinical_frame": 0.5724598854753927,
+   "dsc.x_para_list_frame": 0.6197585810370791,
+   "dsc.null": 0.5916807975502895,
+   "dsc.shuffled": 0.609558710906948,
+   "dsc.oracle": 0.7188850424364019,
+   "dsc.abl_size": 0.6321039001932303
+  },
+  "Covid19->Covid19": {
+   "n": 2113,
+   "dsc.x_para_terse": 0.8265323252458304,
+   "dsc.x_para_verbose": 0.8249825827259015,
+   "dsc.x_para_clinical": 0.8209524967688132,
+   "dsc.x_para_list": 0.8081043136756186,
+   "dsc.x_para_clinical_frame": 0.6707945737114821,
+   "dsc.x_para_list_frame": 0.5468773705791833,
+   "dsc.null": 0.6023760828192449,
+   "dsc.shuffled": 0.7067160830689535,
+   "dsc.oracle": 0.8340851291916925,
+   "dsc.x_abllobe": 0.7283741381542601
+  }
+ },
+ "pooled": "NOT SUPPORTED",
+ "n": 2872,
+ "addendum_prior_vs_register": {
+  "rho": 0.10714285714285716,
+  "p": 0.8191508555699912,
+  "verdict": "NOT SUPPORTED",
+  "targets": [
+   "BUSI->BUSI",
+   "Kvasir->Kvasir",
+   "Kvasir->ClinicDB",
+   "Kvasir->CVC300",
+   "Kvasir->BKAI",
+   "Kvasir->ColonDB",
+   "Covid19->Covid19"
+  ],
+  "prior_pct": [
+   -87.38155504055045,
+   -0.05580493772913192,
+   56.45808597174196,
+   91.26813202019113,
+   78.01792048918968,
+   14.054494307689868,
+   45.0306113996055
+  ],
+  "register_cost": [
+   -3.874561589850245,
+   -1.061704243344408,
+   1.0100959403158583,
+   -3.705188631507983,
+   -3.7311171721319036,
+   0.9497249372277805,
+   -0.5579828477017212
+  ]
+ }
+}

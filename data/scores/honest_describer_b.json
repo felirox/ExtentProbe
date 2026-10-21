@@ -1,0 +1,57 @@
+{
+ "alpha": 7.880462815669913,
+ "loo_rmse": 0.366983277950053,
+ "train_acc": {
+  "location": 0.945,
+  "count": 0.94625,
+  "location_majority": 0.49875,
+  "count_majority": 0.94625
+ },
+ "targets": {
+  "Kvasir": {
+   "n": 100,
+   "repro_corr_vs_leakcheck_B": 0.9999999999990659,
+   "logMAE": 0.31763706039309025,
+   "bin3_acc": 84.0,
+   "location_acc": 0.67,
+   "count_acc": 0.97,
+   "count_majority_acc": 0.97
+  },
+  "ClinicDB": {
+   "n": 61,
+   "repro_corr_vs_leakcheck_B": 0.9999999999985811,
+   "logMAE": 0.5126152097619213,
+   "bin3_acc": 67.21311475409836,
+   "location_acc": 0.6065573770491803,
+   "count_acc": 0.9508196721311475,
+   "count_majority_acc": 0.9508196721311475
+  },
+  "CVC300": {
+   "n": 60,
+   "repro_corr_vs_leakcheck_B": 0.9999999999969432,
+   "logMAE": 0.34622292944600713,
+   "bin3_acc": 96.66666666666667,
+   "location_acc": 0.5333333333333333,
+   "count_acc": 1.0,
+   "count_majority_acc": 1.0
+  },
+  "ColonDB": {
+   "n": 360,
+   "repro_corr_vs_leakcheck_B": 0.9999999999964649,
+   "logMAE": 0.6637899795298507,
+   "bin3_acc": 75.83333333333333,
+   "location_acc": 0.44722222222222224,
+   "count_acc": 1.0,
+   "count_majority_acc": 1.0
+  },
+  "BKAI": {
+   "n": 100,
+   "repro_corr_vs_leakcheck_B": 0.9999999999985575,
+   "logMAE": 0.5122864707115374,
+   "bin3_acc": 87.0,
+   "location_acc": 0.57,
+   "count_acc": 0.93,
+   "count_majority_acc": 0.93
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "x_lvit_original": {
+  "condition": "x_lvit_original",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_lvit_original.csv",
+  "dice": 85.214263,
+  "iou": 76.996022283273,
+  "returncode": 0,
+  "error": null
+ },
+ "oracle": {
+  "condition": "oracle",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/oracle.csv",
+  "dice": 83.86895,
+  "iou": 75.24452532442604,
+  "returncode": 0,
+  "error": null
+ },
+ "null": {
+  "condition": "null",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/null.csv",
+  "dice": 70.53063,
+  "iou": 57.4944203071309,
+  "returncode": 0,
+  "error": null
+ },
+ "shuffled": {
+  "condition": "shuffled",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/shuffled.csv",
+  "dice": 72.65667,
+  "iou": 62.03210152103065,
+  "returncode": 0,
+  "error": null
+ },
+ "x_abllobe": {
+  "condition": "x_abllobe",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_abllobe.csv",
+  "dice": 78.81606,
+  "iou": 67.79123362057024,
+  "returncode": 0,
+  "error": null
+ },
+ "x_para_clinical": {
+  "condition": "x_para_clinical",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_para_clinical.csv",
+  "dice": 76.97115,
+  "iou": 65.66638409618945,
+  "returncode": 0,
+  "error": null
+ },
+ "x_lobe_1": {
+  "condition": "x_lobe_1",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_lobe_1.csv",
+  "dice": 75.99491499999999,
+  "iou": 65.13399311400671,
+  "returncode": 0,
+  "error": null
+ },
+ "x_lobe_6": {
+  "condition": "x_lobe_6",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_lobe_6.csv",
+  "dice": 71.53525400000001,
+  "iou": 61.516022612959,
+  "returncode": 0,
+  "error": null
+ },
+ "x_abllobe_lvit": {
+  "condition": "x_abllobe_lvit",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_abllobe_lvit.csv",
+  "dice": 76.70405500000001,
+  "iou": 65.44521828630498,
+  "returncode": 0,
+  "error": null
+ },
+ "x_lobeonly_lvit": {
+  "condition": "x_lobeonly_lvit",
+  "n": 2113,
+  "scores_csv": "data/scores/reclmis_scores/x_lobeonly_lvit.csv",
+  "dice": 83.42688700000001,
+  "iou": 74.47376119155878,
+  "returncode": 0,
+  "error": null
+ }
+}

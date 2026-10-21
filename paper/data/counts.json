@@ -1,0 +1,33 @@
+{
+ "busi": {
+  "test_n": 78,
+  "test_lesion_n": 65,
+  "test_lesionfree_n": 13,
+  "val_lesion_n": 65,
+  "test_lesion_diag_named": 30,
+  "diag_word_matches_label": true,
+  "train_n": 624,
+  "train_nolesion_caption": 107,
+  "train_nolesion_is_empty_mask": true,
+  "brt_shuffled_lesionfree_evals": 39,
+  "brt_shuffled_lesionfree_evals_lesion_predicted": 2
+ },
+ "quantiser": {
+  "files": [
+   "Kvasir/Train_text",
+   "ClinicDB/Train_text",
+   "BKAI/Train_text",
+   "BUSI/Train_text",
+   "ColonDB/Test_text_original"
+  ],
+  "single_lesion_captions": 2633,
+  "follow_rule": 2617,
+  "off_rule": 16,
+  "off_rule_max_distance": 0.005694444444444446,
+  "off_rule_max_distance_ceil3": 0.006
+ },
+ "qata": {
+  "n": 2113,
+  "spearman_nzones_vs_area": 0.8915300825325553
+ }
+}

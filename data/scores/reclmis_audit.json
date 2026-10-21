@@ -1,0 +1,257 @@
+{
+ "n": 2113,
+ "dice_all": {
+  "null": 0.7053058811052574,
+  "oracle": 0.8386881674556798,
+  "shuffled": 0.7265662569220438,
+  "x_abllobe": 0.7881607849917155,
+  "x_abllobe_lvit": 0.7670408254965322,
+  "x_lobe_1": 0.7599493017651792,
+  "x_lobe_6": 0.7153526364365184,
+  "x_lobeonly_lvit": 0.8342683056463747,
+  "x_lvit_original": 0.8521417721305893,
+  "x_para_clinical": 0.7697115161474238
+ },
+ "K-REC0": {
+  "dice": 85.21417721305893,
+  "published": 85.22,
+  "gap": -0.005822786941067193,
+  "verdict": "PASS"
+ },
+ "register (rewrite vs original)": {
+  "all": {
+   "n": 2113,
+   "oracle": 0.8386881674556798,
+   "x_lvit_original": 0.8521417721305893,
+   "delta": -1.345360467490955,
+   "ci": [
+    -1.5659221240139813,
+    -1.1281663750949709
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1089,
+   "oracle": 0.8516445815534552,
+   "x_lvit_original": 0.8615587641679809,
+   "delta": -0.9914182614525691,
+   "ci": [
+    -1.3064045692143325,
+    -0.6946137221743889
+   ]
+  }
+ },
+ "extent ablation (register-matched)": {
+  "all": {
+   "n": 2113,
+   "x_abllobe_lvit": 0.7670408254965322,
+   "x_lvit_original": 0.8521417721305893,
+   "delta": -8.510094663405715,
+   "ci": [
+    -9.036327153745246,
+    -7.9931359999789775
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1593,
+   "x_abllobe_lvit": 0.7528517489939488,
+   "x_lvit_original": 0.849215903483043,
+   "delta": -9.636415448909414,
+   "ci": [
+    -10.262047072894042,
+    -9.002789044363935
+   ]
+  }
+ },
+ "extent sufficiency (register-matched)": {
+  "all": {
+   "n": 2113,
+   "x_lobeonly_lvit": 0.8342683056463747,
+   "null": 0.7053058811052574,
+   "delta": 12.896242454111725,
+   "ci": [
+    12.2092580423268,
+    13.59224887998884
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 2113,
+   "x_lobeonly_lvit": 0.8342683056463747,
+   "null": 0.7053058811052574,
+   "delta": 12.896242454111725,
+   "ci": [
+    12.205536803018251,
+    13.60104901163712
+   ]
+  }
+ },
+ "extent ablation": {
+  "all": {
+   "n": 2113,
+   "x_abllobe": 0.7881607849917155,
+   "x_lvit_original": 0.8521417721305893,
+   "delta": -6.398098713887386,
+   "ci": [
+    -6.814997227826472,
+    -5.981927737144352
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1593,
+   "x_abllobe": 0.7819710001152135,
+   "x_lvit_original": 0.849215903483043,
+   "delta": -6.724490336782948,
+   "ci": [
+    -7.207222556946114,
+    -6.245051672678074
+   ]
+  }
+ },
+ "content match": {
+  "all": {
+   "n": 2113,
+   "shuffled": 0.7265662569220438,
+   "x_lvit_original": 0.8521417721305893,
+   "delta": -12.557551520854549,
+   "ci": [
+    -13.278527535234293,
+    -11.818885318835196
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 815,
+   "shuffled": 0.6867339610854918,
+   "x_lvit_original": 0.846665635312896,
+   "delta": -15.993167422740417,
+   "ci": [
+    -17.444327430137538,
+    -14.609097482589076
+   ]
+  }
+ },
+ "text vs no text": {
+  "all": {
+   "n": 2113,
+   "null": 0.7053058811052574,
+   "x_lvit_original": 0.8521417721305893,
+   "delta": -14.683589102533196,
+   "ci": [
+    -15.385742548727293,
+    -13.997718298548822
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1593,
+   "null": 0.6911635923934752,
+   "x_lvit_original": 0.849215903483043,
+   "delta": -15.805231108956772,
+   "ci": [
+    -16.635981342462923,
+    -14.946946586751505
+   ]
+  }
+ },
+ "forced extent ladder": {
+  "all": {
+   "n": 2113,
+   "x_lobe_6": 0.7153526364365184,
+   "x_lobe_1": 0.7599493017651792,
+   "delta": -4.459666532866077,
+   "ci": [
+    -5.364904605034206,
+    -3.570905231324144
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 2113,
+   "x_lobe_6": 0.7153526364365184,
+   "x_lobe_1": 0.7599493017651792,
+   "delta": -4.459666532866077,
+   "ci": [
+    -5.363301220362777,
+    -3.582849490107781
+   ]
+  }
+ },
+ "share::extent necessity (register-matched)": {
+  "all": {
+   "n": 2113,
+   "arm": "x_abllobe_lvit",
+   "ref": "x_lvit_original",
+   "base": "null",
+   "direction": "necessity",
+   "share_pct": 57.956502350897054,
+   "ci": [
+    55.7636304857447,
+    60.158721279042716
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1593,
+   "arm": "x_abllobe_lvit",
+   "ref": "x_lvit_original",
+   "base": "null",
+   "direction": "necessity",
+   "share_pct": 60.96978514568187,
+   "ci": [
+    58.47030036065149,
+    63.49008471969285
+   ]
+  }
+ },
+ "share::extent sufficiency (register-matched)": {
+  "all": {
+   "n": 2113,
+   "arm": "x_lobeonly_lvit",
+   "ref": "x_lvit_original",
+   "base": "null",
+   "direction": "sufficiency",
+   "share_pct": 87.82759013521347,
+   "ci": [
+    86.07306669061381,
+    89.43011166025872
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1593,
+   "arm": "x_lobeonly_lvit",
+   "ref": "x_lvit_original",
+   "base": "null",
+   "direction": "sufficiency",
+   "share_pct": 92.68050632913635,
+   "ci": [
+    91.20033030468575,
+    94.08053053300064
+   ]
+  }
+ },
+ "share::extent necessity (K-REC3 as preregistered)": {
+  "all": {
+   "n": 2113,
+   "arm": "x_abllobe",
+   "ref": "x_lvit_original",
+   "base": "null",
+   "direction": "necessity",
+   "share_pct": 43.57312554315207,
+   "ci": [
+    41.274186774986596,
+    45.82671742384446
+   ]
+  },
+  "matched (neither truncated)": {
+   "n": 1593,
+   "arm": "x_abllobe",
+   "ref": "x_lvit_original",
+   "base": "null",
+   "direction": "necessity",
+   "share_pct": 42.54597917883151,
+   "ci": [
+    40.04251463301089,
+    45.10538772747253
+   ]
+  }
+ },
+ "K-REC3": {
+  "share_pct": 43.57312554315204,
+  "verdict": "KILL"
+ }
+}

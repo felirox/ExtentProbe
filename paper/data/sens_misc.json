@@ -1,0 +1,499 @@
+{
+ "iext_shuf": {
+  "mi_bits": 0.0,
+  "mi_bits_unrounded": 3.6e-05,
+  "mi_excess_over_H": 0.0,
+  "mi_over_H": 0.0,
+  "n_captions_with_two_size_words": 21,
+  "n_lesion": 800,
+  "n_perm": 200,
+  "n_rows_same_text_as_own": 11,
+  "null_mean": -0.0003,
+  "p_perm": 0.3781,
+  "rng": "numpy.random.default_rng(caption_leak_score.SEED = 0), fresh per score() call",
+  "token_rule": "token of image i = first match of caption_leak_score.SIZE_RE (\\b(small|medium|large|tiny|big|huge)\\b, case-insensitive), lower-cased, in the caption ASSIGNED to image i in Kvasir/Prompts_cf_shuffled/Train_text.xlsx; '<none>' if absent",
+  "variants": {
+   "first_match": {
+    "decile": {
+     "mi_bits": -0.0052,
+     "mi_excess_over_H": 0.0,
+     "mi_over_H": -0.0016,
+     "null_mean": 0.0001,
+     "p_perm": 0.8408
+    },
+    "mi_bits": 0.0,
+    "mi_bits_unrounded": 3.6e-05,
+    "mi_excess_over_H": 0.0,
+    "mi_over_H": 0.0,
+    "n_lesion": 800,
+    "null_mean": -0.0003,
+    "null_p95": 0.0045,
+    "p_perm": 0.3781,
+    "ridge_r2": -0.0056,
+    "ridge_r2_shuffled_mean": -0.0046,
+    "token_counts": {
+     "large": 99,
+     "medium": 381,
+     "small": 320
+    }
+   },
+   "set_join": {
+    "decile": {
+     "mi_bits": -0.0023,
+     "mi_excess_over_H": 0.0,
+     "mi_over_H": -0.0007,
+     "null_mean": 0.0088,
+     "p_perm": 0.9403
+    },
+    "mi_bits": 0.0,
+    "mi_bits_unrounded": -9e-06,
+    "mi_excess_over_H": 0.0,
+    "mi_over_H": 0.0,
+    "n_lesion": 800,
+    "null_mean": 0.0011,
+    "null_p95": 0.0072,
+    "p_perm": 0.607,
+    "ridge_r2": -0.0056,
+    "ridge_r2_shuffled_mean": -0.0046,
+    "token_counts": {
+     "large": 99,
+     "large,medium": 3,
+     "medium": 378,
+     "medium,small": 16,
+     "small": 304
+    }
+   }
+  }
+ },
+ "inputs": {
+  "$MEDCLIPSEG_DATA/BKAI/Test_Folder/img/": {
+   "n_files": 100,
+   "names_sha256": "6158ae61bd5f1d2bf556acf900211c59610836fd173f14d78e86e588bff19200"
+  },
+  "$MEDCLIPSEG_DATA/BKAI/Train_Folder/img/": {
+   "n_files": 799,
+   "names_sha256": "d7c88aef96e6dc10344ceb4b4303bbecc25754dbda4554e46db5ec35e381846f"
+  },
+  "$MEDCLIPSEG_DATA/BKAI/Val_Folder/img/": {
+   "n_files": 100,
+   "names_sha256": "fd4d83bd6d8ac8ef628c73efd03d2de842de2bd8ff6dd2c582955bce3505e5d1"
+  },
+  "$MEDCLIPSEG_DATA/BUSI/Test_Folder/img/": {
+   "n_files": 78,
+   "names_sha256": "cc0bf09c3929f02d37483f03c27006453f5d944bd2149046e4f8de74102e191f"
+  },
+  "$MEDCLIPSEG_DATA/BUSI/Train_Folder/img/": {
+   "n_files": 624,
+   "names_sha256": "b82bdcda1ccd517f87f7a5133e60fc5cfcec651ef3914b04cd0abc19c7c4b126"
+  },
+  "$MEDCLIPSEG_DATA/BUSI/Val_Folder/img/": {
+   "n_files": 78,
+   "names_sha256": "b6f05d4eb4c7c2c38a2a69ebb0435c37262853b2182516141d0b3814d9eff039"
+  },
+  "$MEDCLIPSEG_DATA/CVC300/Test_Folder/img/": {
+   "n_files": 60,
+   "names_sha256": "698584ac1da0fbccd8c6cafb5228071775b35fdd5c1a838e376f4834d009a5be"
+  },
+  "$MEDCLIPSEG_DATA/CVC300/Train_Folder/img/": {
+   "n_files": 6,
+   "names_sha256": "bffb8dc083a8c7b080123b924a3bd63dc9a9778545f216f251b08ae964940bde"
+  },
+  "$MEDCLIPSEG_DATA/CVC300/Val_Folder/img/": {
+   "n_files": 0,
+   "names_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "$MEDCLIPSEG_DATA/ClinicDB/Test_Folder/img/": {
+   "n_files": 61,
+   "names_sha256": "ad51c12d4d468e20a94aba8cfbd4feb66fab5737a801338d875763360bfb2f59"
+  },
+  "$MEDCLIPSEG_DATA/ClinicDB/Train_Folder/img/": {
+   "n_files": 490,
+   "names_sha256": "e2d11542990131eeb1497f4ab2711ae3b4ea6f1cba8aa44000db78bdb9eaef90"
+  },
+  "$MEDCLIPSEG_DATA/ClinicDB/Val_Folder/img/": {
+   "n_files": 61,
+   "names_sha256": "1ea95dd6cf2f6cd60b20340ba92051faf49502b50b0bf38a834607855bd6f0c8"
+  },
+  "$MEDCLIPSEG_DATA/ColonDB/Test_Folder/img/": {
+   "n_files": 360,
+   "names_sha256": "210a0af103b159cf2ac2479c89ae652a9514eb87901ae88b62bf9352dbe7b2d6"
+  },
+  "$MEDCLIPSEG_DATA/ColonDB/Train_Folder/img/": {
+   "n_files": 20,
+   "names_sha256": "440a9065799806991f4e2f0a5096a8287927fff8b14d4d87ef06642fcf2a6752"
+  },
+  "$MEDCLIPSEG_DATA/ColonDB/Val_Folder/img/": {
+   "n_files": 0,
+   "names_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "$MEDCLIPSEG_DATA/Covid19/Test_Folder/img/": {
+   "n_files": 2113,
+   "names_sha256": "d3b90c9d1bdbba0183c06222aa3228adbec2caefff62f662ffb7a40b601602b5"
+  },
+  "$MEDCLIPSEG_DATA/Covid19/Train_Folder/img/": {
+   "n_files": 5716,
+   "names_sha256": "ecebf1971a2f0f2ab169c6a3a80f2fac9a529e95cb10387cdcebaf47c0f0ec44"
+  },
+  "$MEDCLIPSEG_DATA/Covid19/Val_Folder/img/": {
+   "n_files": 1429,
+   "names_sha256": "a8ceb9032fa5b14afbb052c64c235a0668c93d24a7492fe5a7ad51c3f0775eb6"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Prompts_Folder/Train_text.xlsx": {
+   "sha256": "13929e6a9e10dc2327f9146b05f0387336ea5a92f4cceab667f40c14fde481ea"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Prompts_cf_nosize/Train_text.xlsx": {
+   "sha256": "72244c5d4fe83fd9f8662b72d66977696de23086561016113a7c34a8505b1ed2"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Prompts_cf_shuffled/Train_text.xlsx": {
+   "sha256": "5b7843ae691cd0cfa945d0f0be1f03cec0810907fcc8d1db5b9c8c1d9e9a4b81"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Test_Folder/img/": {
+   "n_files": 100,
+   "names_sha256": "c2b6221201406cdaef4b834985dda8aaabf23ae28e79ac03d225e04b5c52f4d0"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Train_Folder/img/": {
+   "n_files": 800,
+   "names_sha256": "d8542ba97a27f093a0c90421f51847f2e326120e0bda4a7b2cf10502feb9c0a2"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Train_Folder/label/": {
+   "n_files": 800,
+   "names_and_content_sha256": "6a416d276ef25a096929f3d0119430244f8ff9f47be9e469a833e2d7120f2b25"
+  },
+  "$MEDCLIPSEG_DATA/Kvasir/Val_Folder/img/": {
+   "n_files": 100,
+   "names_sha256": "d7d12f16cacd0ef95baa0c8d41d8f69fe5cfba120504613e0839288c591fe6d1"
+  },
+  "data/captions/Covid19/oracle.jsonl": {
+   "sha256": "6c52492454884f57ea9226742bfc38b64e12f27a3894dfc7e81a7d65384bfae2"
+  },
+  "data/captions/Covid19/shuffled.jsonl": {
+   "sha256": "91ade8edee62d0bc3464e30abdf7cd55b3a84b8b87d991228521112b12ecf5d9"
+  },
+  "data/captions/Covid19/x_lvit_original.jsonl": {
+   "sha256": "6f3ae75f17b138b41f59e17827904c5c8be1f5f8b64fa12de580eb05dfc3d778"
+  },
+  "data/scores/caption_leak_score.json": {
+   "sha256": "0d0607bf1a3a81c0bf0c17db598910b942a361a903670d0a23dd174acab7392a"
+  },
+  "data/scores/finegrained_bins_fine20.json": {
+   "sha256": "8831e1f3a6875fdde3aff9833fecb3544b0e90e893ea4737d90b341279cd67fe"
+  },
+  "data/scores/reclmis_scores/null.csv": {
+   "sha256": "a1bfa965669d806797609a472ab0fbec3a9434925483565b7444fc0f80c96eb9"
+  },
+  "data/scores/reclmis_scores/oracle.csv": {
+   "sha256": "7501ff5c1b0e675b4ee5a419eb77efa7815ad396fc9a5228c21051a789609726"
+  },
+  "data/scores/reclmis_scores/shuffled.csv": {
+   "sha256": "0f1cfb876defb37765355ae7f78185ab02323ba826cbda0202a5da0bbf44e1d7"
+  },
+  "data/scores/reclmis_scores/x_lvit_original.csv": {
+   "sha256": "f105aa396a01e6538d583fde4229e0001e50344965185b97df438f9caeb14e4b"
+  },
+  "extentprobe/caption_leak_score.py": {
+   "sha256": "7d47a1c8beac3928e0816059c0f0c716898b6e44709bd99e96ecaa4c49f5c55e"
+  },
+  "paper/data/numbers.json": {
+   "sha256": "39aa15dd0b250b208c95af471504c8402f404f5954998c6603967e366c1c5afb"
+  }
+ },
+ "native_sizes": {
+  "BKAI": {
+   "h_max": 995,
+   "h_min": 959,
+   "n": 100,
+   "n_distinct_sizes": 3,
+   "w_max": 1280,
+   "w_min": 1280
+  },
+  "BUSI": {
+   "h_max": 677,
+   "h_min": 316,
+   "n": 78,
+   "n_distinct_sizes": 77,
+   "w_max": 916,
+   "w_min": 319
+  },
+  "CVC300": {
+   "h_max": 500,
+   "h_min": 500,
+   "n": 60,
+   "n_distinct_sizes": 1,
+   "w_max": 574,
+   "w_min": 574
+  },
+  "ClinicDB": {
+   "h_max": 288,
+   "h_min": 288,
+   "n": 61,
+   "n_distinct_sizes": 1,
+   "w_max": 384,
+   "w_min": 384
+  },
+  "ColonDB": {
+   "h_max": 500,
+   "h_min": 500,
+   "n": 360,
+   "n_distinct_sizes": 1,
+   "w_max": 574,
+   "w_min": 574
+  },
+  "Covid19": {
+   "h_max": 224,
+   "h_min": 224,
+   "n": 2113,
+   "n_distinct_sizes": 1,
+   "w_max": 224,
+   "w_min": 224
+  },
+  "Kvasir": {
+   "h_max": 1070,
+   "h_min": 352,
+   "n": 100,
+   "n_distinct_sizes": 59,
+   "w_max": 1348,
+   "w_min": 443
+  }
+ },
+ "nboot": 10000,
+ "reclmis_register": {
+  "G_same_register": {
+   "est": 13.338229,
+   "hi": 14.044727,
+   "lo": 12.626283,
+   "n": 2113
+  },
+  "derangement_check": {
+   "index_replay_matches": true,
+   "n_distinct_captions": 191,
+   "n_rows_same_text_as_own": 230,
+   "n_rows_with_nonunique_text": 2018,
+   "same_multiset": true
+  },
+  "excluding_same_text_rows": {
+   "n": 1883,
+   "n_excluded": 230,
+   "note": "information only: images whose mismatched caption has the same text as their own removed",
+   "pi_mixed": {
+    "est": -0.034164,
+    "hi": 6.004387,
+    "lo": -6.431873,
+    "n": 1883
+   },
+   "pi_same_register": {
+    "est": -0.038167,
+    "hi": 6.648594,
+    "lo": -7.239532,
+    "n": 1883
+   }
+  },
+  "is_derangement": true,
+  "means": {
+   "null": 70.530588,
+   "oracle": 83.868817,
+   "shuffled": 72.656626,
+   "x_lvit_original": 85.214177
+  },
+  "on_same_text_rows": {
+   "G_lvit": 19.867529,
+   "G_same_register": 19.571114,
+   "P": 19.571114,
+   "P_all": 2.126038,
+   "P_rest": -0.0048,
+   "decomposition": "P_all = frac * P + (1 - frac) * P_rest (exact)",
+   "frac": 0.10885,
+   "max_abs_shuffled_minus_oracle": 0.0,
+   "mean_shuffled_minus_oracle": 0.0,
+   "n": 230
+  },
+  "pi_mixed": {
+   "est": 14.479005,
+   "hi": 19.806823,
+   "lo": 8.893751,
+   "n": 2113
+  },
+  "pi_same_register": {
+   "est": 15.93943,
+   "hi": 21.689295,
+   "lo": 9.857317,
+   "n": 2113
+  },
+  "register_counts": {
+   "oracle": {
+    "lvit_frac": 0.173213,
+    "n": 2113,
+    "n_both": 0,
+    "n_lvit": 366,
+    "n_neither": 0,
+    "n_template": 1747,
+    "template_frac": 0.826787
+   },
+   "shuffled": {
+    "lvit_frac": 0.173213,
+    "n": 2113,
+    "n_both": 0,
+    "n_lvit": 366,
+    "n_neither": 0,
+    "n_template": 1747,
+    "template_frac": 0.826787
+   },
+   "x_lvit_original": {
+    "lvit_frac": 1.0,
+    "n": 2113,
+    "n_both": 0,
+    "n_lvit": 2113,
+    "n_neither": 0,
+    "n_template": 0,
+    "template_frac": 0.0
+   }
+  },
+  "shuffled_lvit_frac": 0.173213,
+  "shuffled_template_frac": 0.826787
+ },
+ "reference": {
+  "leak": {
+   "kvasir_cf_shuffled_stored_rule": {
+    "fresh_rng_mi_excess_over_H": 0.030727,
+    "fresh_rng_null_mean": 0.8406,
+    "fresh_rng_p_perm": 0.0299,
+    "mi_bits": 0.8893,
+    "mi_bits_matches_stored": true,
+    "n_distinct_tokens": 471,
+    "note": "the stored null used an rng shared across ~20 earlier score() calls in main(); MI and ridge R2 are rng-free and match; the null and p differ by rng state only",
+    "ridge_r2": -0.0056,
+    "stored_mi_bits": 0.8893,
+    "stored_mi_excess_over_H": 0.0303,
+    "stored_null_mean": 0.8413,
+    "stored_p_perm": 0.0348,
+    "stored_ridge_r2": -0.0056
+   },
+   "kvasir_train_own_caption": {
+    "matches_stored": true,
+    "mi_bits": 0.8932,
+    "mi_excess_over_H": 0.562869,
+    "mi_over_H": 0.5635,
+    "null_mean": 0.001,
+    "p_perm": 0.005,
+    "ridge_r2": 0.7746,
+    "stored_mi_excess_over_H": 0.5629
+   },
+   "kvasir_train_own_caption_first_match": {
+    "mi_bits": 0.8227,
+    "mi_excess_over_H": 0.519037,
+    "mi_over_H": 0.5191,
+    "null_mean": 0.0001,
+    "p_perm": 0.005
+   }
+  },
+  "reclmis": {
+   "G": {
+    "est": 14.683589,
+    "hi": 15.368323,
+    "lo": 13.98518,
+    "stored_est": 14.683589,
+    "stored_hi": 15.381577,
+    "stored_lo": 13.989305
+   },
+   "note": "stored values come from leakage_protocol.py / reclmis_audit.py, which share one rng across models; point estimates must agree exactly, bounds within tolerance",
+   "pi_mixed": {
+    "est": 14.479005,
+    "hi": 19.806823,
+    "lo": 8.893751,
+    "stored_est": 14.479005,
+    "stored_hi": 19.818556,
+    "stored_lo": 8.892216
+   },
+   "register_cost": {
+    "est": -1.34536,
+    "hi": -1.128166,
+    "lo": -1.565922,
+    "stored_est": -1.34536,
+    "stored_hi": -1.128166,
+    "stored_lo": -1.565922
+   }
+  }
+ },
+ "rng": "numpy.random.default_rng(0), fresh per bootstrap estimate (common.rng); caption_leak_score: default_rng(SEED=0) fresh per score() call",
+ "rules": {
+  "derangement": "same multiset of Description strings as oracle; index-level: replay of extentprobe/conditions.py build(seed=0) (random.Random(1).shuffle until no fixed point) reproduces shuffled[i] = oracle[order[i]] for every i",
+  "iext_score": "r = caption_leak_score.score(df, numpy.random.default_rng(caption_leak_score.SEED), size_tok=tok); lesion images (area > 0); log-area terciles (deciles); Miller-Madow plug-in MI; 200-permutation null; mi_excess_over_H = mi_over_H * (1 - null_mean / mi_bits) (0 if mi_bits <= 0); p_perm = (1 + #null >= mi) / (1 + 200). Fresh rng per call.",
+  "iext_token_first_match": "token of image i = first match of caption_leak_score.SIZE_RE (\\b(small|medium|large|tiny|big|huge)\\b, case-insensitive), lower-cased, in the caption ASSIGNED to image i in Kvasir/Prompts_cf_shuffled/Train_text.xlsx; '<none>' if absent",
+  "iext_token_set": "token of image i = ','.join(sorted(set(lower-cased SIZE_RE matches))) in the assigned caption, '<none>' if absent; the rule caption_leak_score.score() uses by default (Table 4 first block)",
+  "iext_token_stored_cf": "caption_leak_score.main() L150-161 (not used for the paper): words of the assigned caption absent from image i's own Prompts_cf_nosize caption; depends on image i's own caption",
+  "native_sizes": "PIL Image.open(p).size over $MEDCLIPSEG_DATA/<DS>/Test_Folder/img",
+  "reclmis_pi": "pi_mixed = mean(shuffled - null) / mean(x_lvit_original - null); pi_same_register = mean(shuffled - null) / mean(oracle - null); Dice x100 per image from data/scores/reclmis_scores/*.csv joined on image; common.boot_ratio, fresh default_rng(0); stored in percent",
+  "register": "template register: re.search(r'involving .* region', Description); LViT register: re.search(r'infected area', Description); case-sensitive",
+  "split_counts": "number of image files (png/jpg/jpeg/bmp/tif) in $MEDCLIPSEG_DATA/<DS>/{Train,Val,Test}_Folder/img; a missing folder counts 0",
+  "xs_bin0": "datasets/dataloader.py L207-210 and L236-240 (MedCLIPSeg): mask = cv2.imread(path, 0); mask = cv2.resize(mask, (224, 224), interpolation=cv2.INTER_NEAREST); mask = (mask >= 127); a = mask.mean(); bin = 0 if a <= 0 else searchsorted(edges, a, side='right'). trainers/medclipseg_unimedclip.py: the area term is applied only where extent_bin > 0 (EXTENT_AREA_ALL: on = extent_bin > 0; else on = (r < p_true) & (extent_bin > 0)). edges = finegrained_bins_fine20.json['edges']."
+ },
+ "script": {
+  "path": "paper/scripts/sens_misc.py",
+  "sha256": "ae7d959042c4607bf7b99ceb2bcf4760312d73007af105be07927699f4f89b48"
+ },
+ "split_counts": {
+  "BKAI": {
+   "Test": 100,
+   "Train": 799,
+   "Val": 100
+  },
+  "BUSI": {
+   "Test": 78,
+   "Train": 624,
+   "Val": 78
+  },
+  "CVC300": {
+   "Test": 60,
+   "Train": 6,
+   "Val": 0
+  },
+  "ClinicDB": {
+   "Test": 61,
+   "Train": 490,
+   "Val": 61
+  },
+  "ColonDB": {
+   "Test": 360,
+   "Train": 20,
+   "Val": 0
+  },
+  "Covid19": {
+   "Test": 2113,
+   "Train": 5716,
+   "Val": 1429
+  },
+  "Kvasir": {
+   "Test": 100,
+   "Train": 800,
+   "Val": 100
+  }
+ },
+ "written": "2026-10-21T17:52:38+09:00",
+ "xs_bin0": {
+  "augmentation": {
+   "bin0_membership_invariant_under_augmentation": true,
+   "changes_mask_area": true,
+   "count_is": "pre-augmentation count",
+   "no_flip_crop_or_zoom": true,
+   "ops": [
+    "with probability 0.5: random_rotate, angle = random.randint(-20, 20), PIL Image.rotate (NEAREST resampling, expand=False, corners filled with 0), same angle for image and mask",
+    "resize to 224x224 (NEAREST for the mask): a no-op, the mask is already 224x224",
+    "to tensor (and CLIP normalisation of the image)"
+   ],
+   "rotation_sweep": {
+    "angles": "-20..20 step 1 (41 angles; rotation applied with p = 0.5)",
+    "n_bin0_at_every_angle": 40,
+    "n_bin0_at_some_angle": 40
+   },
+   "train_transform": "MedCLIPSeg train.py L197: transforms.Compose([RandomGenerator(output_size=[224, 224])])",
+   "why": "rotation without expand clips mask pixels rotated out of the 224x224 frame and nearest resampling changes the pixel count slightly; extent_bin is computed after joint_transform (dataloader.py L230-240), so bin membership can vary per epoch"
+  },
+  "first_edge": 0.025427,
+  "max_area_in_bin0_224": 0.024833,
+  "n_bin0_224": 40,
+  "n_bin0_224_nonempty": 40,
+  "n_bin0_native": 40,
+  "n_empty": 0,
+  "n_train": 800,
+  "resolution_note": "n_bin0_224 is the dataloader's count: mask resized to 224x224 with cv2.INTER_NEAREST and thresholded at 127, before augmentation. n_bin0_native thresholds the native-resolution mask (information only)."
+ }
+}

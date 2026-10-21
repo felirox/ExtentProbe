@@ -1,0 +1,15 @@
+# Analysis environment used for the paper (Python 3.13). Training and inference
+# need PyTorch on top of this; see README.
+numpy==2.5.3
+pandas==3.0.3
+pyarrow==25.0.1
+scipy==1.18.0
+scikit-learn==1.9.0
+scikit-image==0.26.0
+matplotlib==3.11.2
+cmcrameri==1.10
+daltonlens==0.1.5
+pillow==12.3.0
+openpyxl==3.1.5
+tabulate==0.10.0
+opencv-python-headless==4.10.0.84

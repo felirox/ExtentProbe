@@ -1,0 +1,495 @@
+{
+ "written": "2026-09-30T18:08:49",
+ "script": "paper/scripts/dedup_list.py",
+ "rule": "drop CVC300 test images whose decoded-RGB md5 equals a ColonDB test image, or whose 64x64 grey Pearson correlation with some ColonDB test image exceeds 0.98; ColonDB copies are kept",
+ "n_cvc300": 60,
+ "n_colondb": 360,
+ "n_exact": 54,
+ "n_near": 1,
+ "n_drop": 55,
+ "drop_keys": [
+  "CVC300/149.png",
+  "CVC300/151.png",
+  "CVC300/152.png",
+  "CVC300/153.png",
+  "CVC300/154.png",
+  "CVC300/155.png",
+  "CVC300/156.png",
+  "CVC300/157.png",
+  "CVC300/158.png",
+  "CVC300/159.png",
+  "CVC300/161.png",
+  "CVC300/163.png",
+  "CVC300/164.png",
+  "CVC300/165.png",
+  "CVC300/166.png",
+  "CVC300/167.png",
+  "CVC300/168.png",
+  "CVC300/169.png",
+  "CVC300/170.png",
+  "CVC300/171.png",
+  "CVC300/173.png",
+  "CVC300/174.png",
+  "CVC300/175.png",
+  "CVC300/176.png",
+  "CVC300/177.png",
+  "CVC300/178.png",
+  "CVC300/179.png",
+  "CVC300/180.png",
+  "CVC300/181.png",
+  "CVC300/182.png",
+  "CVC300/183.png",
+  "CVC300/184.png",
+  "CVC300/185.png",
+  "CVC300/186.png",
+  "CVC300/187.png",
+  "CVC300/188.png",
+  "CVC300/189.png",
+  "CVC300/190.png",
+  "CVC300/191.png",
+  "CVC300/192.png",
+  "CVC300/193.png",
+  "CVC300/194.png",
+  "CVC300/195.png",
+  "CVC300/196.png",
+  "CVC300/197.png",
+  "CVC300/198.png",
+  "CVC300/199.png",
+  "CVC300/200.png",
+  "CVC300/201.png",
+  "CVC300/202.png",
+  "CVC300/203.png",
+  "CVC300/205.png",
+  "CVC300/206.png",
+  "CVC300/207.png",
+  "CVC300/208.png"
+ ],
+ "exact": [
+  {
+   "cvc300": "149.png",
+   "colondb": [
+    "149.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "151.png",
+   "colondb": [
+    "151.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "152.png",
+   "colondb": [
+    "152.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "153.png",
+   "colondb": [
+    "153.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "154.png",
+   "colondb": [
+    "154.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "155.png",
+   "colondb": [
+    "155.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "156.png",
+   "colondb": [
+    "156.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "157.png",
+   "colondb": [
+    "157.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "158.png",
+   "colondb": [
+    "158.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "159.png",
+   "colondb": [
+    "159.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "161.png",
+   "colondb": [
+    "161.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "163.png",
+   "colondb": [
+    "163.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "164.png",
+   "colondb": [
+    "164.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "165.png",
+   "colondb": [
+    "165.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "166.png",
+   "colondb": [
+    "166.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "167.png",
+   "colondb": [
+    "167.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "168.png",
+   "colondb": [
+    "168.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "169.png",
+   "colondb": [
+    "169.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "170.png",
+   "colondb": [
+    "170.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "171.png",
+   "colondb": [
+    "171.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "173.png",
+   "colondb": [
+    "173.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "174.png",
+   "colondb": [
+    "174.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "175.png",
+   "colondb": [
+    "175.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "176.png",
+   "colondb": [
+    "176.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "177.png",
+   "colondb": [
+    "177.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "178.png",
+   "colondb": [
+    "178.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "179.png",
+   "colondb": [
+    "179.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "180.png",
+   "colondb": [
+    "180.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "181.png",
+   "colondb": [
+    "181.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "182.png",
+   "colondb": [
+    "182.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "183.png",
+   "colondb": [
+    "183.png",
+    "198.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "184.png",
+   "colondb": [
+    "184.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "185.png",
+   "colondb": [
+    "185.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "186.png",
+   "colondb": [
+    "186.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "187.png",
+   "colondb": [
+    "187.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "188.png",
+   "colondb": [
+    "188.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "189.png",
+   "colondb": [
+    "189.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "190.png",
+   "colondb": [
+    "190.png",
+    "203.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "191.png",
+   "colondb": [
+    "191.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "192.png",
+   "colondb": [
+    "192.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "193.png",
+   "colondb": [
+    "193.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "194.png",
+   "colondb": [
+    "194.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "195.png",
+   "colondb": [
+    "195.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "196.png",
+   "colondb": [
+    "196.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "197.png",
+   "colondb": [
+    "197.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "198.png",
+   "colondb": [
+    "183.png",
+    "198.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "199.png",
+   "colondb": [
+    "199.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "200.png",
+   "colondb": [
+    "200.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "202.png",
+   "colondb": [
+    "202.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "203.png",
+   "colondb": [
+    "190.png",
+    "203.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "205.png",
+   "colondb": [
+    "205.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "206.png",
+   "colondb": [
+    "206.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "207.png",
+   "colondb": [
+    "207.png"
+   ],
+   "corr64": 1.0
+  },
+  {
+   "cvc300": "208.png",
+   "colondb": [
+    "208.png"
+   ],
+   "corr64": 1.0
+  }
+ ],
+ "near": [
+  {
+   "cvc300": "201.png",
+   "colondb": [
+    "188.png"
+   ],
+   "corr64": 0.98519,
+   "cvc300_size": [
+    574,
+    500
+   ],
+   "colondb_size": [
+    574,
+    500
+   ]
+  }
+ ],
+ "highest_corr_among_kept": [
+  {
+   "cvc300": "160.png",
+   "colondb": "159.png",
+   "corr64": 0.97909
+  },
+  {
+   "cvc300": "162.png",
+   "colondb": "161.png",
+   "corr64": 0.97485
+  },
+  {
+   "cvc300": "172.png",
+   "colondb": "192.png",
+   "corr64": 0.97246
+  },
+  {
+   "cvc300": "150.png",
+   "colondb": "151.png",
+   "corr64": 0.89325
+  },
+  {
+   "cvc300": "204.png",
+   "colondb": "207.png",
+   "corr64": 0.86593
+  }
+ ]
+}

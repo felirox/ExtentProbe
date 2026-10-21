@@ -1,0 +1,585 @@
+diff --git a/configs/Kvasir_ExtentSeg.yaml b/configs/Kvasir_ExtentSeg.yaml
+new file mode 100644
+index 0000000..71202e1
+--- /dev/null
++++ b/configs/Kvasir_ExtentSeg.yaml
+@@ -0,0 +1,41 @@
++# ExtentSeg: configs/Kvasir.yaml with the text branch replaced by a learned extent bank,
++# trained with the area loss (weight 0.1). Every other key is as in configs/Kvasir.yaml.
++DATASET:
++  NAME: "Kvasir"
++  TRAIN_PATH: "./data/Kvasir/Train_Folder/"
++  VAL_PATH: "./data/Kvasir/Val_Folder/"
++  TEST_PATH: "./data/Kvasir/Test_Folder/"
++  TEXT_PROMPT_PATH: "./data/Kvasir/Prompts_Folder/"
++  SIZE: 224
++
++TRAIN:
++  BATCH_SIZE: 24
++  NUM_EPOCHS: 100
++  LEARNING_RATE: 0.0003
++  DICE_WEIGHT: 0.5
++  CE_WEIGHT: 0.5
++  CLIP_WEIGHT: 0.0
++  EXTENT_WEIGHT: 0.1
++
++TEST:
++  NUM_SAMPLES: 30
++  USE_LATEST: True
++
++MODEL:
++  CLIP_MODEL: unimedclip
++  BACKBONE: "ViT-B/16"
++  ADAPTER_DIM: 256
++  NUM_UPSCALE: 2
++  BETA: 2.35
++  GATE_INIT: 0.0
++  LAYERS: [1,2,3,4,5,6,7,8,9,10]
++  TEMPERATURE: 0.2
++  DEVICE: "cuda"
++  EXTENT_MODE: "bank"
++  EXTENT_BINS: 20
++  EXTENT_TOKENS: 8
++  EXTENT_SIGMA: 1.0
++  EXTENT_P_TRUE: 0.45
++  EXTENT_P_UNIFORM: 0.10
++  EXTENT_AREA_WEIGHT: 0.1
++  EXTENT_EDGES: "./configs/Kvasir_extent_edges.json"
+diff --git a/configs/Kvasir_ExtentSeg_noarea.yaml b/configs/Kvasir_ExtentSeg_noarea.yaml
+new file mode 100644
+index 0000000..a792e40
+--- /dev/null
++++ b/configs/Kvasir_ExtentSeg_noarea.yaml
+@@ -0,0 +1,39 @@
++# ExtentSeg without the area loss: Kvasir_ExtentSeg.yaml with EXTENT_AREA_WEIGHT removed.
++DATASET:
++  NAME: "Kvasir"
++  TRAIN_PATH: "./data/Kvasir/Train_Folder/"
++  VAL_PATH: "./data/Kvasir/Val_Folder/"
++  TEST_PATH: "./data/Kvasir/Test_Folder/"
++  TEXT_PROMPT_PATH: "./data/Kvasir/Prompts_Folder/"
++  SIZE: 224
++
++TRAIN:
++  BATCH_SIZE: 24
++  NUM_EPOCHS: 100
++  LEARNING_RATE: 0.0003
++  DICE_WEIGHT: 0.5
++  CE_WEIGHT: 0.5
++  CLIP_WEIGHT: 0.0
++  EXTENT_WEIGHT: 0.1
++
++TEST:
++  NUM_SAMPLES: 30
++  USE_LATEST: True
++
++MODEL:
++  CLIP_MODEL: unimedclip
++  BACKBONE: "ViT-B/16"
++  ADAPTER_DIM: 256
++  NUM_UPSCALE: 2
++  BETA: 2.35
++  GATE_INIT: 0.0
++  LAYERS: [1,2,3,4,5,6,7,8,9,10]
++  TEMPERATURE: 0.2
++  DEVICE: "cuda"
++  EXTENT_MODE: "bank"
++  EXTENT_BINS: 20
++  EXTENT_TOKENS: 8
++  EXTENT_SIGMA: 1.0
++  EXTENT_P_TRUE: 0.45
++  EXTENT_P_UNIFORM: 0.10
++  EXTENT_EDGES: "./configs/Kvasir_extent_edges.json"
+diff --git a/configs/Kvasir_ExtentSeg_noextent.yaml b/configs/Kvasir_ExtentSeg_noextent.yaml
+new file mode 100644
+index 0000000..5bf040a
+--- /dev/null
++++ b/configs/Kvasir_ExtentSeg_noextent.yaml
+@@ -0,0 +1,42 @@
++# ExtentSeg with its extent input removed (the bank is always uniform), keeping the area
++# loss on every non-empty sample: the extent-free control of Kvasir_ExtentSeg.yaml.
++DATASET:
++  NAME: "Kvasir"
++  TRAIN_PATH: "./data/Kvasir/Train_Folder/"
++  VAL_PATH: "./data/Kvasir/Val_Folder/"
++  TEST_PATH: "./data/Kvasir/Test_Folder/"
++  TEXT_PROMPT_PATH: "./data/Kvasir/Prompts_Folder/"
++  SIZE: 224
++
++TRAIN:
++  BATCH_SIZE: 24
++  NUM_EPOCHS: 100
++  LEARNING_RATE: 0.0003
++  DICE_WEIGHT: 0.5
++  CE_WEIGHT: 0.5
++  CLIP_WEIGHT: 0.0
++  EXTENT_WEIGHT: 0.1
++
++TEST:
++  NUM_SAMPLES: 30
++  USE_LATEST: True
++
++MODEL:
++  CLIP_MODEL: unimedclip
++  BACKBONE: "ViT-B/16"
++  ADAPTER_DIM: 256
++  NUM_UPSCALE: 2
++  BETA: 2.35
++  GATE_INIT: 0.0
++  LAYERS: [1,2,3,4,5,6,7,8,9,10]
++  TEMPERATURE: 0.2
++  DEVICE: "cuda"
++  EXTENT_MODE: "bank"
++  EXTENT_BINS: 20
++  EXTENT_TOKENS: 8
++  EXTENT_SIGMA: 1.0
++  EXTENT_P_TRUE: 0.0
++  EXTENT_P_UNIFORM: 1.0
++  EXTENT_AREA_WEIGHT: 0.1
++  EXTENT_AREA_ALL: true
++  EXTENT_EDGES: "./configs/Kvasir_extent_edges.json"
+diff --git a/configs/Kvasir_extent_edges.json b/configs/Kvasir_extent_edges.json
+new file mode 100644
+index 0000000..8ffbc2d
+--- /dev/null
++++ b/configs/Kvasir_extent_edges.json
+@@ -0,0 +1,90 @@
++{
++ "source": "Kvasir",
++ "n_bins": 20,
++ "level_tag": "fine20",
++ "edges": [
++  0.025426581400897097,
++  0.033365114581459326,
++  0.04022137680272037,
++  0.04794162953884945,
++  0.058989688326573426,
++  0.06963983375636741,
++  0.0784285809905016,
++  0.08955073979010417,
++  0.10152659818124782,
++  0.11363398379119986,
++  0.12826519665589517,
++  0.1409925377661833,
++  0.16044086162808774,
++  0.1791187706575959,
++  0.21007193908859148,
++  0.2433232382302729,
++  0.27944566433056356,
++  0.32164989379936165,
++  0.41143841116636337
++ ],
++ "level_words": [
++  "minute",
++  "tiny",
++  "miniature",
++  "small",
++  "little",
++  "modest",
++  "slight",
++  "moderate",
++  "medium",
++  "average",
++  "fair",
++  "sizable",
++  "biggish",
++  "large",
++  "big",
++  "major",
++  "wide",
++  "broad",
++  "huge",
++  "enormous"
++ ],
++ "targets": {
++  "Kvasir": {
++   "n": 100,
++   "conditions": [
++    "x_fine20_pred",
++    "x_fine20_true"
++   ],
++   "example": "one tiny pink circle polyp, located in right of the image"
++  },
++  "ClinicDB": {
++   "n": 61,
++   "conditions": [
++    "x_fine20_pred",
++    "x_fine20_true"
++   ],
++   "example": "one miniature white circle polyp, located in center of the image"
++  },
++  "CVC300": {
++   "n": 60,
++   "conditions": [
++    "x_fine20_pred",
++    "x_fine20_true"
++   ],
++   "example": "one small white circle polyp, located in center of the image"
++  },
++  "BKAI": {
++   "n": 100,
++   "conditions": [
++    "x_fine20_pred",
++    "x_fine20_true"
++   ],
++   "example": "one medium pink round polyp, located in bottom right of the image"
++  },
++  "ColonDB": {
++   "n": 360,
++   "conditions": [
++    "x_fine20_pred",
++    "x_fine20_true"
++   ],
++   "example": "one minute white circle polyp, located in bottom right of the image"
++  }
++ }
++}
+\ No newline at end of file
+diff --git a/datasets/dataloader.py b/datasets/dataloader.py
+index eb273a8..e204f96 100644
+--- a/datasets/dataloader.py
++++ b/datasets/dataloader.py
+@@ -198,4 +198,12 @@ class DatasetSegmentation(Dataset):
+         if self.joint_transform:
+             inputs = self.joint_transform(inputs)
+ 
++        # ExtentSeg: the extent bin of the (augmented) mask the loss sees, against edges
++        # fitted on the source training split. Only added when train.py sets `extent_edges`.
++        edges = getattr(self, "extent_edges", None)
++        if edges is not None:
++            m = inputs["ground_truth_mask"]
++            a = float(np.asarray(m, dtype=np.float32).mean())
++            inputs["extent_bin"] = 0 if a <= 0 else int(np.searchsorted(edges, a, side="right"))
++
+         return inputs
+\ No newline at end of file
+diff --git a/train.py b/train.py
+index c38c87f..ee0bc3b 100644
+--- a/train.py
++++ b/train.py
+@@ -181,6 +181,12 @@ train_dataset = DatasetSegmentation(cfg.DATASET.TRAIN_PATH, cfg.DATASET.NAME, tr
+                                 image_size=cfg.DATASET.SIZE)
+ val_dataset = DatasetSegmentation(cfg.DATASET.VAL_PATH, cfg.DATASET.NAME, val_text, val_tf, image_size=cfg.DATASET.SIZE)
+ 
++# ExtentSeg: training batches carry the extent bin of their augmented mask
++EXTENT_BANK = cfg.MODEL.get("EXTENT_MODE", "none") == "bank"
++if EXTENT_BANK:
++    import json as _json
++    train_dataset.extent_edges = np.asarray(_json.load(open(cfg.MODEL.EXTENT_EDGES))["edges"])
++
+ train_dataloader = DataLoader(train_dataset,
+                             batch_size=cfg.TRAIN.BATCH_SIZE,
+                             shuffle=True,
+@@ -261,13 +267,21 @@ for epoch in range(start_epoch, num_epochs):
+ 
+     for i, batch in enumerate(tqdm(train_dataloader)):
+ 
+-        seg_logits, clip_loss = model(
+-            image=batch["image"].to(cfg.MODEL.DEVICE),
+-            text=batch["text_prompt"]
+-        )
++        if EXTENT_BANK:
++            seg_logits, aux_loss = model(
++                image=batch["image"].to(cfg.MODEL.DEVICE),
++                extent_bin=batch["extent_bin"].to(cfg.MODEL.DEVICE)
++            )
++            aux_w = cfg.TRAIN.EXTENT_WEIGHT
++        else:
++            seg_logits, aux_loss = model(
++                image=batch["image"].to(cfg.MODEL.DEVICE),
++                text=batch["text_prompt"]
++            )
++            aux_w = cfg.TRAIN.CLIP_WEIGHT
+         total_loss = 0
+         loss = calc_loss(seg_logits, batch['ground_truth_mask'].to(cfg.MODEL.DEVICE), ce_loss, dice_loss, cfg)
+-        loss += cfg.TRAIN.CLIP_WEIGHT*clip_loss
++        loss += aux_w*aux_loss
+         optimizer.zero_grad()
+         loss.backward()
+         # Optimize
+diff --git a/trainers/extent_conditioner.py b/trainers/extent_conditioner.py
+new file mode 100644
+index 0000000..54e10bd
+--- /dev/null
++++ b/trainers/extent_conditioner.py
+@@ -0,0 +1,73 @@
++"""ExtentSeg: the text branch of MedCLIPSeg replaced by a learned extent bank.
++
++The lesion's extent is quantised into K ordered bins. A distribution over those bins
++becomes a bank of M learned tokens that the PVL adapters read in place of the caption
++tokens, and 12 residual stage MLPs take the place of the BERT layers. The PVL adapters,
++mask head and upscaler are MedCLIPSeg's own and unchanged.
++"""
++import json
++
++import torch
++import torch.nn as nn
++import torch.nn.functional as F
++
++
++def load_edges(path):
++    """Bin edges (fraction of image area), fitted on the source training split."""
++    with open(path) as f:
++        return torch.tensor(json.load(f)["edges"], dtype=torch.float32)
++
++
++class ExtentConditioner(nn.Module):
++    """K ordered extent bins -> a bank of M tokens for the PVL adapters."""
++
++    def __init__(self, n_bins=20, n_tokens=8, dim=768, n_stages=12, smooth_sigma=1.0):
++        super().__init__()
++        self.n_bins, self.sigma = n_bins, smooth_sigma
++        self.base = nn.Parameter(torch.randn(n_tokens, dim) * 0.02)
++        self.embed = nn.Embedding(n_bins, dim)
++        nn.init.normal_(self.embed.weight, std=0.02)
++        self.stage_mlp = nn.ModuleList(
++            [nn.Sequential(nn.LayerNorm(dim), nn.Linear(dim, dim)) for _ in range(n_stages)])
++        for m in self.stage_mlp:           # every stage starts as the identity
++            nn.init.zeros_(m[1].weight)
++            nn.init.zeros_(m[1].bias)
++
++    def tokens(self, p):
++        """p: [B, K] probabilities over bins -> [B, M, dim]."""
++        e = p.to(self.embed.weight.dtype) @ self.embed.weight
++        return self.base.unsqueeze(0) + e.unsqueeze(1)
++
++    def stage(self, i, x):
++        return x + self.stage_mlp[i](x)
++
++    def soft_target(self, k):
++        """Integer bins [B] -> a Gaussian over bins (sigma in bins); rows sum to 1."""
++        grid = torch.arange(self.n_bins, device=k.device, dtype=torch.float32)
++        if self.sigma <= 0:
++            return F.one_hot(k, self.n_bins).float()
++        w = torch.exp(-0.5 * ((grid[None] - k[:, None].float()) / self.sigma) ** 2)
++        return w / w.sum(1, keepdim=True)
++
++    def uniform(self, B, device):
++        return torch.full((B, self.n_bins), 1.0 / self.n_bins, device=device)
++
++
++class ExtentHead(nn.Module):
++    """Extent bin from the image alone.
++
++    Reads the CLS token and the mean patch token of the pass conditioned on the uniform
++    distribution (projected 512-d features). Extent is a pooled spatial statistic, so the
++    patch mean is given to the head explicitly.
++    """
++
++    def __init__(self, in_dim=512, n_bins=20, hidden=256):
++        super().__init__()
++        d = 2 * in_dim
++        self.net = nn.Sequential(nn.LayerNorm(d), nn.Linear(d, hidden),
++                                 nn.GELU(), nn.Linear(hidden, n_bins))
++
++    def forward(self, image_features):
++        f = image_features / image_features.norm(dim=-1, keepdim=True)
++        x = [f[:, 0], f[:, 1:].mean(1)]
++        return self.net(torch.cat(x, dim=-1))
+diff --git a/trainers/medclipseg_unimedclip.py b/trainers/medclipseg_unimedclip.py
+index cc01d7f..5186db8 100644
+--- a/trainers/medclipseg_unimedclip.py
++++ b/trainers/medclipseg_unimedclip.py
+@@ -5,6 +5,7 @@ from open_clip_lib import create_model_and_transforms, HFTokenizer, get_mean_std
+ from typing import Optional
+ from .layers import PVL_Adapter
+ from .scale_block import ScaleBlock
++from .extent_conditioner import ExtentConditioner, ExtentHead, load_edges
+ import os
+ from huggingface_hub import hf_hub_download
+ 
+@@ -116,19 +117,51 @@ class CustomCLIP(nn.Module):
+             for _ in range(len(self.fusion_stages))
+         ])
+ 
++        # ExtentSeg (MODEL.EXTENT_MODE: bank): a learned extent bank takes the place of the
++        # caption. Without the key the model is the released one and nothing below is built.
++        self.extent_mode = cfg.MODEL.get("EXTENT_MODE", "none")
++        if self.extent_mode == "bank":
++            K = int(cfg.MODEL.EXTENT_BINS)
++            self.extent = ExtentConditioner(n_bins=K, n_tokens=int(cfg.MODEL.EXTENT_TOKENS),
++                                            dim=self.embed_dim,
++                                            n_stages=len(self.vision_model.transformer.resblocks),
++                                            smooth_sigma=float(cfg.MODEL.EXTENT_SIGMA))
++            self.extent_head = ExtentHead(in_dim=self.text_proj_dim, n_bins=K)
++            self.register_buffer("extent_edges", load_edges(cfg.MODEL.EXTENT_EDGES), persistent=True)
++            # conditioning schedule during training: true extent, the head's estimate, uniform
++            self.p_true = float(cfg.MODEL.get("EXTENT_P_TRUE", 0.45))
++            self.p_uniform = float(cfg.MODEL.get("EXTENT_P_UNIFORM", 0.10))
++            self.last_p_hat = None
++            # area loss: log soft area of the prediction against the conditioning bin's centre,
++            # on true-extent samples (or on every non-empty sample with EXTENT_AREA_ALL)
++            self.area_weight = float(cfg.MODEL.get("EXTENT_AREA_WEIGHT", 0.0))
++            self.area_all = bool(cfg.MODEL.get("EXTENT_AREA_ALL", False))
++            # train.py multiplies the auxiliary loss by TRAIN.EXTENT_WEIGHT; dividing it out
++            # makes EXTENT_AREA_WEIGHT the area term's own weight in the total loss
++            self.extent_weight_ref = float(cfg.TRAIN.get("EXTENT_WEIGHT", 0.1)) or 1.0
++            e = self.extent_edges
++            lo = torch.cat([e[:1] / 2, e]); hi = torch.cat([e, e[-1:] * 1.5])
++            self.register_buffer("extent_centers", torch.sqrt(lo * hi), persistent=False)
++
+     def encode_text_image(self,  tokenized_prompts, text_prompts, image, 
+-                            attention_mask: Optional[torch.LongTensor] = None):
++                            attention_mask: Optional[torch.LongTensor] = None,
++                            extent_p: Optional[torch.Tensor] = None):
+ 
+-        if attention_mask is None:
+-            attention_mask = (tokenized_prompts != self.text_model.config.pad_token_id).long()
++        if extent_p is not None:
++            # ExtentSeg: the extent bank stands in for the caption; no tokenizer, no BERT
++            x_txt = self.extent.tokens(extent_p)
++            extended_attention_mask = None
++        else:
++            if attention_mask is None:
++                attention_mask = (tokenized_prompts != self.text_model.config.pad_token_id).long()
+ 
+-        x_txt = self.text_model.transformer.embeddings(
+-            inputs_embeds=text_prompts
+-        )
++            x_txt = self.text_model.transformer.embeddings(
++                inputs_embeds=text_prompts
++            )
+ 
+-        extended_attention_mask = attention_mask[:, None, None, :]
+-        extended_attention_mask = extended_attention_mask.to(dtype=self.dtype)  # fp16 compatibility
+-        extended_attention_mask = (1.0 - extended_attention_mask) * torch.finfo(self.dtype).min
++            extended_attention_mask = attention_mask[:, None, None, :]
++            extended_attention_mask = extended_attention_mask.to(dtype=self.dtype)  # fp16 compatibility
++            extended_attention_mask = (1.0 - extended_attention_mask) * torch.finfo(self.dtype).min
+ 
+         x_img = self.vision_model.conv1(image)
+         x_img = x_img.reshape(x_img.shape[0], x_img.shape[1], -1)  # shape = [*, width, grid ** 2]
+@@ -153,10 +186,13 @@ class CustomCLIP(nn.Module):
+                 x_img = x_img + vis_pvl.transpose(1,0)
+ 
+             x_img = block(x_img)
+-            x_txt = layer(x_txt, attention_mask=extended_attention_mask)
++            if extent_p is not None:
++                x_txt = self.extent.stage(i, x_txt)
++            else:
++                x_txt = layer(x_txt, attention_mask=extended_attention_mask)
++                x_txt = x_txt[0]
+ 
+             hidden_states.append(x_img)
+-            x_txt = x_txt[0]
+ 
+         x_img = x_img.permute(1, 0, 2)  # LND -> NLD
+ 
+@@ -165,7 +201,7 @@ class CustomCLIP(nn.Module):
+         if self.vision_model.proj is not None:
+             x_img = x_img @ self.vision_model.proj
+ 
+-        pooled_out = x_txt[:, 0, :]
++        pooled_out = x_txt.mean(1) if extent_p is not None else x_txt[:, 0, :]
+         projected = self.text_model.proj(pooled_out)
+         x_txt = self.text_model.proj(x_txt)
+ 
+@@ -200,7 +236,62 @@ class CustomCLIP(nn.Module):
+         loss = -(soft_targets * log_probs).sum(dim=-1).mean()
+         return loss
+ 
+-    def forward(self, image, text, num_samples=30):
++    def forward_extent(self, image, extent_bin=None, extent_mode="pred", num_samples=30):
++        """ExtentSeg forward. Training: the extent head and the scheduled conditioning.
++        Test: extent_mode 'pred' (the head's estimate from the image alone), 'true' (the
++        smoothed bin of the reference mask, an upper reference) or 'uniform' (no extent)."""
++        B, C, H, W = image.shape
++        dev = image.device
++        uni = self.extent.uniform(B, dev)
++
++        p_hat = None
++        if self.training or extent_mode == "pred":
++            with torch.no_grad():
++                f_uni, _ = self.encode_text_image(None, None, image, extent_p=uni)
++            head_logits = self.extent_head(f_uni.detach())
++            p_hat = head_logits.softmax(-1)
++            self.last_p_hat = p_hat.detach()
++
++        if self.training:
++            tgt = self.extent.soft_target(extent_bin)
++            ce = -(tgt * F.log_softmax(head_logits, dim=-1)).sum(-1).mean()
++            r = torch.rand(B, device=dev)[:, None]
++            p = torch.where(r < self.p_true, tgt,
++                            torch.where(r < 1.0 - self.p_uniform, p_hat.detach(), uni))
++            image_features, text_features = self.encode_text_image(None, None, image, extent_p=p)
++            seg_logits, _ = self.compute_seg_logits(image_features, text_features, B, H, W)
++            if self.area_weight > 0:
++                if self.area_all:
++                    on = extent_bin > 0
++                else:
++                    on = (r[:, 0] < self.p_true) & (extent_bin > 0)
++                if on.any():
++                    a_pred = torch.sigmoid(seg_logits[on]).flatten(1).mean(1)
++                    a_tgt = (tgt[on] @ self.extent_centers)
++                    ce = ce + (self.area_weight / self.extent_weight_ref) * \
++                        (torch.log(a_pred + 1e-4) - torch.log(a_tgt + 1e-4)).pow(2).mean()
++            return seg_logits, ce
++
++        if extent_mode == "pred":
++            p = p_hat
++        elif extent_mode == "true":
++            p = self.extent.soft_target(extent_bin)
++        elif extent_mode == "uniform":
++            p = uni
++        else:
++            raise ValueError(f"extent_mode must be 'pred', 'true' or 'uniform', got {extent_mode!r}")
++        seg_samples = []
++        for _ in range(num_samples):
++            image_features, text_features = self.encode_text_image(None, None, image, extent_p=p)
++            seg_logits, _ = self.compute_seg_logits(image_features, text_features, B, H, W)
++            seg_samples.append(seg_logits)
++        return torch.stack(seg_samples, dim=0)
++
++    def forward(self, image, text=None, num_samples=30, extent_bin=None, extent_mode="pred"):
++
++        if self.extent_mode == "bank":
++            return self.forward_extent(image, extent_bin=extent_bin,
++                                       extent_mode=extent_mode, num_samples=num_samples)
+ 
+         B, C, H, W = image.shape
+ 
+@@ -275,6 +366,8 @@ def build_medclipseg_unimedclip(cfg):
+             param.requires_grad_(True)
+         elif "upscale" in name:
+             param.requires_grad_(True)
++        elif name.startswith("extent.") or name.startswith("extent_head."):
++            param.requires_grad_(True)
+         else:
+             param.requires_grad_(False)
+ 
+diff --git a/utils/SurfaceDice.py b/utils/SurfaceDice.py
+index dcebd42..bb33f08 100644
+--- a/utils/SurfaceDice.py
++++ b/utils/SurfaceDice.py
+@@ -392,12 +392,12 @@ def compute_surface_distances(mask_gt, mask_pred, spacing_mm):
+   if borders_gt.any():
+     distmap_gt = scipy.ndimage.morphology.distance_transform_edt(~borders_gt, sampling=spacing_mm)
+   else:
+-    distmap_gt = np.Inf * np.ones(borders_gt.shape)
++    distmap_gt = np.inf * np.ones(borders_gt.shape)
+ 
+   if borders_pred.any():  
+     distmap_pred = scipy.ndimage.morphology.distance_transform_edt(~borders_pred, sampling=spacing_mm)
+   else:
+-    distmap_pred = np.Inf * np.ones(borders_pred.shape)
++    distmap_pred = np.inf * np.ones(borders_pred.shape)
+ 
+   # compute the area of each surface element
+   surface_area_map_gt = neighbour_code_to_surface_area[neighbour_code_map_gt]
+@@ -446,14 +446,14 @@ def compute_robust_hausdorff(surface_distances, percent):
+     idx = np.searchsorted(surfel_areas_cum_gt, percent/100.0)
+     perc_distance_gt_to_pred = distances_gt_to_pred[min(idx, len(distances_gt_to_pred)-1)]
+   else:
+-    perc_distance_gt_to_pred = np.Inf
++    perc_distance_gt_to_pred = np.inf
+     
+   if len(distances_pred_to_gt) > 0:
+     surfel_areas_cum_pred = np.cumsum(surfel_areas_pred) / np.sum(surfel_areas_pred)
+     idx = np.searchsorted(surfel_areas_cum_pred, percent/100.0)
+     perc_distance_pred_to_gt = distances_pred_to_gt[min(idx, len(distances_pred_to_gt)-1)]
+   else:
+-    perc_distance_pred_to_gt = np.Inf
++    perc_distance_pred_to_gt = np.inf
+     
+   return max( perc_distance_gt_to_pred, perc_distance_pred_to_gt)
+ 

@@ -1,0 +1,175 @@
+{
+ "rows": {
+  "MedCLIPSeg polyp pooled (5 targets)": {
+   "n": 681,
+   "G": 14.018103511676824,
+   "S_ext": {
+    "est": 93.49293147422462,
+    "ci": [
+     90.02399450578055,
+     96.99797827589265
+    ]
+   },
+   "N_ext": {
+    "est": 68.81369094271093,
+    "ci": [
+     63.2611205407827,
+     74.05047098645842
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg BUSI": {
+   "n": 78,
+   "G": 13.996102997012759,
+   "S_ext": {
+    "est": 80.7978577310412,
+    "ci": [
+     64.31824004682753,
+     92.37495074990004
+    ]
+   },
+   "N_ext": {
+    "est": 35.46927322654901,
+    "ci": [
+     18.96871857256116,
+     65.79792781426373
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg QaTa-COV19": {
+   "n": 2113,
+   "G": 23.17090463724474,
+   "S_ext": {
+    "est": 90.87110280374448,
+    "ci": [
+     89.29124155233721,
+     92.4017210254404
+    ]
+   },
+   "N_ext": {
+    "est": 45.62229774469539,
+    "ci": [
+     43.73200111394012,
+     47.46913700526969
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg Kvasir": {
+   "n": 100,
+   "G": 9.114410535479061,
+   "S_ext": {
+    "est": 87.72475467480548,
+    "ci": [
+     77.91237121194892,
+     95.16049097641582
+    ]
+   },
+   "N_ext": {
+    "est": 51.84619546345234,
+    "ci": [
+     30.559389970585855,
+     69.2085185007621
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg ClinicDB": {
+   "n": 61,
+   "G": 10.874089640598045,
+   "S_ext": {
+    "est": 84.06767970953439,
+    "ci": [
+     62.437196801687854,
+     96.0474504229863
+    ]
+   },
+   "N_ext": {
+    "est": 67.41638073700386,
+    "ci": [
+     37.2954792756957,
+     84.80628682818609
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg CVC300": {
+   "n": 60,
+   "G": 15.526380746264786,
+   "S_ext": {
+    "est": 85.90112187453241,
+    "ci": [
+     77.83622657589369,
+     93.1135166143497
+    ]
+   },
+   "N_ext": {
+    "est": 67.1943678784403,
+    "ci": [
+     54.60689564048532,
+     78.85423728973235
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg BKAI": {
+   "n": 100,
+   "G": 24.606323091515886,
+   "S_ext": {
+    "est": 92.03160932546616,
+    "ci": [
+     86.50949179720165,
+     96.95895507558643
+    ]
+   },
+   "N_ext": {
+    "est": 77.18971926835864,
+    "ci": [
+     67.03764591800383,
+     86.71047385857531
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "MedCLIPSeg ColonDB": {
+   "n": 360,
+   "G": 12.720424488611261,
+   "S_ext": {
+    "est": 98.33586083453586,
+    "ci": [
+     92.64888947196323,
+     104.58370973014614
+    ]
+   },
+   "N_ext": {
+    "est": 68.221891746512,
+    "ci": [
+     59.688229724631725,
+     76.56285368986944
+    ]
+   },
+   "source": "index/sufficiency_table.json (shared generator across blocks)"
+  },
+  "RecLMIS QaTa-COV19": {
+   "n": 2113,
+   "G": 14.683589102533196,
+   "S_ext": {
+    "est": 87.82759013521347,
+    "ci": [
+     86.11942828616384,
+     89.43082047765509
+    ]
+   },
+   "N_ext": {
+    "est": 57.956502350897054,
+    "ci": [
+     55.71638051633012,
+     60.177401340034464
+    ]
+   },
+   "source": "index/reclmis_scores/*.csv; matched = x_lvit_original (LViT register), arms register-matched (x_lobeonly_lvit, x_abllobe_lvit); fresh rng(0)"
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{"Image": "102_malignant.png", "Ground Truth": "102_malignant.png", "Description": "tumor; count one; size medium; shape triangular; location right"}
+{"Image": "103_normal.png", "Ground Truth": "103_normal.png", "Description": "tumor; count zero"}
+{"Image": "116_benign.png", "Ground Truth": "116_benign.png", "Description": "tumor; count one; size small; shape square; location top left"}
+{"Image": "116_malignant.png", "Ground Truth": "116_malignant.png", "Description": "tumor; count one; size small; shape oval; location top left"}
+{"Image": "128_malignant.png", "Ground Truth": "128_malignant.png", "Description": "tumor; count one; size large; shape circle; location center"}
+{"Image": "129_benign.png", "Ground Truth": "129_benign.png", "Description": "tumor; count one; size small; shape circle; location top"}
+{"Image": "129_malignant.png", "Ground Truth": "129_malignant.png", "Description": "tumor; count one; size large; shape circle; location center"}
+{"Image": "12_normal.png", "Ground Truth": "12_normal.png", "Description": "tumor; count zero"}
+{"Image": "133_normal.png", "Ground Truth": "133_normal.png", "Description": "tumor; count zero"}
+{"Image": "134_benign.png", "Ground Truth": "134_benign.png", "Description": "tumor; count one; size small; shape kidney; location top right"}
+{"Image": "138_benign.png", "Ground Truth": "138_benign.png", "Description": "tumor; count one; size small; shape circle; location top"}
+{"Image": "13_malignant.png", "Ground Truth": "13_malignant.png", "Description": "tumor; count one; size medium; shape square; location center"}
+{"Image": "13_normal.png", "Ground Truth": "13_normal.png", "Description": "tumor; count zero"}
+{"Image": "140_malignant.png", "Ground Truth": "140_malignant.png", "Description": "tumor; count one; size medium; shape circle; location top right"}
+{"Image": "141_benign.png", "Ground Truth": "141_benign.png", "Description": "tumor; count one; size large; shape circle; location center"}
+{"Image": "154_benign.png", "Ground Truth": "154_benign.png", "Description": "tumor; count one; size small; shape circle; location top"}
+{"Image": "165_malignant.png", "Ground Truth": "165_malignant.png", "Description": "tumor; count one; size large; shape circle; location right"}
+{"Image": "169_malignant.png", "Ground Truth": "169_malignant.png", "Description": "tumor; count one; size small; shape square; location right"}
+{"Image": "186_benign.png", "Ground Truth": "186_benign.png", "Description": "tumor; count one; size small; shape circle; location center"}
+{"Image": "187_malignant.png", "Ground Truth": "187_malignant.png", "Description": "tumor; count three; size medium; shape square; location top"}
+{"Image": "190_benign.png", "Ground Truth": "190_benign.png", "Description": "tumor; count one; size medium; shape oval; location center"}
+{"Image": "198_malignant.png", "Ground Truth": "198_malignant.png", "Description": "tumor; count two; size medium; shape circle; location top"}
+{"Image": "199_malignant.png", "Ground Truth": "199_malignant.png", "Description": "tumor; count one; size small; shape circle; location top"}
+{"Image": "209_malignant.png", "Ground Truth": "209_malignant.png", "Description": "tumor; count two; size small; shape square; location top"}
+{"Image": "20_benign.png", "Ground Truth": "20_benign.png", "Description": "tumor; count one; size small; shape oval; location top"}
+{"Image": "210_benign.png", "Ground Truth": "210_benign.png", "Description": "tumor; count one; size medium; shape square; location left"}
+{"Image": "214_benign.png", "Ground Truth": "214_benign.png", "Description": "tumor; count one; size small; shape circle; location top right"}
+{"Image": "219_benign.png", "Ground Truth": "219_benign.png", "Description": "tumor; count one; size small; shape heart; location top right"}
+{"Image": "220_benign.png", "Ground Truth": "220_benign.png", "Description": "tumor; count one; size small; shape square; location right"}
+{"Image": "227_benign.png", "Ground Truth": "227_benign.png", "Description": "tumor; count one; size small; location center"}
+{"Image": "239_benign.png", "Ground Truth": "239_benign.png", "Description": "tumor; count one; size small; shape square; location top"}
+{"Image": "23_benign.png", "Ground Truth": "23_benign.png", "Description": "tumor; count one; size small; shape circle; location center"}
+{"Image": "240_benign.png", "Ground Truth": "240_benign.png", "Description": "tumor; count two; size medium; shape circle; location center"}
+{"Image": "244_benign.png", "Ground Truth": "244_benign.png", "Description": "tumor; count one; size small; shape regular; location top right"}
+{"Image": "24_benign.png", "Ground Truth": "24_benign.png", "Description": "tumor; count one; size small; shape circle; location center"}
+{"Image": "264_benign.png", "Ground Truth": "264_benign.png", "Description": "tumor; count one; size medium; shape circle; location top"}
+{"Image": "270_benign.png", "Ground Truth": "270_benign.png", "Description": "tumor; count one; size small; shape square; location top right"}
+{"Image": "286_benign.png", "Ground Truth": "286_benign.png", "Description": "tumor; count one; size medium; shape square; location top"}
+{"Image": "290_benign.png", "Ground Truth": "290_benign.png", "Description": "tumor; count one; size medium; shape square; location top"}
+{"Image": "293_benign.png", "Ground Truth": "293_benign.png", "Description": "tumor; count one; size small; shape square; location left"}
+{"Image": "299_benign.png", "Ground Truth": "299_benign.png", "Description": "tumor; count one; size small; shape rectangle; location left"}
+{"Image": "308_benign.png", "Ground Truth": "308_benign.png", "Description": "tumor; count one; size small; shape square; location top"}
+{"Image": "30_malignant.png", "Ground Truth": "30_malignant.png", "Description": "tumor; count one; size medium; shape oval; location center"}
+{"Image": "333_benign.png", "Ground Truth": "333_benign.png", "Description": "tumor; count one; size medium; shape circle; location top right"}
+{"Image": "337_benign.png", "Ground Truth": "337_benign.png", "Description": "tumor; count one; size small; shape circle; location top right"}
+{"Image": "356_benign.png", "Ground Truth": "356_benign.png", "Description": "tumor; count one; size medium; shape circle; location top"}
+{"Image": "374_benign.png", "Ground Truth": "374_benign.png", "Description": "tumor; count one; size small; shape square; location top"}
+{"Image": "387_benign.png", "Ground Truth": "387_benign.png", "Description": "tumor; count one; size small; shape oval; location center"}
+{"Image": "38_normal.png", "Ground Truth": "38_normal.png", "Description": "tumor; count zero"}
+{"Image": "392_benign.png", "Ground Truth": "392_benign.png", "Description": "tumor; count one; size medium; shape square; location center"}
+{"Image": "411_benign.png", "Ground Truth": "411_benign.png", "Description": "tumor; count one; size medium; shape oval; location top"}
+{"Image": "41_normal.png", "Ground Truth": "41_normal.png", "Description": "tumor; count zero"}
+{"Image": "426_benign.png", "Ground Truth": "426_benign.png", "Description": "tumor; count one; size large; shape square; location top"}
+{"Image": "428_benign.png", "Ground Truth": "428_benign.png", "Description": "tumor; count one; size small; shape circle; location right"}
+{"Image": "431_benign.png", "Ground Truth": "431_benign.png", "Description": "tumor; count one; size small; shape circle; location top right"}
+{"Image": "435_benign.png", "Ground Truth": "435_benign.png", "Description": "tumor; count one; size small; shape circle; location top"}
+{"Image": "48_malignant.png", "Ground Truth": "48_malignant.png", "Description": "tumor; count one; size small; shape circle; location top right"}
+{"Image": "49_benign.png", "Ground Truth": "49_benign.png", "Description": "tumor; count one; size large; shape oval; location right"}
+{"Image": "49_normal.png", "Ground Truth": "49_normal.png", "Description": "tumor; count zero"}
+{"Image": "4_malignant.png", "Ground Truth": "4_malignant.png", "Description": "tumor; count one; size small; shape circle; location left"}
+{"Image": "53_malignant.png", "Ground Truth": "53_malignant.png", "Description": "tumor; count three; size small; shape square; location multi"}
+{"Image": "53_normal.png", "Ground Truth": "53_normal.png", "Description": "tumor; count zero"}
+{"Image": "54_benign.png", "Ground Truth": "54_benign.png", "Description": "tumor; count three; size small; shape oval; location multi"}
+{"Image": "55_benign.png", "Ground Truth": "55_benign.png", "Description": "tumor; count one; size small; shape circle; location center"}
+{"Image": "55_normal.png", "Ground Truth": "55_normal.png", "Description": "tumor; count zero"}
+{"Image": "59_benign.png", "Ground Truth": "59_benign.png", "Description": "tumor; count one; size small; shape circle; location top right"}
+{"Image": "60_normal.png", "Ground Truth": "60_normal.png", "Description": "tumor; count zero"}
+{"Image": "64_malignant.png", "Ground Truth": "64_malignant.png", "Description": "tumor; count one; size small; shape oval; location center"}
+{"Image": "65_benign.png", "Ground Truth": "65_benign.png", "Description": "tumor; count one; size small; shape oval; location top right"}
+{"Image": "66_normal.png", "Ground Truth": "66_normal.png", "Description": "tumor; count zero"}
+{"Image": "71_malignant.png", "Ground Truth": "71_malignant.png", "Description": "tumor; count one; size medium; shape circle; location center"}
+{"Image": "71_normal.png", "Ground Truth": "71_normal.png", "Description": "tumor; count zero"}
+{"Image": "72_benign.png", "Ground Truth": "72_benign.png", "Description": "tumor; count one; size small; shape circle; location left"}
+{"Image": "73_normal.png", "Ground Truth": "73_normal.png", "Description": "tumor; count zero"}
+{"Image": "75_malignant.png", "Ground Truth": "75_malignant.png", "Description": "tumor; count one; size medium; shape square; location top right"}
+{"Image": "80_benign.png", "Ground Truth": "80_benign.png", "Description": "tumor; count one; size medium; shape oval; location center"}
+{"Image": "87_malignant.png", "Ground Truth": "87_malignant.png", "Description": "tumor; count one; size medium; shape oval; location top right"}
+{"Image": "96_malignant.png", "Ground Truth": "96_malignant.png", "Description": "tumor; count one; size medium; shape circle; location top right"}

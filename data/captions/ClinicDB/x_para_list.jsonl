@@ -1,0 +1,61 @@
+{"Image": "288.png", "Ground Truth": "288.png", "Description": "polyp; count one; size small; colour white; shape circle; location center"}
+{"Image": "540.png", "Ground Truth": "540.png", "Description": "polyp; count one; size medium; colour white; shape round; location center"}
+{"Image": "93.png", "Ground Truth": "93.png", "Description": "polyp; count one; size small; colour pink; shape circle; location center"}
+{"Image": "246.png", "Ground Truth": "246.png", "Description": "polyp; count one; size medium; colour white; shape octagon; location center"}
+{"Image": "419.png", "Ground Truth": "419.png", "Description": "polyp; count two; size medium; colour white; shape ovoid; location multi"}
+{"Image": "437.png", "Ground Truth": "437.png", "Description": "polyp; count one; size small; colour pink; shape oval; location right"}
+{"Image": "393.png", "Ground Truth": "393.png", "Description": "polyp; count one; size small; colour yellow; shape round; location right"}
+{"Image": "64.png", "Ground Truth": "64.png", "Description": "polyp; count one; size small; colour white; shape circle; location right"}
+{"Image": "572.png", "Ground Truth": "572.png", "Description": "polyp; count one; size small; colour white; shape round; location right"}
+{"Image": "513.png", "Ground Truth": "513.png", "Description": "polyp; count one; size small; colour pink; shape circle; location center"}
+{"Image": "498.png", "Ground Truth": "498.png", "Description": "polyp; count one; size medium; colour pink; shape round; location right"}
+{"Image": "162.png", "Ground Truth": "162.png", "Description": "polyp; count one; size small; colour white; shape oval; location top"}
+{"Image": "446.png", "Ground Truth": "446.png", "Description": "polyp; count one; size medium; colour pink; shape round; location center"}
+{"Image": "477.png", "Ground Truth": "477.png", "Description": "polyp; count two; size medium; colour white; location multi"}
+{"Image": "30.png", "Ground Truth": "30.png", "Description": "polyp; count one; size medium; colour white; shape circle; location center"}
+{"Image": "440.png", "Ground Truth": "440.png", "Description": "polyp; count one; size small; colour pink; shape oval; location bottom left"}
+{"Image": "312.png", "Ground Truth": "312.png", "Description": "polyp; count one; size small; colour white; shape octagon; location bottom right"}
+{"Image": "442.png", "Ground Truth": "442.png", "Description": "polyp; count one; size small; colour white; shape round; location right"}
+{"Image": "157.png", "Ground Truth": "157.png", "Description": "polyp; count one; size small; colour white; shape triangular; location top"}
+{"Image": "471.png", "Ground Truth": "471.png", "Description": "polyp; count one; size medium; colour white; shape triangular; location right"}
+{"Image": "201.png", "Ground Truth": "201.png", "Description": "polyp; count two; size small; colour white; shape circle; location right"}
+{"Image": "331.png", "Ground Truth": "331.png", "Description": "polyp; count one; size small; colour white; shape circle; location center"}
+{"Image": "77.png", "Ground Truth": "77.png", "Description": "polyp; count two; size small; colour white; shape round; location multi"}
+{"Image": "332.png", "Ground Truth": "332.png", "Description": "polyp; count one; size small; colour yellow; shape circle; location center"}
+{"Image": "483.png", "Ground Truth": "483.png", "Description": "polyp; count one; size medium; colour orange; shape round; location center"}
+{"Image": "557.png", "Ground Truth": "557.png", "Description": "polyp; count two; size small; colour white; shape round; location center"}
+{"Image": "14.png", "Ground Truth": "14.png", "Description": "polyp; count two; size medium; colour orange; shape round; location multi"}
+{"Image": "218.png", "Ground Truth": "218.png", "Description": "polyp; count one; size small; colour pink; shape round; location bottom right"}
+{"Image": "174.png", "Ground Truth": "174.png", "Description": "polyp; count one; size medium; colour white; shape round; location center"}
+{"Image": "200.png", "Ground Truth": "200.png", "Description": "polyp; count one; size small; colour white; shape octagon; location center"}
+{"Image": "69.png", "Ground Truth": "69.png", "Description": "polyp; count one; size small; colour white; shape circle; location bottom"}
+{"Image": "396.png", "Ground Truth": "396.png", "Description": "polyp; count one; size medium; colour yellow; shape round; location right"}
+{"Image": "597.png", "Ground Truth": "597.png", "Description": "polyp; count one; size small; colour white; shape circle; location bottom right"}
+{"Image": "457.png", "Ground Truth": "457.png", "Description": "polyp; count one; size medium; colour white; shape oval; location center"}
+{"Image": "15.png", "Ground Truth": "15.png", "Description": "polyp; count two; size large; colour brown; shape round; location multi"}
+{"Image": "41.png", "Ground Truth": "41.png", "Description": "polyp; count one; size small; colour white; shape circle; location center"}
+{"Image": "293.png", "Ground Truth": "293.png", "Description": "polyp; count one; size small; colour white; shape circle; location center"}
+{"Image": "211.png", "Ground Truth": "211.png", "Description": "polyp; count one; size medium; colour white; shape mouth; location right"}
+{"Image": "382.png", "Ground Truth": "382.png", "Description": "polyp; count one; size small; colour white; shape circle; location bottom"}
+{"Image": "35.png", "Ground Truth": "35.png", "Description": "polyp; count one; size small; colour white; shape oval; location center"}
+{"Image": "532.png", "Ground Truth": "532.png", "Description": "polyp; count one; size small; colour yellow; shape octagon; location top right"}
+{"Image": "343.png", "Ground Truth": "343.png", "Description": "polyp; count one; size small; colour pink; shape circle; location bottom"}
+{"Image": "444.png", "Ground Truth": "444.png", "Description": "polyp; count one; size small; colour pink; shape round; location bottom"}
+{"Image": "7.png", "Ground Truth": "7.png", "Description": "polyp; count one; size medium; colour yellow; shape round; location center"}
+{"Image": "547.png", "Ground Truth": "547.png", "Description": "polyp; count two; size small; colour white; shape oval; location multi"}
+{"Image": "242.png", "Ground Truth": "242.png", "Description": "polyp; count one; size medium; colour white; shape octagon; location bottom"}
+{"Image": "99.png", "Ground Truth": "99.png", "Description": "polyp; count one; size small; colour red; shape round; location center"}
+{"Image": "578.png", "Ground Truth": "578.png", "Description": "polyp; count one; size small; colour brown; shape oval; location top right"}
+{"Image": "496.png", "Ground Truth": "496.png", "Description": "polyp; count one; size medium; colour pink; shape round; location bottom"}
+{"Image": "44.png", "Ground Truth": "44.png", "Description": "polyp; count one; size small; colour white; shape round; location center"}
+{"Image": "176.png", "Ground Truth": "176.png", "Description": "polyp; count one; size medium; colour yellow; shape round; location bottom"}
+{"Image": "467.png", "Ground Truth": "467.png", "Description": "polyp; count one; size medium; colour white; location right"}
+{"Image": "429.png", "Ground Truth": "429.png", "Description": "polyp; count one; size small; colour white; shape heart; location center"}
+{"Image": "2.png", "Ground Truth": "2.png", "Description": "polyp; count one; size medium; colour yellow; shape round; location bottom"}
+{"Image": "515.png", "Ground Truth": "515.png", "Description": "polyp; count one; size small; colour white; shape round; location right"}
+{"Image": "313.png", "Ground Truth": "313.png", "Description": "polyp; count one; size small; colour white; shape circle; location bottom right"}
+{"Image": "504.png", "Ground Truth": "504.png", "Description": "polyp; count one; size medium; colour pink; shape round; location bottom"}
+{"Image": "95.png", "Ground Truth": "95.png", "Description": "polyp; count one; size small; colour pink; shape circle; location top"}
+{"Image": "374.png", "Ground Truth": "374.png", "Description": "polyp; count one; size small; colour white; shape circle; location center"}
+{"Image": "390.png", "Ground Truth": "390.png", "Description": "polyp; count one; size medium; colour white; shape round; location right"}
+{"Image": "523.png", "Ground Truth": "523.png", "Description": "polyp; count one; size small; colour pink; shape circle; location bottom"}

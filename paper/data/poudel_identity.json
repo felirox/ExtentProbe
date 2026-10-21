@@ -1,0 +1,133 @@
+{
+ "medvlsm_commit": "dc36a3af83035efa344c8ce26397528ad173569e",
+ "files": [
+  {
+   "set": "Kvasir",
+   "file": "Test_text_original.xlsx",
+   "rows": 100,
+   "in_medvlsm": 100,
+   "p6_exact": 100
+  },
+  {
+   "set": "Kvasir",
+   "file": "Train_text.xlsx",
+   "rows": 800,
+   "in_medvlsm": 800,
+   "p6_exact": 800
+  },
+  {
+   "set": "Kvasir",
+   "file": "Val_text.xlsx",
+   "rows": 100,
+   "in_medvlsm": 100,
+   "p6_exact": 100
+  },
+  {
+   "set": "BUSI",
+   "file": "Test_text_original.xlsx",
+   "rows": 78,
+   "in_medvlsm": 78,
+   "p6_exact": 78
+  },
+  {
+   "set": "BUSI",
+   "file": "Train_text.xlsx",
+   "rows": 624,
+   "in_medvlsm": 624,
+   "p6_exact": 624
+  },
+  {
+   "set": "BUSI",
+   "file": "Val_text.xlsx",
+   "rows": 78,
+   "in_medvlsm": 78,
+   "p6_exact": 78
+  },
+  {
+   "set": "ClinicDB",
+   "file": "Test_text_original.xlsx",
+   "rows": 61,
+   "in_medvlsm": 61,
+   "p6_exact": 61
+  },
+  {
+   "set": "ClinicDB",
+   "file": "Train_text.xlsx",
+   "rows": 490,
+   "in_medvlsm": 490,
+   "p6_exact": 490
+  },
+  {
+   "set": "ClinicDB",
+   "file": "Val_text.xlsx",
+   "rows": 61,
+   "in_medvlsm": 61,
+   "p6_exact": 61
+  },
+  {
+   "set": "BKAI",
+   "file": "Test_text_original.xlsx",
+   "rows": 100,
+   "in_medvlsm": 100,
+   "p6_exact": 100
+  },
+  {
+   "set": "BKAI",
+   "file": "Train_text.xlsx",
+   "rows": 800,
+   "in_medvlsm": 800,
+   "p6_exact": 800
+  },
+  {
+   "set": "BKAI",
+   "file": "Val_text.xlsx",
+   "rows": 100,
+   "in_medvlsm": 100,
+   "p6_exact": 100
+  },
+  {
+   "set": "CVC300",
+   "file": "Test_text_original.xlsx",
+   "rows": 60,
+   "in_medvlsm": 60,
+   "p6_exact": 60
+  },
+  {
+   "set": "CVC300",
+   "file": "Train_text.xlsx",
+   "rows": 20,
+   "in_medvlsm": 20,
+   "p6_exact": 20
+  },
+  {
+   "set": "CVC300",
+   "file": "Val_text.xlsx",
+   "rows": 0,
+   "in_medvlsm": 0,
+   "p6_exact": 0
+  },
+  {
+   "set": "ColonDB",
+   "file": "Test_text_original.xlsx",
+   "rows": 360,
+   "in_medvlsm": 360,
+   "p6_exact": 360
+  },
+  {
+   "set": "ColonDB",
+   "file": "Train_text.xlsx",
+   "rows": 20,
+   "in_medvlsm": 20,
+   "p6_exact": 20
+  },
+  {
+   "set": "ColonDB",
+   "file": "Val_text.xlsx",
+   "rows": 0,
+   "in_medvlsm": 0,
+   "p6_exact": 0
+  }
+ ],
+ "rows": 3852,
+ "p6_exact": 3852
+}

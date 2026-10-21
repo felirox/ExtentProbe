@@ -1,0 +1,18 @@
+# environments and caches
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+
+# external code, data and weights (see README)
+third_party/
+checkpoints/
+outputs/
+
+# generated figures and files that infer.py or the scripts write locally
+paper/figs/
+paper/data/medvlsm/
+data/maps/mc_train/
+data/scores/manifest_*.json
+data/scores/*.lock
+*.log

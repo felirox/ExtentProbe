@@ -1,0 +1,90 @@
+{
+ "source": "Kvasir",
+ "n_bins": 20,
+ "level_tag": "fine20",
+ "edges": [
+  0.025426581400897097,
+  0.033365114581459326,
+  0.04022137680272037,
+  0.04794162953884945,
+  0.058989688326573426,
+  0.06963983375636741,
+  0.0784285809905016,
+  0.08955073979010417,
+  0.10152659818124782,
+  0.11363398379119986,
+  0.12826519665589517,
+  0.1409925377661833,
+  0.16044086162808774,
+  0.1791187706575959,
+  0.21007193908859148,
+  0.2433232382302729,
+  0.27944566433056356,
+  0.32164989379936165,
+  0.41143841116636337
+ ],
+ "level_words": [
+  "minute",
+  "tiny",
+  "miniature",
+  "small",
+  "little",
+  "modest",
+  "slight",
+  "moderate",
+  "medium",
+  "average",
+  "fair",
+  "sizable",
+  "biggish",
+  "large",
+  "big",
+  "major",
+  "wide",
+  "broad",
+  "huge",
+  "enormous"
+ ],
+ "targets": {
+  "Kvasir": {
+   "n": 100,
+   "conditions": [
+    "x_fine20_pred",
+    "x_fine20_true"
+   ],
+   "example": "one tiny pink circle polyp, located in right of the image"
+  },
+  "ClinicDB": {
+   "n": 61,
+   "conditions": [
+    "x_fine20_pred",
+    "x_fine20_true"
+   ],
+   "example": "one miniature white circle polyp, located in center of the image"
+  },
+  "CVC300": {
+   "n": 60,
+   "conditions": [
+    "x_fine20_pred",
+    "x_fine20_true"
+   ],
+   "example": "one small white circle polyp, located in center of the image"
+  },
+  "BKAI": {
+   "n": 100,
+   "conditions": [
+    "x_fine20_pred",
+    "x_fine20_true"
+   ],
+   "example": "one medium pink round polyp, located in bottom right of the image"
+  },
+  "ColonDB": {
+   "n": 360,
+   "conditions": [
+    "x_fine20_pred",
+    "x_fine20_true"
+   ],
+   "example": "one minute white circle polyp, located in bottom right of the image"
+  }
+ }
+}

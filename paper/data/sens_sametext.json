@@ -1,0 +1,384 @@
+{
+ "inputs": {
+  "data/captions/Covid19/oracle.jsonl": {
+   "sha256": "6c52492454884f57ea9226742bfc38b64e12f27a3894dfc7e81a7d65384bfae2"
+  },
+  "data/captions/Covid19/shuffled.jsonl": {
+   "sha256": "91ade8edee62d0bc3464e30abdf7cd55b3a84b8b87d991228521112b12ecf5d9"
+  },
+  "data/scores/leakage_protocol.json": {
+   "sha256": "cb1183a7254fc7eaa0621ee44a09fdb9c3dc6a9ffd3c13f35cb86bc5a96420b2"
+  },
+  "data/scores/reclmis_scores/null.csv": {
+   "sha256": "a1bfa965669d806797609a472ab0fbec3a9434925483565b7444fc0f80c96eb9"
+  },
+  "data/scores/reclmis_scores/oracle.csv": {
+   "sha256": "7501ff5c1b0e675b4ee5a419eb77efa7815ad396fc9a5228c21051a789609726"
+  },
+  "data/scores/reclmis_scores/shuffled.csv": {
+   "sha256": "0f1cfb876defb37765355ae7f78185ab02323ba826cbda0202a5da0bbf44e1d7"
+  },
+  "data/scores/reclmis_scores/x_lvit_original.csv": {
+   "sha256": "f105aa396a01e6538d583fde4229e0001e50344965185b97df438f9caeb14e4b"
+  },
+  "data/scores/scores_BUSI__BUSI.parquet": {
+   "sha256": "18be0c5837d592486de6cde8f5ed28d507adeef28be9859e2f4e5c21a91e8198"
+  },
+  "data/scores/scores_Covid19__Covid19.parquet": {
+   "sha256": "ba5d0c0446cec75afc29aeb9eb3f244cb03bcf16750370941cdaf0f90789114e"
+  },
+  "data/scores/scores_Kvasir__BKAI.parquet": {
+   "sha256": "ddaa3b5fb4210b5818e6432c0b11e55bee42c70a1bf8cbd933f9b63e929e4047"
+  },
+  "data/scores/scores_Kvasir__CVC300.parquet": {
+   "sha256": "5672e69849903d00714add3a93f00d50ee97558d63ce05f7338ca11bb66ba8b1"
+  },
+  "data/scores/scores_Kvasir__ClinicDB.parquet": {
+   "sha256": "83dd60ec04690f06c7077547ccd7fa4238b39e6eb8ad08e05e9346549c602574"
+  },
+  "data/scores/scores_Kvasir__ColonDB.parquet": {
+   "sha256": "7c92ae407bfc36edef28e6316b6b576ed7ab27f9f5cb57131ea266d739b16a34"
+  },
+  "data/scores/scores_Kvasir__Kvasir.parquet": {
+   "sha256": "d7063694a736e993379e361a0160a6956fb807fdc83b357c8945606a3bf9554a"
+  },
+  "paper/data/numbers.json": {
+   "sha256": "3d2887685fa9395d5fd97e23731c4dbee1df8b41bb5dd878071f3f204e790a92"
+  },
+  "paper/data/sens_misc.json": {
+   "sha256": "9debc7ae357aa535d85ae6c651ad20a2f16d7fe415861d6c4097aa4116a4d232"
+  }
+ },
+ "nboot": 10000,
+ "note": "information only: the excluded images are those whose caption text is shared with other test images (common captions), not a random subset",
+ "pairs": {
+  "MedCLIPSeg BUSI->BUSI": {
+   "G": 13.996103,
+   "G_excl": 13.380813,
+   "P": -12.230012,
+   "P_excl": -14.262931,
+   "P_same": 25.378972,
+   "frac_same_text": 0.051282,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 78,
+   "n_distinct_captions": 56,
+   "n_excl": 74,
+   "n_same_text": 4,
+   "pi": {
+    "est": -87.381555,
+    "hi": -21.751913,
+    "lo": -204.859249
+   },
+   "pi_excl": {
+    "est": -106.592407,
+    "hi": -37.453248,
+    "lo": -240.170717
+   },
+   "pi_excl_minus_pi": -19.210852,
+   "stored_bound_diff": [
+    -0.494556,
+    1.177158
+   ],
+   "stored_pi": {
+    "est": -87.381555,
+    "hi": -22.929071,
+    "lo": -204.364694
+   }
+  },
+  "MedCLIPSeg Covid19->Covid19": {
+   "G": 23.170905,
+   "G_excl": 22.411904,
+   "P": 10.434,
+   "P_excl": 8.119244,
+   "P_same": 29.384807,
+   "frac_same_text": 0.10885,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 2113,
+   "n_distinct_captions": 191,
+   "n_excl": 1883,
+   "n_same_text": 230,
+   "pi": {
+    "est": 45.030611,
+    "hi": 48.491559,
+    "lo": 41.336474
+   },
+   "pi_excl": {
+    "est": 36.227372,
+    "hi": 40.047577,
+    "lo": 32.177059
+   },
+   "pi_excl_minus_pi": -8.803239,
+   "stored_bound_diff": [
+    -0.043486,
+    0.004392
+   ],
+   "stored_pi": {
+    "est": 45.030611,
+    "hi": 48.487167,
+    "lo": 41.37996
+   }
+  },
+  "MedCLIPSeg Kvasir->BKAI": {
+   "G": 24.606323,
+   "G_excl": 24.150907,
+   "P": 19.197342,
+   "P_excl": 18.68729,
+   "P_same": 69.692492,
+   "frac_same_text": 0.01,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 100,
+   "n_distinct_captions": 78,
+   "n_excl": 99,
+   "n_same_text": 1,
+   "pi": {
+    "est": 78.01792,
+    "hi": 90.282615,
+    "lo": 65.283417
+   },
+   "pi_excl": {
+    "est": 77.377174,
+    "hi": 90.008299,
+    "lo": 64.320653
+   },
+   "pi_excl_minus_pi": -0.640746,
+   "stored_bound_diff": [
+    0.129223,
+    0.02155
+   ],
+   "stored_pi": {
+    "est": 78.01792,
+    "hi": 90.261064,
+    "lo": 65.154194
+   }
+  },
+  "MedCLIPSeg Kvasir->CVC300": {
+   "G": 15.526381,
+   "G_excl": 14.880757,
+   "P": 14.170638,
+   "P_excl": 13.220663,
+   "P_same": 18.402343,
+   "frac_same_text": 0.183333,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 60,
+   "n_distinct_captions": 23,
+   "n_excl": 49,
+   "n_same_text": 11,
+   "pi": {
+    "est": 91.268132,
+    "hi": 100.777831,
+    "lo": 80.403527
+   },
+   "pi_excl": {
+    "est": 88.844025,
+    "hi": 100.839516,
+    "lo": 75.147145
+   },
+   "pi_excl_minus_pi": -2.424107,
+   "stored_bound_diff": [
+    0.043045,
+    0.242067
+   ],
+   "stored_pi": {
+    "est": 91.268132,
+    "hi": 100.535763,
+    "lo": 80.360482
+   }
+  },
+  "MedCLIPSeg Kvasir->ClinicDB": {
+   "G": 10.87409,
+   "G_excl": 10.87409,
+   "P": 6.139303,
+   "P_excl": 6.139303,
+   "frac_same_text": 0.0,
+   "n": 61,
+   "n_distinct_captions": 48,
+   "n_excl": 61,
+   "n_same_text": 0,
+   "pi": {
+    "est": 56.458086,
+    "hi": 91.446649,
+    "lo": 3.110943
+   },
+   "pi_excl": {
+    "est": 56.458086,
+    "hi": 91.446649,
+    "lo": 3.110943
+   },
+   "pi_excl_minus_pi": 0.0,
+   "stored_bound_diff": [
+    -0.104,
+    0.48472
+   ],
+   "stored_pi": {
+    "est": 56.458086,
+    "hi": 90.96193,
+    "lo": 3.214943
+   }
+  },
+  "MedCLIPSeg Kvasir->ColonDB": {
+   "G": 12.720424,
+   "G_excl": 12.845504,
+   "P": 1.787791,
+   "P_excl": 1.404376,
+   "P_same": 10.031214,
+   "frac_same_text": 0.044444,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 360,
+   "n_distinct_captions": 101,
+   "n_excl": 344,
+   "n_same_text": 16,
+   "pi": {
+    "est": 14.054494,
+    "hi": 34.786029,
+    "lo": -12.209427
+   },
+   "pi_excl": {
+    "est": 10.932824,
+    "hi": 32.206249,
+    "lo": -16.069996
+   },
+   "pi_excl_minus_pi": -3.121671,
+   "stored_bound_diff": [
+    -0.347413,
+    0.69723
+   ],
+   "stored_pi": {
+    "est": 14.054494,
+    "hi": 34.088798,
+    "lo": -11.862014
+   }
+  },
+  "MedCLIPSeg Kvasir->Kvasir": {
+   "G": 9.114411,
+   "G_excl": 8.943184,
+   "P": -0.005086,
+   "P_excl": -0.268429,
+   "P_same": 26.065794,
+   "frac_same_text": 0.01,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 100,
+   "n_distinct_captions": 66,
+   "n_excl": 99,
+   "n_same_text": 1,
+   "pi": {
+    "est": -0.055805,
+    "hi": 35.235865,
+    "lo": -60.643088
+   },
+   "pi_excl": {
+    "est": -3.001487,
+    "hi": 32.629567,
+    "lo": -67.902624
+   },
+   "pi_excl_minus_pi": -2.945682,
+   "stored_bound_diff": [
+    -0.937053,
+    -0.02468
+   ],
+   "stored_pi": {
+    "est": -0.055805,
+    "hi": 35.260545,
+    "lo": -59.706035
+   }
+  },
+  "RecLMIS Covid19->Covid19": {
+   "G": 14.683589,
+   "G_excl": 14.050394,
+   "P": 2.126038,
+   "P_excl": -0.0048,
+   "P_same": 19.571114,
+   "frac_same_text": 0.10885,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 2113,
+   "n_excl": 1883,
+   "n_same_text": 230,
+   "pi": {
+    "est": 14.479005,
+    "hi": 19.806823,
+    "lo": 8.893751
+   },
+   "pi_excl": {
+    "est": -0.034164,
+    "hi": 6.004387,
+    "lo": -6.431873
+   },
+   "pi_excl_minus_pi": -14.513169,
+   "stored_bound_diff": [
+    0.001535,
+    -0.011734
+   ],
+   "stored_pi": {
+    "est": 14.479005,
+    "hi": 19.818556,
+    "lo": 8.892216
+   }
+  }
+ },
+ "pooled": {
+  "polyp_all": {
+   "G": 14.018104,
+   "G_excl": 13.938106,
+   "P": 5.561771,
+   "P_excl": 5.105648,
+   "P_same": 15.816672,
+   "frac_same_text": 0.042584,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 681,
+   "n_excl": 652,
+   "n_same_text": 29,
+   "pi": {
+    "est": 39.675632,
+    "hi": 50.844752,
+    "lo": 27.291195
+   },
+   "pi_excl": {
+    "est": 36.630862,
+    "hi": 48.247422,
+    "lo": 23.130872
+   },
+   "pi_excl_minus_pi": -3.04477
+  },
+  "polyp_dg": {
+   "G": 14.862113,
+   "G_excl": 14.832314,
+   "P": 6.519922,
+   "P_excl": 6.067734,
+   "P_same": 15.450632,
+   "frac_same_text": 0.048193,
+   "max_abs_shuffled_minus_own_on_same": 0.0,
+   "n": 581,
+   "n_excl": 553,
+   "n_same_text": 28,
+   "pi": {
+    "est": 43.869417,
+    "hi": 55.22372,
+    "lo": 30.895641
+   },
+   "pi_excl": {
+    "est": 40.908885,
+    "hi": 52.896629,
+    "lo": 26.844239
+   },
+   "pi_excl_minus_pi": -2.960532
+  }
+ },
+ "rng": "numpy.random.default_rng(0), fresh per bootstrap estimate (common.rng)",
+ "rules": {
+  "pi": "pi = mean(shuffled - null) / mean(matched - null), Dice x100 per image; matched = oracle (MedCLIPSeg) or x_lvit_original (RecLMIS); pi_excl: the same over the rows that are not same-text",
+  "pooled": "colonoscopy pools concatenate the per-test-set rows keyed target/image (CVC-300 images that repeat CVC-ColonDB images count twice, as in the paper's pooled numbers)",
+  "same_text": "a row is same-text when the caption string of its 'shuffled' condition equals the caption string of its 'oracle' condition for the same image (exact string equality, as stored in the score file's 'caption' column); RecLMIS: Description of captions/Covid19/shuffled.jsonl equals that of oracle.jsonl for the same Image"
+ },
+ "script": {
+  "path": "paper/scripts/sens_sametext.py",
+  "sha256": "f272caa7551df69298db3dcbe2337524ccc6b65e15a40f12e13527fc421ed7ca"
+ },
+ "summary_colonoscopy_busi": {
+  "max_abs_shift_colonoscopy": 3.121671,
+  "n_same_text_max": 16,
+  "n_same_text_min": 0,
+  "sign_changes": [
+   "RecLMIS Covid19->Covid19"
+  ]
+ },
+ "written": "2026-10-21T17:53:51+09:00"
+}

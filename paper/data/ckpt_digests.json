@@ -1,0 +1,496 @@
+{
+ "note": "SHA-256 digests of every checkpoint whose outputs this paper reports.",
+ "files": [
+  {
+   "group": "Published MedCLIPSeg",
+   "model": "Kvasir-SEG",
+   "seed": null,
+   "path": "medclipseg/Kvasir/trained_models/seed666/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008268370,
+   "sha256": "dfc76ba75d0aa4b6ec8e05fee72909aa8b399baebc97ae9427cad70c4fc4df1c"
+  },
+  {
+   "group": "Published MedCLIPSeg",
+   "model": "BUSI",
+   "seed": null,
+   "path": "medclipseg/BUSI/trained_models/seed666/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008268370,
+   "sha256": "14fe67e2145e18b42ea7a4a3c52b751ed34cffdf69c4189c98b7fd293c5e5b31"
+  },
+  {
+   "group": "Published MedCLIPSeg",
+   "model": "QaTa-COV19",
+   "seed": null,
+   "path": "medclipseg/Covid19/trained_models/seed666/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008268370,
+   "sha256": "1963632a11b37ae13358de79e1a7af01c4e748541671dfb587aa5844a9418ba1"
+  },
+  {
+   "group": "Published RecLMIS",
+   "model": "QaTa-COV19",
+   "seed": null,
+   "path": "reclmis/covid19.pth",
+   "bytes": 883172234,
+   "sha256": "9227ee7b424100f8695b59ff8aa744933ac996654852be4cf1f0335c16d72ee8"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Original",
+   "seed": 1,
+   "run": "rt_orig_s1",
+   "path": "retrain/rt_orig_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "bcfd5572bb392a3343a9e8166fe2e2434e67d724d1e5f67bf37091e266479dea"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Original",
+   "seed": 2,
+   "run": "rt_orig_s2",
+   "path": "retrain/rt_orig_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "ea425c85909445cb899fd74bb1dabe3a2a04c304951bfbe5077a8959bc3cc473"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Original",
+   "seed": 3,
+   "run": "rt_orig_s3",
+   "path": "retrain/rt_orig_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "999a774e5b1ed1378ee602b10a5327a344e80b9b028c5309049b470cde31c896"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Size-blind",
+   "seed": 1,
+   "run": "rt_nosize_s1",
+   "path": "retrain/rt_nosize_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "d9a9fcfc8db4ffd04cf603006b76c4b190daf84102978e58089c2d96bbbbf547"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Size-blind",
+   "seed": 2,
+   "run": "rt_nosize_s2",
+   "path": "retrain/rt_nosize_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "aa5bff3ba146e2f052fdd560948a9ef8e5380619f6614313a1e67d6f02f16e6c"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Size-blind",
+   "seed": 3,
+   "run": "rt_nosize_s3",
+   "path": "retrain/rt_nosize_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "1e06edd1cf350ba563a0be8ce16699417d4852276099c7a1724183d40d2b01d9"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Size-only",
+   "seed": 1,
+   "run": "rt_sizeonly_s1",
+   "path": "retrain/rt_sizeonly_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "4a341b4569375fdb3d0d104abbe3fcf304b76195766c1d7057e72872a2c3154d"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Size-only",
+   "seed": 2,
+   "run": "rt_sizeonly_s2",
+   "path": "retrain/rt_sizeonly_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "34e7df0a3aa70deca0f05c6473435eeee31d736f54bbec4ee8c9ca9f3e06a734"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Size-only",
+   "seed": 3,
+   "run": "rt_sizeonly_s3",
+   "path": "retrain/rt_sizeonly_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "131519d81b5073050488cf926402fbd58b1f22caeccda903a2e8a0f7179bd951"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Mismatched",
+   "seed": 1,
+   "run": "rt_shuffled_s1",
+   "path": "retrain/rt_shuffled_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "939bffbf6082786805626f69924ff86421bd655bf241883c25aeb85ad86f26ec"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Mismatched",
+   "seed": 2,
+   "run": "rt_shuffled_s2",
+   "path": "retrain/rt_shuffled_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "be5fb8030a9c545a76246a524ca712746f69ad4a668e8bdc21df728b984b253b"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Mismatched",
+   "seed": 3,
+   "run": "rt_shuffled_s3",
+   "path": "retrain/rt_shuffled_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "ca041ddbe15702f03b1411f745ec3b6f0fce96ea416c7a84a0437c6355a83818"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Text-free",
+   "seed": 1,
+   "run": "rt_null_s1",
+   "path": "retrain/rt_null_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "a3eef95d5219e025cf14e0a88f7376771c45ad3ccacf4c6324711a0278841e0e"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Text-free",
+   "seed": 2,
+   "run": "rt_null_s2",
+   "path": "retrain/rt_null_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "3c97069550b783d36d10d78ae85d3bc6cf6578d32d721521a76fab6b86b16e91"
+  },
+  {
+   "group": "Kvasir-SEG retraining",
+   "model": "Text-free",
+   "seed": 3,
+   "run": "rt_null_s3",
+   "path": "retrain/rt_null_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 858608011,
+   "sha256": "1aaf5e9122db9f749eab05d8f1ccdcaa4ab3820c264183b65e15746f3bb32020"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Original",
+   "seed": 1,
+   "run": "brt_orig_s1",
+   "path": "retrain/brt_orig_s1/BUSI/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "18b5820ca30269ec007188292e002b3259f8f2543896c414030f82be0f3fd24a"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Original",
+   "seed": 2,
+   "run": "brt_orig_s2",
+   "path": "retrain/brt_orig_s2/BUSI/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "4b232180a93f478f198834256aa430d907c0a6540e9f9108f2ddd5808b7b6a85"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Original",
+   "seed": 3,
+   "run": "brt_orig_s3",
+   "path": "retrain/brt_orig_s3/BUSI/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "8fcc1460bd70973d8b3a8f8c5802278c5c4caca344085a82dc075bc857641b23"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Size-blind",
+   "seed": 1,
+   "run": "brt_nosize_s1",
+   "path": "retrain/brt_nosize_s1/BUSI/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "03d0581fce09adbb3eb618edaa794f0ea0ea8b1cb6d3266fd82f86abc04568bc"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Size-blind",
+   "seed": 2,
+   "run": "brt_nosize_s2",
+   "path": "retrain/brt_nosize_s2/BUSI/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "e3e9ac0e0088c2df1e43ba4e8d8dfa6a4f37b7d052eff197964587ef4c61eae7"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Size-blind",
+   "seed": 3,
+   "run": "brt_nosize_s3",
+   "path": "retrain/brt_nosize_s3/BUSI/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "ee140cae317762df82c94753e66f70c84a7b90d66eddbe39af6ab4beaa0d0bd1"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Size-only",
+   "seed": 1,
+   "run": "brt_sizeonly_s1",
+   "path": "retrain/brt_sizeonly_s1/BUSI/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "5329a96b7a2e6f2f46888d4e18e50456ae8effcb060d82bbb86ae43a2729ff6a"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Size-only",
+   "seed": 2,
+   "run": "brt_sizeonly_s2",
+   "path": "retrain/brt_sizeonly_s2/BUSI/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "6d32cd5144ddcf5040280a6d19f441ca8d602ace90cdc33468e9ee71b9c752d3"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Size-only",
+   "seed": 3,
+   "run": "brt_sizeonly_s3",
+   "path": "retrain/brt_sizeonly_s3/BUSI/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "626802707dfdb750613fd6d1e5146ff4109b5a1ff12b13773c55a8788573f666"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Mismatched",
+   "seed": 1,
+   "run": "brt_shuffled_s1",
+   "path": "retrain/brt_shuffled_s1/BUSI/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "8652f0401c2eb8cbf5e252e57346b18a2741eb79c3da9177b5e295eefc94efd8"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Mismatched",
+   "seed": 2,
+   "run": "brt_shuffled_s2",
+   "path": "retrain/brt_shuffled_s2/BUSI/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "f88e535843f092197b61e4d2a473534d3c9186a395eb27c91172640fd676a524"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Mismatched",
+   "seed": 3,
+   "run": "brt_shuffled_s3",
+   "path": "retrain/brt_shuffled_s3/BUSI/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "107c1e905dc05853eada8fd455f744367c67e069d413e0d5983e5bc88b84166c"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Text-free",
+   "seed": 1,
+   "run": "brt_null_s1",
+   "path": "retrain/brt_null_s1/BUSI/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "ab0c3cf1a09cf87a3c2011dd8e5c2fd035e542ea8c72e2559f6e1f16658fe887"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Text-free",
+   "seed": 2,
+   "run": "brt_null_s2",
+   "path": "retrain/brt_null_s2/BUSI/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "12a209a055d3a14df317051b6ea932dc8a77ab21a798180de89ae5ce55a6475f"
+  },
+  {
+   "group": "BUSI retraining",
+   "model": "Text-free",
+   "seed": 3,
+   "run": "brt_null_s3",
+   "path": "retrain/brt_null_s3/BUSI/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "e44c9f127ad295d70c751640d9ec53e07e516ac7fb3ccadc41b8034770ce0ecb"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Original",
+   "seed": 1,
+   "run": "qrt_orig_s1",
+   "path": "retrain/qrt_orig_s1/Covid19/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "047883b27f8ec56a127f21f81a683f5186e375838c244282282b324dbc9c94d5"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Original",
+   "seed": 2,
+   "run": "qrt_orig_s2",
+   "path": "retrain/qrt_orig_s2/Covid19/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "e48014043aa5c03717fb3a51e1e2a15ce8be89a4113dfe1e0db301250e67bce7"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Original",
+   "seed": 3,
+   "run": "qrt_orig_s3",
+   "path": "retrain/qrt_orig_s3/Covid19/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "e83ec2ef14369e722ad790ad6ab83a7a6d24919cf6a344159575f95441768384"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Zone-blind",
+   "seed": 1,
+   "run": "qrt_zoneblind_s1",
+   "path": "retrain/qrt_zoneblind_s1/Covid19/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "6c0d30e6de5f2ec245dc56e81bb0c2a0c80cef026a5d59bfa8e3fab4cb7e2d35"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Zone-blind",
+   "seed": 2,
+   "run": "qrt_zoneblind_s2",
+   "path": "retrain/qrt_zoneblind_s2/Covid19/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "90d612e80d56455e288f536496327a90320a84d40877386b0b16f91ca3471947"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Zone-blind",
+   "seed": 3,
+   "run": "qrt_zoneblind_s3",
+   "path": "retrain/qrt_zoneblind_s3/Covid19/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "8bb8b12d2c1057666532ef80c8d9507e3faed9cf43ca39cc14e3fc8b31cf9272"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Zone-only",
+   "seed": 1,
+   "run": "qrt_zoneonly_s1",
+   "path": "retrain/qrt_zoneonly_s1/Covid19/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "8eb47d35cfa5f99022cc87714a24dc642acc8c5a704b62ed4dbb462a976b0eea"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Zone-only",
+   "seed": 2,
+   "run": "qrt_zoneonly_s2",
+   "path": "retrain/qrt_zoneonly_s2/Covid19/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "f260d1bf6a24a861de77858b3caa6c6634b517f555168a81cbac4ee825be1f2c"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Zone-only",
+   "seed": 3,
+   "run": "qrt_zoneonly_s3",
+   "path": "retrain/qrt_zoneonly_s3/Covid19/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "786e50176cb1a42f65ead2e72622c0b9f003bd30d5c66c2271ef8c543d9b0d21"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Text-free",
+   "seed": 1,
+   "run": "qrt_null_s1",
+   "path": "retrain/qrt_null_s1/Covid19/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "4619ca39234749643761a25599f8a941bc6a0e183288c8c234200aaabcc5f5aa"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Text-free",
+   "seed": 2,
+   "run": "qrt_null_s2",
+   "path": "retrain/qrt_null_s2/Covid19/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "f37b51871984039a5eb81a06622a79d59f1d446d0ead08c00d28741e9115cdd5"
+  },
+  {
+   "group": "QaTa-COV19 retraining",
+   "model": "Text-free",
+   "seed": 3,
+   "run": "qrt_null_s3",
+   "path": "retrain/qrt_null_s3/Covid19/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 1008328091,
+   "sha256": "fc53b30c76a9b6d0bb26352b7be0fe45b8049cdd18f8e8454e8736cf4f384ccb"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg",
+   "seed": 1,
+   "run": "xs2f_s1",
+   "path": "retrain/xs2f_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "1c48cb0433b6b54c4cc7feb6982a784ca9fa69026b503b599e0a83d3d823ab43"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg",
+   "seed": 2,
+   "run": "xs2f_s2",
+   "path": "retrain/xs2f_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "5789dec1a880f420807dbe7bdf6027a7be0e1b716548cef6f1ee8dbd773123d7"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg",
+   "seed": 3,
+   "run": "xs2f_s3",
+   "path": "retrain/xs2f_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "b3854f9fdd478ee677efdd755b40d746238a8a152f0264a5ddfc1cc20d693c41"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg without area loss",
+   "seed": 1,
+   "run": "xs2_s1",
+   "path": "retrain/xs2_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "2c23bff54902b5958f47c8fded0249ad101aa549de58e7a014074363e7fcf04b"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg without area loss",
+   "seed": 2,
+   "run": "xs2_s2",
+   "path": "retrain/xs2_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "db8810a9e1067164c3fa56fec148ed400e0e68c9ef417aea8a6c31619920d158"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg without area loss",
+   "seed": 3,
+   "run": "xs2_s3",
+   "path": "retrain/xs2_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "f94ba383ddddb06e1c786a6a997e7ca35db165cb6f6424199ebf50b343d3f231"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg, extent input removed",
+   "seed": 1,
+   "run": "xs0f_s1",
+   "path": "retrain/xs0f_s1/Kvasir/trained_models/seed1/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "4c0d2daa0e9c12151350c535c793844590ff3681378928341e9d40ea6acc2c31"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg, extent input removed",
+   "seed": 2,
+   "run": "xs0f_s2",
+   "path": "retrain/xs0f_s2/Kvasir/trained_models/seed2/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "9c3b312e23d0842926a94ad0adcbba76e71927185764405e3a38293c83fba291"
+  },
+  {
+   "group": "ExtentSeg",
+   "model": "ExtentSeg, extent input removed",
+   "seed": 3,
+   "run": "xs0f_s3",
+   "path": "retrain/xs0f_s3/Kvasir/trained_models/seed3/MedCLIPSeg_unimedclip_ViT-B-16_latest.pth",
+   "bytes": 888215595,
+   "sha256": "170bbe56020b1dbae9e5a3bed9867b2d8f19328fd26ab7a4bf96d593e51ad4da"
+  }
+ ]
+}
