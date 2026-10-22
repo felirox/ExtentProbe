@@ -5164,6 +5164,11 @@
   "value": "90.7",
   "asserted": false
  },
+ "\\sDedupTabFiveMaxShift": {
+  "source": "max |sens_dedup.json[\"dedup\"][pop][\"delta_vs_full\"][\"table5.*.delta\"]|",
+  "value": "0.33",
+  "asserted": false
+ },
  "\\sDedupTextFreeAll": {
   "source": "sens_dedup.json[\"dedup\"][\"all\"][\"table5\"][\"text-free training\"][\"dsc\"]",
   "value": "72.08",

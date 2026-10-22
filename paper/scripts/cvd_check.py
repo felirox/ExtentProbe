@@ -41,7 +41,7 @@ GROUPS = {
         "count 6A3D9A": "#6A3D9A", "size D55E00": "#D55E00", "colour 8C6D31": "#8C6D31",
         "shape 1B7F6B": "#1B7F6B", "location 0072B2": "#0072B2"},
     "architecture diagram (fig4_tikz.py)": {
-        "leak B8332A": "#B8332A", "img 2B6A9E": "#2B6A9E", "okgreen 00795A": "#00795A"},
+        "img 2B6A9E": "#2B6A9E", "okgreen 00795A": "#00795A"},
 }
 
 # non-colour cues that separate a pair in its figure (checked by viewing every rendered figure;
@@ -57,13 +57,13 @@ CUES = {
     ("small F6C7A6", "medium E88A4A"): "ordinal shades of one hue; the size band is also read off the x position "
                                        "(true area), and the key names each shade",
     ("medium E88A4A", "large D55E00"): "as for small/medium",
-    ("count 6A3D9A", "location 0072B2"): "fig_attributes: each column header names its attribute in text; the "
-                                         "'extent only' and 'colour only' lines spell out the kept word",
+    ("count 6A3D9A", "location 0072B2"): "fig_attributes: each column header names its attribute in text, and "
+                                         "the coloured caption above the heatmap is read word by word",
     ("size D55E00", "colour 8C6D31"): "fig_attributes: column headers name the attribute in text",
     ("size D55E00", "shape 1B7F6B"): "fig_attributes: column headers name the attribute in text",
     ("colour 8C6D31", "shape 1B7F6B"): "fig_attributes: column headers name the attribute in text",
-    ("leak B8332A", "okgreen 00795A"): "fig_extentseg: trained blocks carry a flame icon and the key names both; "
-                                       "the mask-derived caption is labelled 'written from the mask'",
+    ("img 2B6A9E", "okgreen 00795A"): "fig_extentseg: the extent loop is labelled (pass 1, pass 2, extent head) and "
+                                      "the trained blocks are named in the key",
 }
 
 SIMS = {"deuteranopia": simulate.Deficiency.DEUTAN, "protanopia": simulate.Deficiency.PROTAN}

@@ -74,34 +74,22 @@ def key_legend(fig, anchor, ncol=None, extra=(), fs=6.8, loc="upper center"):
 
 
 def words_layout(ax, x0, y0, parts, width, fs, line_h):
-    """Place [(text, colour, style)] word by word, wrapping at `width` (axes fraction).
-    style: "" | "b" (bold) | "s" (struck through). Returns the list of word extents."""
+    """Place [(text, colour, style)] word by word, wrapping at `width` (axes fraction), with the font's own
+    word spacing. style: "" | "b" (bold) | "s" (struck through). Returns the list of word extents."""
     fig = ax.figure
-    fig.canvas.draw()
-    rend = fig.canvas.get_renderer()
-    inv = ax.transAxes.inverted()
+    aw = ax.get_position().width * fig.get_size_inches()[0]          # axes width, inches
+    sp = P.advance(" ", fs) / aw
     x, y = x0, y0
-    sp = None
     out = []
     for text, col, st in parts:
-        for k, w in enumerate(text.split(" ")):
+        for w in text.split(" "):
             if w == "":
                 continue
-            o = ax.text(x, y, w, fontsize=fs, color=col, fontweight="bold" if "b" in st else "normal",
-                        transform=ax.transAxes, ha="left", va="baseline")
-            ex = o.get_window_extent(renderer=rend)
-            (ax0, ay0), (ax1, ay1) = inv.transform([(ex.x0, ex.y0), (ex.x1, ex.y1)])
-            if sp is None:
-                s_o = ax.text(0, 0, "a a", fontsize=fs, transform=ax.transAxes)
-                e1 = s_o.get_window_extent(renderer=rend).width; s_o.remove()
-                s_o = ax.text(0, 0, "aa", fontsize=fs, transform=ax.transAxes)
-                e2 = s_o.get_window_extent(renderer=rend).width; s_o.remove()
-                sp = 1.25 * (e1 - e2) / ax.get_window_extent(renderer=rend).width
-            wdt = ax1 - ax0
+            wdt = P.advance(w, fs, bold="b" in st) / aw
             if x + wdt > x0 + width and x > x0:
                 x, y = x0, y - line_h
-                o.set_position((x, y))
-                ax0, ax1 = x, x + wdt
+            ax.text(x, y, w, fontsize=fs, color=col, fontweight="bold" if "b" in st else "normal",
+                    transform=ax.transAxes, ha="left", va="baseline")
             if "s" in st:
                 ax.plot([x, x + wdt], [y + line_h * 0.28] * 2, color=col, lw=0.8, transform=ax.transAxes, clip_on=False)
             out.append((w, x, x + wdt, y))
@@ -246,9 +234,10 @@ def fig_protocol():
             ("size only", "x_sizeonly", [(q[0] + "small", LEAK, "b"), ("polyp, located in of the image" + q[1], INK, "")]),
             ("size forced to large", "x_size_large", [(q[0] + "one", INK, ""), ("large", LEAK, "b"),
                                                      ("white triangular polyp, located in bottom of the image" + q[1], INK, "")])]
-    FH = 1.98
+    FH = 2.16
+    BOT = 0.2                             # room for the key under the captions
     fig = plt.figure(figsize=(FULL, FH), layout=None, dpi=600)
-    W, G, Y0 = 0.94, 0.08, 0.53           # tile side, gap, tile bottom (inches)
+    W, G, Y0 = 0.94, 0.08, 0.53 + 0.2           # tile side, gap, tile bottom (inches)
     xs = []
     for c, (h, cond, words) in enumerate(cols):
         x0 = c * (W + G) + (0.09 if c else 0)
@@ -257,19 +246,19 @@ def fig_protocol():
         tile(ax, t, n, cond, reference=cond is None)
         for sp in ax.spines.values():
             sp.set_visible(True); sp.set_color("#b5b5b5"); sp.set_linewidth(0.6)
-        ax.set_title(h, fontsize=6.9, pad=2.5, fontweight="bold" if c else "normal")
+        ax.set_title(h, fontsize=7.5, pad=2.5, fontweight="bold" if c else "normal")
         # the caption the model received, set in the tile's own column
-        ct = axin(fig, x0, 0.02, W, Y0 - 0.07); ct.axis("off")
-        words_layout(ct, 0.0, 0.84, words, 1.0, 6.2, 0.215)
+        ct = axin(fig, x0, BOT + 0.02, W, Y0 - BOT - 0.07); ct.axis("off")
+        words_layout(ct, 0.0, 0.84, words, 1.0, 7, 0.235)
     xd = xs[1] - 0.09
-    fig.add_artist(Line2D([xd / FULL] * 2, [0.04 / FH, (Y0 + W) / FH], transform=fig.transFigure, color="#9a9a9a",
+    fig.add_artist(Line2D([xd / FULL] * 2, [(BOT + 0.04) / FH, (Y0 + W) / FH], transform=fig.transFigure, color="#9a9a9a",
                           lw=0.6, ls=(0, (2, 2))))
     yb = (Y0 + W + 0.21) / FH
     x1, x2 = xs[1] / FULL, (xs[-1] + W) / FULL
     fig.add_artist(Line2D([x1, x1, x2, x2], [yb - 0.03, yb, yb, yb - 0.03], transform=fig.transFigure, color="#666", lw=0.6))
-    fig.text((x1 + x2) / 2, yb + 0.015, "the same model and image, given six different captions",
-             ha="center", va="bottom", fontsize=6.9, color="#444")
-    key_legend(fig, ((xs[0] + W / 2) / FULL, yb - 0.04), ncol=1, loc="lower center")
+    fig.text((x1 + x2) / 2, yb + 0.015, "one model, one image, six captions",
+             ha="center", va="bottom", fontsize=7.5, color="#444")
+    key_legend(fig, (0.5, 0.0), loc="lower center")
     save(fig, "fig_protocol")
 
 
@@ -277,59 +266,61 @@ def fig_protocol():
 def fig_decomposition():
     """(a) the three captions for one test image and what P and G mean there; (b) P and G per benchmark."""
     lp, cis = N["protocol"], N["decomp_ci"]
-    FH = 4.8
+    FH = 5.6
     fig = plt.figure(figsize=(COL, FH), layout=None, dpi=600)
     T = matplotlib.transforms.Affine2D().scale(1 / COL, 1 / FH) + fig.transFigure
     PG = "#8a8a8a"                      # darker grey for text about the prior
     t, n = "Kvasir", "cju2rqo702wpx0855fn7d5cxh.png"
     w = P.wide(scores("Kvasir", t, None)).loc[f"{t}/{n}"]
     dn, ds, do = (round(float(w[c]), 1) for c in ("null", "shuffled", "oracle"))
-    fig.text(0.0, FH - 0.03, "(a)", transform=T, fontsize=7.6, fontweight="bold", va="top")
-    fig.text(0.24, FH - 0.03, "one test image under three captions", transform=T, fontsize=7.2, va="top")
+    fig.text(0.0, FH - 0.03, "(a)", transform=T, fontsize=8, fontweight="bold", va="top")
+    fig.text(0.24, FH - 0.03, "one test image under three captions", transform=T, fontsize=7.5, va="top")
     q = ("\u201c", "\u201d")
     cols = [("empty", "a fixed caption", INK, "null", dn, q[0] + "a medical image" + q[1]),
-            ("mismatched", "another test image\u2019s caption", PG, "shuffled", ds,
+            ("mismatched", "another test\nimage\u2019s caption", PG, "shuffled", ds,
              q[0] + "one medium orange round polyp, located in center of the image" + q[1]),
             ("matched", "this image\u2019s own caption", IMAGE, "oracle", do,
              q[0] + "one small pink circle polyp, located in right of the image" + q[1])]
     TW, TG, TX = 0.98, 0.2, 0.09
-    ty = FH - 0.8 - TW
+    ty = FH - 0.36 - TW
     for c, (name, sub, colr, cond, d, cap) in enumerate(cols):
         x = TX + c * (TW + TG)
         ax = axin(fig, x, ty, TW, TW)
         tile(ax, t, n, cond, show=False)
         num(ax, d)                               # the scored Dice, as on the line below
-        fig.text(x + TW / 2, ty + TW + 0.17, name, transform=T, fontsize=7, color=colr, fontweight="bold",
+        fig.text(x + TW / 2, ty + TW + 0.04, name, transform=T, fontsize=7.5, color=colr, fontweight="bold",
                  ha="center", va="bottom")
-        fig.text(x + TW / 2, ty + TW + 0.04, sub, transform=T, fontsize=6.0, color=colr, ha="center", va="bottom")
-        ct = axin(fig, x, ty - 0.47, TW, 0.43); ct.axis("off")
-        words_layout(ct, 0.0, 0.82, [(cap, INK, "")], 1.0, 6.0, 0.25)
-    key_legend(fig, (0.5, (FH - 0.17) / FH), ncol=2)
+        fig.text(x + TW / 2, ty - 0.04, sub, transform=T, fontsize=7, color=colr, ha="center", va="top",
+                 linespacing=1.0)
+        ct = axin(fig, x, ty - 0.84, TW, 0.5); ct.axis("off")
+        words_layout(ct, 0.0, 0.82, [(cap, INK, "")], 1.0, 7, 0.23)
+    key_legend(fig, (0.5, 0.0), ncol=2, loc="lower center",
+               extra=[Patch(fc=PRIOR, label="prior gain $P$"), Patch(fc=IMAGE, label="image-specific $G-P$")])
     # Dice of the three captions on one line, with P and G - P marked
-    yb = ty - 0.72
+    yb = ty - 1.36
     D0, D1, XL, XR = 45, 100, 0.3, 3.15
     xd = lambda d: XL + (d - D0) / (D1 - D0) * (XR - XL)
     fig.add_artist(Line2D([XL, XR], [yb, yb], transform=T, color="#999", lw=0.6))
     for d in (50, 60, 70, 80, 90, 100):
         fig.add_artist(Line2D([xd(d)] * 2, [yb, yb - 0.04], transform=T, color="#999", lw=0.5))
-        fig.text(xd(d), yb - 0.06, f"{d}", transform=T, fontsize=6.0, ha="center", va="top", color=GREY)
+        fig.text(xd(d), yb - 0.06, f"{d}", transform=T, fontsize=7, ha="center", va="top", color=GREY)
     for d, c in ((dn, INK), (ds, PG), (do, IMAGE)):
         fig.add_artist(Line2D([xd(d)], [yb], transform=T, marker="o", ms=4.5, color=c, mec="white", mew=0.5))
     def brace(a, b, y, txt, c, above=True):
         dy = 0.05 if above else -0.05
         fig.add_artist(Line2D([xd(a), xd(a), xd(b), xd(b)], [y - dy, y, y, y - dy], transform=T, color=c, lw=0.7))
-        fig.text((xd(a) + xd(b)) / 2, y + (0.03 if above else -0.03), txt, transform=T, fontsize=6.4, color=c,
+        fig.text((xd(a) + xd(b)) / 2, y + (0.03 if above else -0.03), txt, transform=T, fontsize=7, color=c,
                  ha="center", va="bottom" if above else "top", fontweight="bold")
     brace(dn, ds, yb + 0.12, f"$P$ = {ds - dn:.1f}", PG)
     brace(ds, do, yb + 0.12, f"$G-P$ = {do - ds:.1f}", IMAGE)
-    brace(dn, do, yb - 0.24, f"$G$ = {do - dn:.1f}", INK, above=False)
-    fig.text(XR + 0.02, yb, "Dice", transform=T, fontsize=6.2, color=GREY, va="center", ha="left")
-    ysep = yb - 0.5
+    brace(dn, do, yb - 0.28, f"$G$ = {do - dn:.1f}", INK, above=False)
+    fig.text(XL - 0.06, yb, "Dice", transform=T, fontsize=7, color=GREY, va="center", ha="right")
+    ysep = yb - 0.55
     fig.add_artist(Line2D([0.0, COL - 0.04], [ysep, ysep], transform=T, color="#d0d0d0", lw=0.5))
     # (b) per benchmark
-    fig.text(0.0, ysep - 0.07, "(b)", transform=T, fontsize=7.6, fontweight="bold", va="top")
-    fig.text(0.24, ysep - 0.07, "mean over the test set of each published model", transform=T, fontsize=7.2, va="top")
-    ax = axin(fig, 1.22, 0.36, 1.92, ysep - 0.36 - 0.36)
+    fig.text(0.0, ysep - 0.07, "(b)", transform=T, fontsize=8, fontweight="bold", va="top")
+    fig.text(0.24, ysep - 0.07, "each test set, published models", transform=T, fontsize=7.5, va="top")
+    ax = axin(fig, 1.22, 0.78, 1.92, ysep - 0.78 - 0.36)
     ypos = [9, 8, 7, 6, 5, 3.4, 1.8, 0.8]
     for yi, (k, lab, _) in zip(ypos, PAIRS):
         Pv, Gv = cis[k]["P"], cis[k]["G"]
@@ -344,7 +335,7 @@ def fig_decomposition():
         pi = lp[k]["L"]["value"] * 100
         ax.text(1.12, yi, f"{pi:.1f}".replace("-", "\u2212"), transform=ax.get_yaxis_transform(), ha="right",
                 va="center", fontsize=6.8, color=PG)
-    ax.text(1.12, 9.75, r"$\pi=P/G$ (%)", transform=ax.get_yaxis_transform(), ha="right", va="bottom", fontsize=6.5,
+    ax.text(1.12, 9.75, r"$\pi$ (%)", transform=ax.get_yaxis_transform(), ha="right", va="bottom", fontsize=7,
             color=PG)
     ax.axvline(0, color=INK, lw=0.6)
     ax.set_yticks(ypos); ax.set_yticklabels([lab.replace("QaTa-COV19, RecLMIS", "QaTa-COV19 (RecLMIS)") for _, lab, _ in PAIRS])
@@ -362,13 +353,8 @@ C_ATTR = {"count": "#6A3D9A", "extent": MASK, "colour": "#8C6D31", "shape": "#1B
 
 def place_words(fig, T, x, y, words, fs, center=True):
     """[(text, colour, bold)] typeset word by word at (x, y) inches; centred on x if `center`."""
-    fig.canvas.draw(); rend = fig.canvas.get_renderer()
-
-    def wid(txt, b):
-        o = fig.text(0, 0, txt, fontsize=fs, fontweight="bold" if b else "normal")
-        w = o.get_window_extent(renderer=rend).width / fig.dpi; o.remove(); return w
-    sp = wid("x x", False) - wid("xx", False)
-    ws = [wid(w, b) for w, _, b in words]
+    sp = P.advance(" ", fs)
+    ws = [P.advance(w, fs, bold=b) for w, _, b in words]
     x0 = x - (sum(ws) + sp * (len(ws) - 1)) / 2 if center else x
     for (w, c, b), wd in zip(words, ws):
         fig.text(x0, y, w, transform=T, color=c, fontsize=fs, fontweight="bold" if b else "normal", va="baseline")
@@ -403,63 +389,47 @@ def fig_attributes():
     ext_ci = {pk: (lp[pk]["extent_sufficiency"]["value"] * 100, [x * 100 for x in lp[pk]["extent_sufficiency"]["ci"]])
               for _, pk, _ in rows}
     ext_ci["MedCLIPSeg BUSI->BUSI"] = (bs["est"], bs["ci"])
-    FH = 3.42
+    FH = 2.86
     fig = plt.figure(figsize=(COL, FH), layout=None, dpi=600)
     T = matplotlib.transforms.Affine2D().scale(1 / COL, 1 / FH) + fig.transFigure
-    HX, HW, HY, HH = 1.12, 1.74, 0.62, 1.62         # heatmap box, inches
-    # ---- the caption the columns are cut from
-    fig.text(0.0, FH - 0.03, "(a)", transform=T, fontsize=7.6, fontweight="bold", va="top")
-    fig.text(0.24, FH - 0.03, "keep one attribute of the caption, delete the rest", transform=T, fontsize=7.2, va="top")
+    HX, HW, HY, HH = 1.12, 1.74, 0.36, 1.78         # heatmap box, inches
+    # ---- the caption the columns are cut from, its attribute words in the column colours
+    fig.text(0.0, FH - 0.03, "(a)", transform=T, fontsize=8, fontweight="bold", va="top")
+    fig.text(0.24, FH - 0.03, "keep one attribute of the caption, delete the rest", transform=T, fontsize=7.5, va="top")
     cap = [("\u201cone", C_ATTR["count"], True), ("small", C_ATTR["extent"], True), ("pink", C_ATTR["colour"], True),
            ("circle", C_ATTR["shape"], True), ("polyp,", INK, False), ("located", INK, False), ("in", INK, False),
            ("right", C_ATTR["location"], True), ("of", INK, False), ("the", INK, False), ("image\u201d", INK, False)]
-    fig.text(0.06, FH - 0.34, "caption", transform=T, fontsize=6.5, color=GREY, va="baseline")
-    place_words(fig, T, 0.62, FH - 0.34, cap, 6.9, center=False)
-    fig.text(0.06, FH - 0.5, "extent only", transform=T, fontsize=6.5, color=GREY, va="baseline")
-    place_words(fig, T, 0.62, FH - 0.5, [("\u201csmall", C_ATTR["extent"], True), ("polyp,", INK, False),
-                                        ("located", INK, False), ("in", INK, False), ("of", INK, False),
-                                        ("the", INK, False), ("image\u201d", INK, False)], 6.9, center=False)
-    fig.text(0.06, FH - 0.66, "colour only", transform=T, fontsize=6.5, color=GREY, va="baseline")
-    place_words(fig, T, 0.62, FH - 0.66, [("\u201cpink", C_ATTR["colour"], True), ("polyp,", INK, False),
-                                        ("located", INK, False), ("in", INK, False), ("of", INK, False),
-                                        ("the", INK, False), ("image\u201d", INK, False)], 6.9, center=False)
-    # ---- column headers: the kept word, in its colour, over the attribute name
+    place_words(fig, T, 0.24, FH - 0.33, cap, 7.2, center=False)
+    # ---- column headers
     cw = HW / len(attrs)
     for j, (a, w) in enumerate(attrs):
         xc = HX + (j + 0.5) * cw
-        fig.text(xc, HY + HH + 0.07, a, transform=T, fontsize=6.5, color=C_ATTR[a], fontweight="bold",
+        fig.text(xc, HY + HH + 0.06, a, transform=T, fontsize=7, color=C_ATTR[a], fontweight="bold",
                  ha="center", va="baseline")
-    fig.text(HX + HW / 2, HY + HH + 0.22, "attribute kept", transform=T, fontsize=6.5, color=GREY, ha="center", va="baseline")
-    # ---- heatmap
+    fig.text(HX + HW / 2, HY + HH + 0.22, "share of the text gain kept (%)", transform=T, fontsize=7, color=GREY,
+             ha="center", va="baseline")
+    # ---- heatmap (every cell carries its value, so no colour bar)
     a1 = axin(fig, HX, HY, HW, HH)
     norm = matplotlib.colors.TwoSlopeNorm(vmin=-60, vcenter=0, vmax=100)
-    im = a1.imshow(M, cmap=cmc.vik, norm=norm, aspect="auto")
+    a1.imshow(M, cmap=cmc.vik, norm=norm, aspect="auto")
     for i in range(M.shape[0]):
         for j in range(M.shape[1]):
             if np.isnan(M[i, j]):
                 a1.add_patch(Rectangle((j - 0.5, i - 0.5), 1, 1, fc="#f4f4f4", ec="white", lw=0.8))
-                a1.text(j, i, "\u2013", ha="center", va="center", fontsize=6.2, color="#aaaaaa")
+                a1.text(j, i, "\u2013", ha="center", va="center", fontsize=7, color="#aaaaaa")
             else:
                 dark = abs(norm(M[i, j]) - 0.5) > 0.3
-                a1.text(j, i, f"{M[i, j]:.0f}".replace("-", "\u2212"), ha="center", va="center", fontsize=6.8,
+                a1.text(j, i, f"{M[i, j]:.0f}".replace("-", "\u2212"), ha="center", va="center", fontsize=7,
                         color="white" if dark else INK, fontweight="bold" if j == 0 else "normal")
     a1.add_patch(Rectangle((-0.5, -0.5), 1, len(rows), fc="none", ec=INK, lw=1.2, clip_on=False))
     a1.set_xticks([]); a1.tick_params(length=0)
-    a1.set_yticks(range(len(rows))); a1.set_yticklabels([r[2] for r in rows], fontsize=6.8)
+    a1.set_yticks(range(len(rows))); a1.set_yticklabels([r[2] for r in rows], fontsize=7)
     for sp in a1.spines.values():
         sp.set_visible(False)
     for yb in (4.5, 5.5):
         a1.axhline(yb, color="white", lw=2.2)
-    # ---- colour key, with its meaning written on it
-    ca = axin(fig, HX, 0.3, HW, 0.07)
-    cb = fig.colorbar(im, cax=ca, orientation="horizontal", ticks=[-50, 0, 50, 100])
-    cb.ax.tick_params(labelsize=6.5, length=2); cb.outline.set_linewidth(0.4)
-    fig.text(HX, 0.06, "worse than empty", transform=T, fontsize=6.3, color="#555", ha="left")
-    fig.text(HX + HW, 0.06, "whole caption", transform=T, fontsize=6.3, color="#555", ha="right")
-    fig.text(HX - 0.06, 0.33, "% of the\ntext gain", transform=T, fontsize=6.3, color="#555", ha="right", va="center",
-             linespacing=1.0)
-    # ---- (b) the extent column with its confidence interval
-    a2 = axin(fig, 2.92, HY, 0.5, HH)
+    # ---- (b) the extent column with its confidence interval, row for row with (a)
+    a2 = axin(fig, 3.0, HY, 0.46, HH)
     XL = 58
     for i, (_, pk, _) in enumerate(rows):
         val, (lo, hi) = ext_ci[pk]
@@ -470,16 +440,13 @@ def fig_attributes():
             if hi > XL:
                 a2.plot([XL, hi], [i, i], color=MASK, lw=1.1, clip_on=False)
             a2.scatter(XL, i, s=14, marker="<", color=MASK, zorder=3, clip_on=False)
-            a2.text(XL + 3, i - 0.32, f"{val:.0f}", fontsize=6.0, color=MASK, va="center")
+            a2.text(XL + 4, i - 0.36, f"{val:.0f}", fontsize=7, color=MASK, va="center")
     a2.axvline(100, color=INK, lw=0.6, ls=":")
     a2.set_ylim(len(rows) - 0.5, -0.5); a2.set_yticks([])
-    a2.set_xlim(XL, 108); a2.set_xticks([60, 80, 100]); a2.tick_params(labelsize=6.5)
+    a2.set_xlim(XL, 108); a2.set_xticks([60, 80, 100]); a2.tick_params(labelsize=7, length=2)
     a2.spines["left"].set_visible(False)
-    # no x-label: the colour bar of (a) already reads "% of the text gain"
-    fig.text(2.84, HY + HH + 0.34, "(b)", transform=T, fontsize=7.6, fontweight="bold", va="baseline")
-    fig.text(2.92, HY + HH + 0.2, "extent only", transform=T, fontsize=6.6, color=MASK, fontweight="bold",
-             va="baseline")
-    fig.text(2.92, HY + HH + 0.07, "95% CI", transform=T, fontsize=6.3, color=GREY, va="baseline")
+    fig.text(2.9, HY + HH + 0.22, "(b)", transform=T, fontsize=8, fontweight="bold", va="baseline")
+    fig.text(3.0, HY + HH + 0.06, "extent", transform=T, fontsize=7, color=MASK, fontweight="bold", va="baseline")
     save(fig, "fig_attributes")
 
 
@@ -504,9 +471,9 @@ def fig_steering():
             if cond == f"x_size_{w}":
                 outline(ax)
             if r == 0:
-                ax.set_title(heads[c], fontsize=6.9, pad=2, fontweight="bold" if c else "normal")
+                ax.set_title(heads[c], fontsize=7.5, pad=2, fontweight="bold" if c else "normal")
         fig.text((x0 - 0.05) / FULL, (yb + t_ / 2) / FH, f"{lab}\n{g.mean()*100:.0f}% of\nimage", ha="right",
-                 va="center", fontsize=6.6, linespacing=1.1)
+                 va="center", fontsize=7, linespacing=1.1)
     fig.text(0.0, (FH - 0.12) / FH, "(a)", fontsize=8, fontweight="bold", va="top")
     tx, gx, x1 = 0.5, 0.025, 4.25
     zh = ["empty caption", "1 zone", "2 zones", "4 zones", "6 zones"]
@@ -519,33 +486,32 @@ def fig_steering():
             if c == best:
                 outline(ax)
             if r == 0:
-                ax.set_title(zh[c], fontsize=6.7, pad=2, fontweight="bold" if c else "normal")
-        fig.text((x1 - 0.05) / FULL, (yb + tx / 2) / FH, lab, ha="right", va="center", fontsize=6.6, linespacing=1.1)
+                ax.set_title(zh[c], fontsize=7.5, pad=2, fontweight="bold" if c else "normal")
+        fig.text((x1 - 0.05) / FULL, (yb + tx / 2) / FH, lab, ha="right", va="center", fontsize=7, linespacing=1.1)
     fig.text(3.8 / FULL, (FH - 0.12) / FH, "(b)", fontsize=8, fontweight="bold", va="top")
-    key_legend(fig, ((x1 + 1.35) / FULL, (ytop - 2 * tx - 0.04) / FH), ncol=2,
-               extra=[Patch(fc="none", ec=MASK, lw=1.5, label="extent phrase of the caption")])
     # (c) the same effect over all 681 colonoscopy test images, with a fixed caption frame
     ax_ = N["area_axis"]
-    ac = axin(fig, x1 + 0.02, 0.46, 2.32, 0.8)
     items = [("minuscule", "x_word_minuscule", "out"), ("tiny", "x_word_tiny", "out"),
              ("small", "x_bare_small", "in"), ("medium", "x_bare_medium", "in"), ("large", "x_bare_large", "in"),
              ("huge", "x_word_huge", "out"), ("enormous", "x_word_enormous", "out"), ("zlorb", "x_gib_1", "gib")]
     colr = {"in": MASK, "out": MASK_L, "gib": "#BDBDBD"}
-    xx = np.arange(len(items))
-    ac.bar(xx, [ax_[c] * 100 for _, c, _ in items], 0.62, color=[colr[k] for *_, k in items], lw=0)
-    ac.axhline(ax_["null"] * 100, color=INK, lw=0.7, ls="--")
-    ac.text(7.75, ax_["null"] * 100, "empty\ncaption", va="center", ha="left", fontsize=6.5, linespacing=0.95)
-    ac.set_xticks(xx); ac.set_xticklabels([w for w, *_ in items], rotation=35, ha="right", fontsize=6.6)
-    ac.set_xlim(-0.6, 7.6); ac.set_ylim(0, 39); ac.set_yticks([0, 10, 20, 30])  # headroom keeps the key clear of the bars
-    ac.set_ylabel("predicted\narea (%)", fontsize=6.9)
-    ac.legend(handles=[Patch(color=MASK, label="word used in training"),
-                       Patch(color=MASK_L, label="word never seen in training"),
-                       Patch(color="#BDBDBD", label="pseudoword (not a word)")],
-              loc="upper left", fontsize=6.3, frameon=False, handlelength=1.0, handleheight=0.7, borderaxespad=0.1,
-              labelspacing=0.25)
-    fig.text(3.8 / FULL, 1.5 / FH, "(c)", fontsize=8, fontweight="bold", va="top")
-    fig.text((x1 + 0.02) / FULL, 1.5 / FH, "all 681 colonoscopy images, caption \u201ca ___ region in the image.\u201d",
-             fontsize=6.7, va="top")
+    ac = axin(fig, x1 + 0.3, 0.74, 2.25, 0.8)
+    yy = np.arange(len(items))
+    ac.barh(yy, [ax_[c] * 100 for _, c, _ in items], 0.66, color=[colr[k] for *_, k in items], lw=0)
+    ac.axvline(ax_["null"] * 100, color=INK, lw=0.7, ls="--")
+    ac.text(ax_["null"] * 100, -0.75, "empty caption", ha="center", va="bottom", fontsize=7)
+    ac.set_yticks(yy); ac.set_yticklabels([w for w, *_ in items], fontsize=7)
+    ac.set_ylim(len(items) - 0.5, -0.9); ac.tick_params(axis="y", length=0)
+    ac.set_xlim(0, 22); ac.set_xticks([0, 10, 20])
+    ac.set_xlabel("predicted area (% of image)", fontsize=7, labelpad=1)
+    ac.spines["left"].set_visible(False)
+    fig.text(3.8 / FULL, 1.84 / FH, "(c)", fontsize=8, fontweight="bold", va="top")
+    fig.text((x1 - 0.05) / FULL, 1.84 / FH, "\u201ca ___ region in the image.\u201d, all 681 colonoscopy images",
+             fontsize=7.5, va="top")
+    key_legend(fig, ((x1 + 1.3) / FULL, 0.0), ncol=3, loc="lower center",
+               extra=[Patch(fc="none", ec=MASK, lw=1.5, label="extent phrase"),
+                      Patch(color=MASK, label="word seen in training"), Patch(color=MASK_L, label="unseen word"),
+                      Patch(color="#BDBDBD", label="pseudoword")])
     save(fig, "fig_steering")
 
 
@@ -576,54 +542,47 @@ def fig_axis():
 
 # ======================================================================== Fig. 9
 def fig_retraining():
-    """Left: retrained models on two test images with the size word forced. Right: three questions
-    answered for every retrained model (dots = seeds, bar = mean), sharing one axis of models."""
+    """(a) retrained models on two test images with the size word forced; (b)-(d) three measurements for
+    every retrained model (dots = seeds, bar = mean), sharing one axis of models."""
     m = N["krt_models"]
-    FH = 2.92
+    FH = 2.96
     fig = plt.figure(figsize=(FULL, FH), layout=None, dpi=600)
     T = matplotlib.transforms.Affine2D().scale(1 / FULL, 1 / FH) + fig.transFigure
-    models = [("rt_orig_s1", "orig", "released captions"), ("rt_sizeonly_s1", "sizeonly", "size word only"),
-              ("rt_nosize_s1", "nosize", "size word deleted"), ("rt_null_s1", "null", "no text")]
+    models = [("rt_orig_s1", "orig"), ("rt_sizeonly_s1", "sizeonly"), ("rt_nosize_s1", "nosize"), ("rt_null_s1", "null")]
     imgs = [(BKAI_S, "polyp covering 2% of the image", "small"),
             (("Kvasir", "cju1cyjb5qtie0993njqne9m3.png"), "polyp covering 51% of the image", "large")]
     conds = [("empty", "null"), ("\u201csmall\u201d", "x_size_small"), ("\u201cmedium\u201d", "x_size_medium"),
              ("\u201clarge\u201d", "x_size_large")]
-    t_, g_, x0 = 0.44, 0.015, 1.22
-    ytop = FH - 0.36
+    t_, g_, x0, GAPI = 0.5, 0.015, 0.78, 0.1
+    ytop = FH - 0.52
+    fig.text(0.0, FH - 0.03, "(a)", transform=T, fontsize=8, fontweight="bold", va="top")
+    fig.text(0.24, FH - 0.03, "retrained models, size word forced", transform=T, fontsize=7.5, va="top")
     for j, ((t, n), title, true_w) in enumerate(imgs):
-        xb = x0 + j * (4 * t_ + 3 * g_ + 0.12)
-        fig.text(xb + 2 * t_ + 1.5 * g_, FH - 0.03, title, transform=T, ha="center", va="top", fontsize=6.7)
-        for r, (tag, arm, _) in enumerate(models):
+        xb = x0 + j * (4 * t_ + 3 * g_ + GAPI)
+        fig.text(xb + 2 * t_ + 1.5 * g_, ytop + 0.19, title, transform=T, ha="center", va="bottom", fontsize=7, color=GREY)
+        for r, (tag, arm) in enumerate(models):
             yb = ytop - (r + 1) * t_ - r * g_
             for c, (h, cond) in enumerate(conds):
                 ax = axin(fig, xb + c * (t_ + g_), yb, t_, t_)
                 tile(ax, t, n, cond, tag=tag, show=False)
                 d = dice(pmap(t, n, cond, tag) > 0.5, gt(t, n))
-                num(ax, d, fs=5.8)
+                num(ax, d, fs=7)
                 if cond == f"x_size_{true_w}":
                     outline(ax, lw=1.2)
                 if r == 0:
-                    ax.set_title(h, fontsize=6.2, pad=1.5, fontweight="bold" if c else "normal")
-    for r, (tag, arm, what) in enumerate(models):
+                    ax.set_title(h, fontsize=7, pad=1.5, fontweight="bold" if c else "normal")
+    for r, (tag, arm) in enumerate(models):
         yb = ytop - (r + 1) * t_ - r * g_
         fig.add_artist(Rectangle((x0 - 0.06, yb), 0.03, t_, color=ARM[arm], transform=T))
-        fig.text(x0 - 0.1, yb + t_ / 2 + 0.06, ARM_NAME[arm], transform=T, ha="right", va="center", fontsize=6.6,
+        fig.text(x0 - 0.1, yb + t_ / 2, ARM_NAME[arm], transform=T, ha="right", va="center", fontsize=7.5,
                  fontweight="bold")
-        fig.text(x0 - 0.1, yb + t_ / 2 - 0.07, what, transform=T, ha="right", va="center", fontsize=6.0, color=GREY)
-    for (r0, r1), lab in (((0, 1), "with the size word"), ((2, 3), "without it")):
-        yt = ytop - r0 * (t_ + g_) - 0.03
-        ybm = ytop - (r1 + 1) * t_ - r1 * g_ + 0.03
-        fig.add_artist(Line2D([0.2, 0.17, 0.17, 0.2], [yt, yt, ybm, ybm], transform=T, color="#888", lw=0.6))
-        fig.text(0.09, (yt + ybm) / 2, lab, transform=T, rotation=90, ha="center", va="center", fontsize=6.0,
-                 color="#555", linespacing=1.0)
-    gal_right = x0 + 2 * (4 * t_ + 3 * g_) + 0.12
-    ykey = ytop - 4 * t_ - 3 * g_ - 0.04
-    key_legend(fig, ((x0 + gal_right) / 2 / FULL, ykey / FH), ncol=3,
-               extra=[Patch(fc="none", ec=MASK, lw=1.2, label="size word of the benchmark caption")])
-    # ---- right: three questions, all five retrained models, one shared axis
+    gal_right = x0 + 2 * (4 * t_ + 3 * g_) + GAPI
+    key_legend(fig, ((x0 + gal_right) / 2 / FULL, 0.0), ncol=3, loc="lower center",
+               extra=[Patch(fc="none", ec=MASK, lw=1.2, label="true size word")])
+    # ---- right: three measurements, all five retrained models, one shared axis
     arms = ["orig", "sizeonly", "nosize", "shuffled", "null"]
-    AX, AW, AH = 5.72, 1.38, 0.5
-    ys = [2.08, 1.26, 0.44]
+    AX, AW, AH = 5.78, 1.36, 0.47
+    ys = [1.98, 1.2, 0.42]
     axs = [axin(fig, AX, y, AW, AH) for y in ys]
 
     def dots(ax, key):
@@ -638,28 +597,27 @@ def fig_retraining():
             means[arm] = np.mean(v)
         ax.set_xlim(-0.6, len(arms) - 0.4)
         ax.set_xticks(range(len(arms)))
-        ax.tick_params(labelsize=6.2, length=2)
+        ax.tick_params(labelsize=7, length=2)
         return means
 
-    qs = [("(a)", "Does it follow the size word?"), ("(b)", "How much does the caption help?"),
-          ("(c)", "How well does it segment the image alone?")]
+    qs = [("(b)", "response to the size word"), ("(c)", "gain from the caption"), ("(d)", "Dice from the image alone")]
     for y, (lt, q) in zip(ys, qs):
-        fig.text(5.08, y + AH + 0.06, lt, transform=T, fontsize=7.4, fontweight="bold", va="bottom")
-        fig.text(5.32, y + AH + 0.06, q, transform=T, fontsize=6.6, va="bottom")
+        fig.text(5.3, y + AH + 0.06, lt, transform=T, fontsize=8, fontweight="bold", va="bottom")
+        fig.text(5.54, y + AH + 0.06, q, transform=T, fontsize=7.5, va="bottom")
     dots(axs[0], lambda r: r["span"] * 100); axs[0].axhline(0, color=INK, lw=0.5)
-    axs[0].set_ylabel("\u0394 area (pp)", fontsize=6.2); axs[0].set_ylim(-2, 16); axs[0].set_yticks([0, 10])
+    axs[0].set_ylabel("\u0394 area (pp)", fontsize=7); axs[0].set_ylim(-2, 16); axs[0].set_yticks([0, 10])
     dots(axs[1], lambda r: r["dsc"]["oracle"] - r["dsc"]["null"]); axs[1].axhline(0, color=INK, lw=0.5)
-    axs[1].set_ylabel("\u0394 Dice", fontsize=6.2); axs[1].set_ylim(-1.5, 8.5); axs[1].set_yticks([0, 4, 8])
+    axs[1].set_ylabel("\u0394 Dice", fontsize=7); axs[1].set_ylim(-1.5, 8.5); axs[1].set_yticks([0, 4, 8])
     mn = dots(axs[2], lambda r: r["dsc"]["null"])
-    axs[2].set_ylabel("Dice", fontsize=6.2); axs[2].set_ylim(68.5, 75.2); axs[2].set_yticks([70, 72, 74])
-    for a in axs[:2]:
-        a.set_xticklabels([])
-    axs[2].set_xticklabels([ARM_NAME[a] for a in arms], rotation=30, ha="right", fontsize=6.2)
+    axs[2].set_ylabel("Dice", fontsize=7); axs[2].set_ylim(68.5, 75.6); axs[2].set_yticks([70, 72, 74])
+    for a_ in axs[:2]:
+        a_.set_xticklabels([])
+    axs[2].set_xticklabels([("\n" if i % 2 else "") + ARM_NAME[a_] for i, a_ in enumerate(arms)],   # staggered, upright
+                           fontsize=6.5, linespacing=1.15)
     rl = N["reliance"]["nosize"]["delta"]
-    yb = 74.1
+    yb = 74.3
     axs[2].plot([0, 0, 2, 2], [mn["orig"] + 0.4, yb, yb, mn["nosize"] + 0.5], color=INK, lw=0.6)
-    axs[2].text(0.45, yb + 0.1, f"+{rl['est']:.2f} [{rl['lo']:+.2f}, {rl['hi']:+.2f}]", fontsize=5.8, ha="left",
-                va="bottom")
+    axs[2].text(1.0, yb + 0.1, f"+{rl['est']:.2f}", fontsize=7, ha="center", va="bottom")
     save(fig, "fig_retraining")
 
 
@@ -671,12 +629,12 @@ def fig_leak():
     from sklearn.pipeline import make_pipeline
     from extentprobe.caption_leak_score import frame as cap_frame
     full_d = leak_rt_ready()                 # panel (d) with BUSI and QaTa-COV19 needs room for its key
-    DY = 0.3 if full_d else 0.0
-    FH = 2.12 + DY
+    DY = 0.5
+    FH = 2.06 + DY
     fig = plt.figure(figsize=(FULL, FH), layout=None)
     shades = {"small": "#F6C7A6", "medium": "#E88A4A", "large": MASK}
-    W, H, Y = 1.15, 1.15, 0.6 + DY
-    xs = [0.5, 2.1, 3.7]
+    W, H, Y = 1.08, 1.08, 0.36 + DY
+    xs = [0.5, 1.88, 3.26]
     specs = (("Kvasir", "Train", "Train_text", "Kvasir-SEG, training"), ("BUSI", "Train", "Train_text", "BUSI, training"),
              ("Covid19", "Test", "Test_text_original", "QaTa-COV19, test"))
     for k, (x0, (ds, sp, f, title)) in enumerate(zip(xs, specs)):
@@ -696,18 +654,19 @@ def fig_leak():
             a.set_major_locator(matplotlib.ticker.FixedLocator([0.1, 1, 10, 100]))
             a.set_major_formatter(matplotlib.ticker.FixedFormatter(["0.1", "1", "10", "100"]))
             a.set_minor_formatter(matplotlib.ticker.NullFormatter())
-        ax.set_xlabel("true area (%)", fontsize=6.9)
+        ax.set_xlabel("lesion area (%)", fontsize=7)
         if k == 0:
-            ax.set_ylabel("area predicted from\ncaption text only (%)", fontsize=6.9)
-        ax.text(0.04, 0.96, f"$R^2_{{\\mathrm{{cap}}}}$ = {r2:.2f}", transform=ax.transAxes, va="top", fontsize=6.9)
+            ax.set_ylabel("area predicted from\nthe caption (%)", fontsize=7)
+        else:
+            ax.set_yticklabels([])
+        ax.text(0.04, 0.96, f"$R^2_{{\\mathrm{{cap}}}}$ = {r2:.2f}", transform=ax.transAxes, va="top", fontsize=7.5)
         fig.text((x0 - 0.02) / FULL, (Y + H + 0.08) / FH, "(" + "abc"[k] + ")", fontsize=8, fontweight="bold", va="bottom")
-        fig.text((x0 + 0.22) / FULL, (Y + H + 0.08) / FH, title, fontsize=7.1, va="bottom")
-        if k == 2:
-            ax.text(0.96, 0.05, "no size word;\nlung-zone phrases", transform=ax.transAxes, ha="right", va="bottom",
-                    fontsize=6.5, color=IMAGE)
-    fig.legend(handles=[Line2D([], [], marker="o", ls="", color=shades[k], label=f"caption says “{k}”", ms=4) for k in shades],
-               loc="lower left", bbox_to_anchor=(0.5 / FULL, DY / FH), ncol=3, fontsize=6.6, frameon=False, handletextpad=0.2,
-               columnspacing=1.0)
+        fig.text((x0 + 0.22) / FULL, (Y + H + 0.08) / FH, title, fontsize=7.5, va="bottom")
+    fig.legend(handles=[Line2D([], [], marker="o", ls="", color=shades[k], label=f"\u201c{k}\u201d", ms=4.5) for k in shades]
+               + [Line2D([], [], marker="o", ls="", color=IMAGE, label="lung-zone phrase", ms=4.5)],
+               loc="upper center", bbox_to_anchor=((xs[0] + xs[2] + W) / 2 / FULL, (DY - 0.02) / FH), ncol=4, fontsize=7,
+               frameon=False, handletextpad=0.2, columnspacing=1.2, borderaxespad=0.1, title="caption of the image",
+               title_fontsize=7)
     if full_d:
         leak_panel_all(fig, Y, H, FH)
     else:   # fallback: the Kvasir-SEG arms only (numbers.json lacks the BUSI / QaTa-COV19 blocks)
@@ -758,8 +717,8 @@ def leak_panel_kvasir(fig, Y, H, FH):
     fig.text(5.5 / FULL, (Y + H + 0.08) / FH, "the five retraining sets", fontsize=7.1, va="bottom")
 
 
-def leak_panel_all(fig, Y, H, FH):
-    ax = axin(fig, 5.55, Y, 1.45, H)
+def leak_panel_all(fig, Y, H, FH, DY_=0.5):
+    ax = axin(fig, 5.08, Y, 1.9, H)
     pts = []
     for ds in ("Kvasir", "BUSI", "Covid19"):
         for arm in RT_ARMS[ds]:
@@ -781,17 +740,18 @@ def leak_panel_all(fig, Y, H, FH):
     lo = min(p[1] for p in pts); hi = max(p[2] for p in pts)
     ax.set_xlim(-0.1, 0.9); ax.set_ylim(min(-2.0, lo - 1.0), hi + 1.5); ax.set_xticks([0, 0.4, 0.8])
     ax.set_xlabel("$R^2_{\\mathrm{cap}}$ of training captions", fontsize=7)
-    ax.set_ylabel("text gain after\nretraining (points)", fontsize=7)
-    fig.text(5.2 / FULL, (Y + H + 0.08) / FH, "(d)", fontsize=8, fontweight="bold", va="bottom")
-    fig.text(5.45 / FULL, (Y + H + 0.08) / FH, "the retraining sets", fontsize=7.1, va="bottom")
+    ax.set_ylabel("text gain after\nretraining (Dice)", fontsize=7)
+    fig.text(4.62 / FULL, (Y + H + 0.08) / FH, "(d)", fontsize=8, fontweight="bold", va="bottom")
+    fig.text(4.86 / FULL, (Y + H + 0.08) / FH, "leakage of the training captions and text gain", fontsize=7.5, va="bottom")
     role_h = [Line2D([], [], marker="o", ls="", color=ARM[a], ms=4, label=l,
                      mfc="white" if a in RT_HOLLOW else ARM[a], mew=0.9) for a, l in
               (("orig", "Original"), ("sizeonly", "extent only"), ("nosize", "extent removed"),
                ("shuffled", "Mismatched"), ("null", "Text-free"))]
-    ds_h = [Line2D([], [], marker=RT_MARK[d], ls="", color=INK, ms=4, label=l) for d, l in   # filled INK, so not confused with the grey Mismatched key
+    ds_h = [Line2D([], [], marker=RT_MARK[d], ls="", color=INK, ms=4, label=l) for d, l in   # filled INK: not the grey Mismatched key
             (("Kvasir", "Kvasir-SEG"), ("BUSI", "BUSI"), ("Covid19", "QaTa-COV19"))]
-    fig.legend(handles=role_h + ds_h, loc="lower left", bbox_to_anchor=(4.45 / FULL, 0.0), ncol=3, fontsize=7,
-               frameon=False, handletextpad=0.1, columnspacing=0.5, labelspacing=0.3, borderaxespad=0.1)
+    fig.legend(handles=role_h[:3] + [role_h[3], role_h[4], Line2D([], [], ls="")] + ds_h, loc="upper center",
+               bbox_to_anchor=(6.03 / FULL, (DY_ - 0.02) / FH), ncol=3, fontsize=7, frameon=False, handletextpad=0.1,
+               columnspacing=0.8, labelspacing=0.25, borderaxespad=0.1, title="training captions", title_fontsize=7)
 
 
 # rows of the gap chart: key in N["honest"]["all"], label, colour

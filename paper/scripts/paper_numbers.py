@@ -683,6 +683,9 @@ def sens_macros(O: dict, m: dict) -> dict:
                 est3(f"Dedup{sh}{sfx}D", f, ("dedup", pop, "table5", row, "delta"), zs)
                 v, p = get(f, "dedup", "delta_vs_full", pop, f"table5.{row}.delta")
                 put(f"Dedup{sh}{sfx}DShift", zs(v), p + " (change of the Delta: dedup - full)")
+    shifts = [abs(get(f, "dedup", "delta_vs_full", pop, f"table5.{row}.delta")[0])
+              for pop, _ in POP for row, sh in ROWS.items() if sh != "RelLeak"]
+    put("DedupTabFiveMaxShift", f"{max(shifts):.2f}", 'max |sens_dedup.json["dedup"][pop]["delta_vs_full"]["table5.*.delta"]|')
     ds = J[f]["dup_scan"]
     for t, nm in (("Kvasir", "Kvasir"), ("ClinicDB", "Clinic"), ("CVC300", "CvcThree"), ("BKAI", "Bkai"), ("ColonDB", "Colon")):
         scal(f"{nm}DupTest", f, ("dup_scan", f"kvasir_trainval_vs_{t}", "n_flagged"), str, "1" if nm == "Kvasir" else "0")

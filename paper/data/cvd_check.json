@@ -224,7 +224,7 @@
     "deuteranopia": 7.0,
     "protanopia": 12.8,
     "below_threshold": true,
-    "cue": "fig_attributes: each column header names its attribute in text; the 'extent only' and 'colour only' lines spell out the kept word"
+    "cue": "fig_attributes: each column header names its attribute in text, and the coloured caption above the heatmap is read word by word"
    },
    {
     "a": "size D55E00",
@@ -282,24 +282,6 @@
    }
   ],
   "architecture diagram (fig4_tikz.py)": [
-   {
-    "a": "leak B8332A",
-    "b": "img 2B6A9E",
-    "normal": 44.2,
-    "deuteranopia": 46.6,
-    "protanopia": 39.3,
-    "below_threshold": false,
-    "cue": null
-   },
-   {
-    "a": "leak B8332A",
-    "b": "okgreen 00795A",
-    "normal": 58.4,
-    "deuteranopia": 17.5,
-    "protanopia": 12.7,
-    "below_threshold": true,
-    "cue": "fig_extentseg: trained blocks carry a flame icon and the key names both; the mask-derived caption is labelled 'written from the mask'"
-   },
    {
     "a": "img 2B6A9E",
     "b": "okgreen 00795A",
@@ -359,7 +341,7 @@
    "a": "count 6A3D9A",
    "b": "location 0072B2",
    "min_dE": 7.0,
-   "cue": "fig_attributes: each column header names its attribute in text; the 'extent only' and 'colour only' lines spell out the kept word"
+   "cue": "fig_attributes: each column header names its attribute in text, and the coloured caption above the heatmap is read word by word"
   },
   {
    "group": "caption-attribute colours (plots_v2.C_ATTR, fig_attributes)",
@@ -381,13 +363,6 @@
    "b": "shape 1B7F6B",
    "min_dE": 15.8,
    "cue": "fig_attributes: column headers name the attribute in text"
-  },
-  {
-   "group": "architecture diagram (fig4_tikz.py)",
-   "a": "leak B8332A",
-   "b": "okgreen 00795A",
-   "min_dE": 12.7,
-   "cue": "fig_extentseg: trained blocks carry a flame icon and the key names both; the mask-derived caption is labelled 'written from the mask'"
   }
  ],
  "flagged_without_cue": []

@@ -33,8 +33,8 @@ FIGS = PAPER / "figs"
 COL, FULL = 3.5, 7.16
 
 plt.rcParams.update({
-    "font.family": "sans-serif", "font.sans-serif": ["Nimbus Sans", "DejaVu Sans"],
-    "mathtext.fontset": "stixsans", "font.size": 7.5, "axes.titlesize": 7.5, "axes.labelsize": 7.5,
+    "font.family": "serif", "font.serif": ["Nimbus Roman", "STIXGeneral"],
+    "mathtext.fontset": "stix", "font.size": 7.5, "axes.titlesize": 7.5, "axes.labelsize": 7.5,
     "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7, "axes.spines.top": False,
     "axes.spines.right": False, "axes.linewidth": 0.6, "xtick.major.width": 0.6,
     "ytick.major.width": 0.6, "xtick.major.size": 2.5, "ytick.major.size": 2.5,
@@ -95,6 +95,20 @@ CXR_SMALL = ("Covid19", "mask_sub-S09468_ses-E19517_run-1_bp-chest_vp-ap_dx.png"
 OVERLAY_KEY = [Patch(color=TP, label="correct"), Patch(color=FP, label="false positive"),
                Patch(color=FN, label="false negative"),
                Line2D([], [], color="white", lw=1.4, label="reference boundary")]
+
+
+def advance(txt, fs, bold=False, italic=False):
+    """Typographic width of `txt` in inches (glyph advances plus kerning), as the font lays it out."""
+    from matplotlib._text_helpers import layout
+    from matplotlib.font_manager import FontProperties, findfont, get_font
+    fp = FontProperties(family=plt.rcParams["font.serif"][0], size=fs,
+                        weight="bold" if bold else "normal", style="italic" if italic else "normal")
+    font = get_font(findfont(fp))
+    font.set_size(fs, 72)
+    w = 0.0
+    for it in layout(txt, font):
+        w = it.x + it.ft_object.load_glyph(it.glyph_index).linearHoriAdvance / 65536
+    return w / 72
 
 
 def save(fig, name):

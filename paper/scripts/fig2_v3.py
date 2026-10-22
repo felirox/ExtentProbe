@@ -19,14 +19,18 @@ import matplotlib.patheffects as pe
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.patches import Rectangle
 from matplotlib.transforms import Affine2D
 
 sys.path.insert(0, str(Path(__file__).parent))
-from plots import FULL, INK, MASK, save                  # noqa: E402
+from plots import FULL, IMAGE, INK, MASK, MASK_L, advance, save                  # noqa: E402
 from viz import REF, clean_ax, gt, image, thick_boundary  # noqa: E402
 
-FH = 2.32
-C_COUNT, C_SIZE, C_COLOUR, C_SHAPE, C_LOC = "#6A3D9A", MASK, "#8C6D31", "#1B7F6B", "#0072B2"
+FH = 2.0
+C_SIZE = C_MASK = MASK
+C_IMG = IMAGE
+C_MASK_L = MASK_L
+C_MASK_RGB = [int(MASK[i:i + 2], 16) / 255 for i in (1, 3, 5)]
 GREY = "#6b6b6b"
 HALO = [pe.withStroke(linewidth=2.2, foreground="white")]
 
@@ -48,57 +52,122 @@ def size_frame() -> pd.DataFrame:
     return pd.concat(d)
 
 
+def rich_line(fig, T, x, y, parts, fs):
+    """Draw [(text, colour, bold)] on one line at (x, y) inches with the font's own spacing.
+    Returns {word: (x0, x1)} in inches for the coloured parts."""
+    sp = advance(" ", fs, italic=True)
+    out = {}
+    for w, col, bold in parts:
+        fig.text(x, y, w, transform=T, fontsize=fs, color=col, style="italic",
+                 fontweight="bold" if bold else "normal", va="baseline")
+        ww = advance(w, fs, bold, italic=True)
+        if col != INK:
+            out[w.strip("\u201c\u201d,")] = (x, x + ww)
+        x += ww + sp
+    return out
+
+
+def spread(centres, width, lo, hi):
+    """Move panel centres apart until neighbours are `width` apart, staying inside [lo, hi]."""
+    c = list(centres)
+    for _ in range(50):
+        for i in range(1, len(c)):
+            if c[i] - c[i - 1] < width:
+                d = (width - (c[i] - c[i - 1])) / 2
+                c[i - 1] -= d; c[i] += d
+        shift = max(0, lo - c[0]) - max(0, c[-1] - hi)
+        c = [v + shift for v in c]
+    return c
+
+
 def fig_generation():
     t, n = ("ColonDB", "11.png")
-    im, g = image(t, n, side=448), None
+    im = image(t, n, side=448)
     g = cv2.resize(gt(t, n).astype(np.uint8), (448, 448), interpolation=cv2.INTER_NEAREST) > 0
     S = 448
     fig = plt.figure(figsize=(FULL, FH), layout=None, dpi=600)
     T = inch(fig)
+    yy, xx = np.nonzero(g); cy, cx = yy.mean(), xx.mean()
+    area = g.mean() * 100
+    col_c, row_c = int(cx // (S / 3)), int(cy // (S / 3))
 
-    # ---------------- (a) the image with the measurements, and the table they fill
-    IX, IY, IW = 0.05, 0.22, 1.72
+    # ---------------- (a) the image and the caption it receives; each word linked to where it comes from
+    fig.text(0.0, FH - 0.04, "(a)", transform=T, fontsize=8, fontweight="bold", va="top")
+    fig.text(0.24, FH - 0.04, "how a caption is written", transform=T, fontsize=7.5, va="top")
+    IX, IY, IW = 0.0, 0.12, 1.6
     ax = fig.add_axes([IX / FULL, IY / FH, IW / FULL, IW / FH])
     clean_ax(ax)
     shown = im.copy()
     shown[thick_boundary(g, 2)] = REF
     ax.imshow(np.clip(shown, 0, 1))
     ax.set_xlim(0, S - 1); ax.set_ylim(S - 1, 0)
-    yy, xx = np.nonzero(g); cy, cx = yy.mean(), xx.mean()
-    for k in (1, 2):
-        ax.plot([S * k / 3] * 2, [0, S], color="white", lw=0.5, alpha=0.7)
-        ax.plot([0, S], [S * k / 3] * 2, color="white", lw=0.5, alpha=0.7)
-    ax.plot(cx, cy, marker="+", ms=7, mew=1.2, color="white")
-    area = g.mean() * 100
-    fig.text(0.0, FH - 0.04, "(a)", transform=T, fontsize=8, fontweight="bold", va="top")
-    fig.text(0.24, FH - 0.04, "how the caption is written: mask measurements and image queries", transform=T, fontsize=7.2, va="top")
-    # table
-    X1, X2, X3, XE = 1.98, 2.6, 4.3, 4.85          # column starts and right edge (inches)
-    top, rh = 1.9, 0.235
-    rule = lambda y, lw: fig.add_artist(plt.Line2D([X1, XE], [y, y], transform=T, color=INK, lw=lw))
-    rule(top, 0.8)
-    for x, h in ((X1, "attribute"), (X2, "source"), (X3, "word")):
-        fig.text(x, top - 0.13, h, transform=T, fontsize=6.9, va="center", color=INK)
-    rule(top - 0.26, 0.5)
-    rows = [("count", "mask: 1 connected region", "one"),
-            ("size", f"mask: {area:.0f}% of the image (8\u201330%)", "medium"),
-            ("colour", "VQA query on the image", "white"),
-            ("shape", "VQA query on the image", "circle"),
-            ("location", "mask: centroid (+), right cell of 3\u00d73", "right")]
-    y = top - 0.26 - rh / 2 - 0.03
-    for a, m, wd in rows:
-        fig.text(X1, y, a, transform=T, fontsize=6.9, va="center", color=INK)
-        fig.text(X2, y, m, transform=T, fontsize=6.9, va="center", color=INK)
-        fig.text(X3, y, wd, transform=T, fontsize=6.9, va="center", color=INK, style="italic")
-        y -= rh
-    rule(y + rh / 2 - 0.02, 0.8)
-    fig.text(X1, y - 0.12, "caption:", transform=T, fontsize=6.9, va="center", color=GREY)
-    fig.text(X1 + 0.5, y - 0.12, "\u201cone medium white circle polyp, located in right of the image\u201d",
-             transform=T, fontsize=6.9, va="center", color=INK, style="italic")
+
+    # caption sentence, coloured by source
+    fs = 8.5
+    parts = [("\u201cone", C_MASK, True), ("medium", C_MASK, True), ("white", C_IMG, True), ("circle", C_IMG, True),
+             ("polyp, located in", INK, False), ("right", C_MASK, True), ("of the image\u201d", INK, False)]
+    CY = IY + IW - 0.2
+    pos = rich_line(fig, T, 1.86, CY, parts, fs)
+
+    # one small panel per attribute, under its word
+    PW, PY = 0.62, IY + 0.36
+    groups = [("one",), ("medium",), ("white", "circle"), ("right",)]
+    centres = spread([(pos[g_[0]][0] + pos[g_[-1]][1]) / 2 for g_ in groups], PW + 0.12, 1.86 + PW / 2, 4.95 - PW / 2)
+    y0, x0m, y1, x1m = yy.min(), xx.min(), yy.max(), xx.max()
+    pad = 40
+    crop = (slice(max(0, y0 - pad), min(S, y1 + pad)), slice(max(0, x0m - pad), min(S, x1m + pad)))
+    labels = ["1 region", f"area {area:.0f}%", "\u201ccolour?\u201d \u201cshape?\u201d", "centroid cell"]
+    for k, (grp, xc) in enumerate(zip(groups, centres)):
+        pa = fig.add_axes([(xc - PW / 2) / FULL, PY / FH, PW / FULL, PW / FH])
+        clean_ax(pa)
+        colr = C_IMG if k == 2 else C_MASK
+        for sp_ in pa.spines.values():
+            sp_.set_visible(True); sp_.set_color(colr); sp_.set_linewidth(0.9)
+        if k == 0:                                   # count: the connected region of the mask
+            m = g[crop]
+            pa.imshow(np.where(m[..., None], np.array(C_MASK_RGB), 1.0) * np.ones(3), interpolation="nearest")
+            yy2, xx2 = np.nonzero(m)
+            pa.text(xx2.mean(), yy2.mean(), "1", ha="center", va="center", fontsize=9, color="white", fontweight="bold")
+        elif k == 1:                                 # size: three equal bands, cut at the 8% and 30% thresholds
+            pa.set_xlim(0, 1); pa.set_ylim(0, 1)
+            B = [(0.1, 8, "S", "#f4f4f4"), (8, 30, "M", C_MASK_L), (30, 100, "L", "#f4f4f4")]
+            bx = lambda i: 0.08 + 0.84 * i / 3
+            for i, (lo, hi, wd, shade) in enumerate(B):
+                pa.add_patch(Rectangle((bx(i), 0.42), bx(i + 1) - bx(i), 0.22, fc=shade, ec="#999", lw=0.4))
+                pa.text((bx(i) + bx(i + 1)) / 2, 0.25, wd, ha="center", va="center", fontsize=7,
+                        color=C_MASK if wd == "M" else GREY)
+            i = next(j for j, b in enumerate(B) if b[0] <= area < b[1])           # marker placed by log area within its band
+            ax_ = bx(i) + (bx(i + 1) - bx(i)) * (np.log10(area) - np.log10(B[i][0])) / (np.log10(B[i][1]) - np.log10(B[i][0]))
+            pa.plot([ax_] * 2, [0.40, 0.66], color=INK, lw=1.1)
+            pa.plot(ax_, 0.74, marker="v", ms=3.5, color=INK)
+        elif k == 2:                                 # colour and shape: questions asked of the image
+            fov = im.max(axis=2) > 0.08                  # crop square inside the endoscope's field of view
+            side = max(y1 - y0, x1m - x0m) + 2 * pad
+            r = int(cy); cols = np.nonzero(fov[r])[0]; xr = cols.max() - 4 if cols.size else S
+            cx0 = int(min(max(0, cx - side / 2), xr - side)); cy0 = int(min(max(0, cy - side / 2), S - side))
+            pa.imshow(np.clip(im[cy0:cy0 + side, max(0, cx0):cx0 + side], 0, 1))
+        else:                                        # location: centroid on the 3x3 grid
+            pa.imshow(np.where(g[..., None], np.array([0.78, 0.78, 0.78]), 1.0) * np.ones(3))
+            pa.add_patch(Rectangle((col_c * S / 3, row_c * S / 3), S / 3, S / 3, fc=C_MASK, alpha=0.25, ec="none"))
+            for q in (1, 2):
+                pa.axvline(S * q / 3, color="#888", lw=0.5); pa.axhline(S * q / 3, color="#888", lw=0.5)
+            pa.plot(cx, cy, marker="+", color=INK, ms=6, mew=1.2)
+            pa.set_xlim(0, S - 1); pa.set_ylim(S - 1, 0)
+        fig.text(xc, PY - 0.05, labels[k], transform=T, ha="center", va="top", fontsize=7, color=colr)
+        for j, key in enumerate(grp):                # leader from each word down to its panel
+            wx0, wx1 = pos[key]
+            tx = xc + (j - (len(grp) - 1) / 2) * 0.22
+            fig.add_artist(matplotlib.patches.FancyArrowPatch(((wx0 + wx1) / 2, CY - 0.05), (tx, PY + PW + 0.03),
+                           transform=T, arrowstyle="-|>", mutation_scale=6, color=colr, lw=0.7, shrinkA=0, shrinkB=0))
+    # key, bottom
+    fig.text(1.86, 0.02, "\u25A0", transform=T, fontsize=7, color=C_MASK, va="bottom")
+    fig.text(1.98, 0.02, "measured on the reference mask", transform=T, fontsize=7, color=INK, va="bottom")
+    fig.text(3.62, 0.02, "\u25A0", transform=T, fontsize=7, color=C_IMG, va="bottom")
+    fig.text(3.74, 0.02, "answered from the image by a VQA model", transform=T, fontsize=7, color=INK, va="bottom")
 
     # ---------------- (b) size word vs true area
     d = size_frame()
-    a3 = fig.add_axes([5.72 / FULL, 0.5 / FH, 1.4 / FULL, 1.5 / FH])
+    a3 = fig.add_axes([5.72 / FULL, 0.42 / FH, 1.4 / FULL, 1.3 / FH])
     rs = np.random.default_rng(0)
     for i, w in enumerate(("small", "medium", "large")):
         v = d[d.w == w].area.values * 100
@@ -113,13 +182,13 @@ def fig_generation():
     a3.set_yticks([0, 1, 2]); a3.set_yticklabels([f"{w}\n(n = {k})" for w, k in zip(("small", "medium", "large"), ns)],
                                                  fontsize=6.8, linespacing=1.0); a3.set_ylim(-0.55, 2.55)
     a3.tick_params(axis="y", length=0)
-    a3.set_xlabel("true lesion area (% of image)", fontsize=6.9)
+    a3.set_xlabel("lesion area (% of image)", fontsize=7)
     ok = int(((d.w == "small") & (d.area < .08) | (d.w == "medium") & (d.area >= .08) & (d.area <= .3)
               | (d.w == "large") & (d.area > .3)).sum())
-    a3.text(0.13, 2.2, f"{ok} of {len(d)}\ncaptions fall\nin their band", fontsize=6.5, color=GREY,
+    a3.text(0.12, 2.25, f"{ok} of {len(d)}\nin their band", fontsize=7, color=GREY,
             va="center", ha="left", linespacing=1.1)
     fig.text(5.05, FH - 0.04, "(b)", transform=T, fontsize=8, fontweight="bold", va="top")
-    fig.text(5.29, FH - 0.04, "size word against true area", transform=T, fontsize=7.2, va="top")
+    fig.text(5.29, FH - 0.04, "size word against lesion area", transform=T, fontsize=7.5, va="top")
     save(fig, "fig_generation")
 
 
