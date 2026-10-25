@@ -89,7 +89,7 @@ PAIRS = [("MedCLIPSeg Kvasir->Kvasir", "Kvasir-SEG", "c"), ("MedCLIPSeg Kvasir->
          ("MedCLIPSeg Kvasir->CVC300", "CVC-300", "c"), ("MedCLIPSeg Kvasir->BKAI", "BKAI-IGH", "c"),
          ("MedCLIPSeg Kvasir->ColonDB", "CVC-ColonDB", "c"), ("MedCLIPSeg BUSI->BUSI", "BUSI", "u"),
          ("MedCLIPSeg Covid19->Covid19", "QaTa-COV19", "x"), ("RecLMIS Covid19->Covid19", "QaTa-COV19, RecLMIS", "x")]
-BKAI_S = ("BKAI", "fe9959a80703003d2cbbcfa4baf38662.png")
+POLYP_S = ("ColonDB", "95.png")          # small polyp of Figs. 1 and 9 and the graphical abstract; no scanner text
 CXR_BIG = ("Covid19", "mask_sub-S09875_ses-E23130_run-1_bp-chest_vp-ap_dx.png")
 CXR_SMALL = ("Covid19", "mask_sub-S09468_ses-E19517_run-1_bp-chest_vp-ap_dx.png")
 OVERLAY_KEY = [Patch(color=TP, label="correct"), Patch(color=FP, label="false positive"),
@@ -182,7 +182,7 @@ def rich(ax, x, y, parts, fs=6.8, transform=None, va="center"):
 # ======================================================================== Fig. 1
 def fig_teaser():
     fig = plt.figure(figsize=(COL, 2.95), layout=None)
-    rows = [(BKAI_S, [("reference", None), ("empty caption", "null"), ("“small”", "x_size_small"),
+    rows = [(POLYP_S, [("reference", None), ("empty caption", "null"), ("“small”", "x_size_small"),
                       ("“large”", "x_size_large")],
              [("“one ", INK, ""), ("small", MASK, "b"), (" pink circle polyp, located in center of the image”", INK, "")],
              "mask covers 2% of the image, so the generator writes “small” (< 8%)"),
@@ -468,7 +468,7 @@ def fig_axis():
     a2.errorbar(q, g, yerr=[g - lo, hi - g], fmt="none", ecolor=INK, lw=0.7, capsize=0)
     a2.axhline(0, color=INK, lw=0.6)
     e = [0] + [v * 100 for v in edges] + [None]
-    labs = [f"<{e[1]:.1f}" if i == 0 else (f">{e[i]:.0f}" if i == 9 else f"{e[i]:.1f}–{e[i+1]:.1f}".replace(".0–", "–"))
+    labs = [f"<{e[1]:.1f}" if i == 0 else (f">{e[i]:.0f}" if i == 9 else f"{e[i]:.1f}-{e[i+1]:.1f}".replace(".0-", "-"))
             for i in range(10)]
     a2.set_xticks(q); a2.set_xticklabels([f"{l} ({dec[str(qq)]['n']})" for l, qq in zip(labs, q)], fontsize=6.5,
                                          rotation=40, ha="right", rotation_mode="anchor")
@@ -486,7 +486,7 @@ def fig_retraining():
     top, bot = fig.subfigures(2, 1, height_ratios=[3.45, 2.3], hspace=0.03)
     models = [("rt_orig_s1", "Original"), ("rt_sizeonly_s1", "Size-only"), ("rt_nosize_s1", "Size-blind"), ("rt_null_s1", "Text-free")]
     col = [MASK, SIZEONLY, IMAGE, TEXTFREE]
-    imgs = [(BKAI_S, "polyp covering 2% of the image (true word “small”)"),
+    imgs = [(POLYP_S, "polyp covering 2% of the image (true word “small”)"),
             (("ColonDB", "310.png"), "polyp covering 63% of the image (true word “large”)")]
     conds = [("empty", "null"), ("“small”", "x_size_small"), ("“medium”", "x_size_medium"), ("“large”", "x_size_large")]
     halves = top.subfigures(1, 2, wspace=0.04)

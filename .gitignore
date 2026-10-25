@@ -3,6 +3,8 @@
 __pycache__/
 *.egg-info/
 *.pyc
+build/
+dist/
 
 # external code, data and weights (see README)
 third_party/

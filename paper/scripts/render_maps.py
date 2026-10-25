@@ -28,7 +28,7 @@ from extentprobe.paths import CHECKPOINTS, MAPS, MEDCLIPSEG_DATA  # noqa: E402
 
 RT = CHECKPOINTS / "retrain"
 OUT = MAPS / "retrained"
-IMAGES = [("Kvasir", "cju1cyjb5qtie0993njqne9m3.png")]
+IMAGES = [("ColonDB", "95.png"), ("ColonDB", "310.png")]          # the two Fig. 9 examples
 MODELS = ["rt_orig_s1", "rt_sizeonly_s1", "rt_nosize_s1", "rt_null_s1"]
 CONDS = ["null", "x_size_small", "x_size_medium", "x_size_large"]
 torch.set_num_threads(8)

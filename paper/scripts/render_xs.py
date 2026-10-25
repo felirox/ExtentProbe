@@ -28,7 +28,7 @@ from extentprobe.paths import CHECKPOINTS, MAPS, MEDCLIPSEG_DATA  # noqa: E402
 
 RT = CHECKPOINTS / "retrain"
 OUT = MAPS / "retrained"
-IMAGES = [("Kvasir", "cju2rqo702wpx0855fn7d5cxh.png")]
+IMAGES = [("ClinicDB", "64.png")]                     # the Fig. 4 example
 TAG, CONF, SEED = "xs2f_s1", "Kvasir_xs2f", 1
 torch.set_num_threads(8)
 

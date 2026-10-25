@@ -6286,42 +6286,42 @@
  },
  "\\sNsdEdgeCutAll": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"all\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutAllD": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"all\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutAllDHi": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"all\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutAllDLo": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"all\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutDG": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"dg\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutDGD": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"dg\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutDGDHi": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"dg\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdEdgeCutDGDLo": {
   "source": "sens_tables.json[\"nsd\"][\"table5\"][\"dg\"][\"edge-aligned cut\"] is null (the rule's masks were scored for Dice only)",
-  "value": "--",
+  "value": "-",
   "asserted": false
  },
  "\\sNsdKvasirEmpty": {

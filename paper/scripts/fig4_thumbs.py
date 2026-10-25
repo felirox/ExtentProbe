@@ -1,4 +1,4 @@
-"""Thumbnails for the architecture diagram (Fig. 4): one Kvasir-SEG test image, the
+"""Thumbnails for the architecture diagram (Fig. 4): one CVC-ClinicDB test image, the
 published MedCLIPSeg prediction with its matched caption, and the ExtentSeg prediction
 with its own extent estimate (render_xs.py), in the paper's overlay convention."""
 import sys
@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from viz import dice, gt, image, outline_overlay, pmap  # noqa: E402
 
 FIGS = Path(__file__).parent.parent / "figs"
-T, N = "Kvasir", "cju2rqo702wpx0855fn7d5cxh.png"
+T, N = "ClinicDB", "64.png"                     # the example of Figs. 3 and 5; no scanner text
 
 
 def save(a, name):

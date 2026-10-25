@@ -1,0 +1,115 @@
+{
+  "description": "Rendered from the current generated paper PDFs",
+  "figures": [
+    {
+      "number": 1,
+      "title": "The lesion extent in the caption changes the prediction",
+      "source": "paper/figs/fig_teaser_col.pdf",
+      "image": "docs/assets/teaser.png",
+      "pdf_sha256": "0ee25f040cbaeec7cea514b4681d51af28a10aa472742af81859dfd8b1ca33c2",
+      "png_sha256": "194eabcf00a283394128cc567dd4c618c0faf73e31fca688e11657dad9752e7b",
+      "width": 742,
+      "height": 555
+    },
+    {
+      "number": 2,
+      "title": "How benchmark captions are written",
+      "source": "paper/figs/fig_generation.pdf",
+      "image": "docs/assets/caption_generation.png",
+      "pdf_sha256": "d41f7b7b739740e0715fb3b348e3f22972c684bd2942ab535c2bf76b72c08099",
+      "png_sha256": "3602b8eae82ed19b097ac83a94b9d2757636cdefe9fd256394ec1a42273e379c",
+      "width": 1597,
+      "height": 498
+    },
+    {
+      "number": 3,
+      "title": "Counterfactual caption edits",
+      "source": "paper/figs/fig_protocol.pdf",
+      "image": "docs/assets/captions_protocol.png",
+      "pdf_sha256": "554afa8f503c47a0f5693dc1cd897d2f5ba5699980285b4d1437d3db9e578e14",
+      "png_sha256": "425ae16d834538885e78db724e81d6d0bf978545fd0737c587f1a1f372c22d78",
+      "width": 1580,
+      "height": 440
+    },
+    {
+      "number": 4,
+      "title": "ExtentSeg architecture",
+      "source": "paper/figs/fig_extentseg.pdf",
+      "image": "docs/assets/extentseg.png",
+      "pdf_sha256": "d892c6902bc6989d332141342d9191e0495892b03b0c8e83d646632e1d332ac5",
+      "png_sha256": "c101380f85d9528df6e46c6cc573e6755a8fa140b49df8e0cd4601b794ee0375",
+      "width": 1485,
+      "height": 552
+    },
+    {
+      "number": 5,
+      "title": "Dataset-level and image-specific caption benefit",
+      "source": "paper/figs/fig_decomposition.pdf",
+      "image": "docs/assets/decomposition.png",
+      "pdf_sha256": "3903d1ab51292001441f8b2e96ac175f547c9d192ea224af3930078658250fcf",
+      "png_sha256": "1d68a9825c050c41098534f6fb8f3d16e5763a7a8cbf09db6518643b66e105a1",
+      "width": 768,
+      "height": 1195
+    },
+    {
+      "number": 6,
+      "title": "Sufficiency and necessity of caption attributes",
+      "source": "paper/figs/fig_attributes.pdf",
+      "image": "docs/assets/attributes.png",
+      "pdf_sha256": "18d1f108ef50d72d0b0e648530b04d64b9bf5ffb25e4cf95a2900e00356538df",
+      "png_sha256": "e6df0f9c92e58392a864896691dcbb8e9f729009bc6383119aca032feb097a44",
+      "width": 769,
+      "height": 589
+    },
+    {
+      "number": 7,
+      "title": "Steering predictions with the size word",
+      "source": "paper/figs/fig_steering.pdf",
+      "image": "docs/assets/extent_steering.png",
+      "pdf_sha256": "3d5077c1f6897cda967969ea7e73940a58c3404888f91ee295ee7960db14789c",
+      "png_sha256": "e77ea3cd7099bd9026891928e3c837737ae8491732f7ec0a74439682b46f2650",
+      "width": 1545,
+      "height": 709
+    },
+    {
+      "number": 8,
+      "title": "Predicted area under different captions",
+      "source": "paper/figs/fig_axis.pdf",
+      "image": "docs/assets/area_axis.png",
+      "pdf_sha256": "d3652a2f8404708d2cbbd8819834841a864dad74d63a0050995f9131d2c73cd5",
+      "png_sha256": "31e9a7ed56a253cc7bfb8570e6a68ba14bd4508a7908a5e278cadace4f4573dd",
+      "width": 768,
+      "height": 416
+    },
+    {
+      "number": 9,
+      "title": "Retraining with counterfactual captions",
+      "source": "paper/figs/fig_retraining.pdf",
+      "image": "docs/assets/retraining.png",
+      "pdf_sha256": "f69cecb22ff328e7efbde04e119e9dad33f01a64086f4ed5910cb220044ce7c6",
+      "png_sha256": "f4fbb69915a33659a5c5a15128b873df15188323d167d27d33df774406fba442",
+      "width": 1581,
+      "height": 641
+    },
+    {
+      "number": 10,
+      "title": "Caption-only leakage score",
+      "source": "paper/figs/fig_leak.pdf",
+      "image": "docs/assets/caption_leakage.png",
+      "pdf_sha256": "a5be80e9ffab394e659c6db24794b69e1f6ff3928e889f8659edbd924e9acb49",
+      "png_sha256": "88cceb029ed73e9bd8925e66436df9440a3b4b4d0ef9d61071b9c6ed028f9624",
+      "width": 1609,
+      "height": 495
+    },
+    {
+      "number": null,
+      "title": "Graphical abstract",
+      "source": "paper/figs/graphical_abstract.pdf",
+      "image": "docs/assets/graphical_abstract.png",
+      "pdf_sha256": "5062c62be913e8e31f6cea4d9d0ee23093271ccb0f53089389e37ce7c541a70c",
+      "png_sha256": "ffdba6d6dd0d05797fa47810bde4d429b080c36744f4340453dd409320114960",
+      "width": 1126,
+      "height": 434
+    }
+  ]
+}

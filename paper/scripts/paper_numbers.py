@@ -813,7 +813,7 @@ def sens_macros(O: dict, m: dict) -> dict:
             if t5[row] is None:      # edge-aligned cut: per-image Dice only, no NSD
                 assert sh == "EdgeCut"
                 for x in ("", "D", "DLo", "DHi"):
-                    put(f"Nsd{sh}{sfx}{x}", "--", p + " is null (the rule's masks were scored for Dice only)")
+                    put(f"Nsd{sh}{sfx}{x}", "-", p + " is null (the rule's masks were scored for Dice only)")
                 continue
             scal(f"Nsd{sh}{sfx}", f, ("nsd", "table5", pop, row, "value"), f2)
             if sh != "RelLeak":

@@ -2,10 +2,12 @@
 # Targets that read the dataset images need MEDCLIPSEG_DATA (see README).
 
 PY ?= python
+TECTONIC ?= tectonic
+export TECTONIC
 P := $(PY) paper/scripts
 M := $(PY) -m extentprobe
 
-.PHONY: help numbers check reproduce reproduce-data audits audits-data audit-reclmis sensitivity sensitivity-data captions figures
+.PHONY: help numbers check reproduce reproduce-data audits audits-data audit-reclmis sensitivity sensitivity-data captions figures docs-assets
 
 help:
 	@sed -n '/^## /s/## //p' $(MAKEFILE_LIST)
@@ -87,4 +89,11 @@ figures:
 	$(P)/fig2_v3.py
 	$(P)/fig4_tikz.py
 	$(P)/fig4_thumbs.py
+	$(TECTONIC) -X compile paper/figs/fig_extentseg_standalone.tex
+	cp paper/figs/fig_extentseg_standalone.pdf paper/figs/fig_extentseg.pdf
+	$(P)/graphical_abstract.py
 	$(P)/cvd_check.py
+
+## docs-assets      rebuild figures, then refresh the README and gallery images
+docs-assets: figures
+	$(PY) scripts/update_paper_assets.py
