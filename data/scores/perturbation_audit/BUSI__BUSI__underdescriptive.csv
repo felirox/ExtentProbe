@@ -1,0 +1,79 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BUSI,BUSI,underdescriptive,102_malignant.png,102_malignant.png,Malignant tumor in the breast ultrasound image.,0.8275217100868404,0.8460194308855958,63800,48475,0,551,916,20260921,30
+BUSI,BUSI,underdescriptive,103_normal.png,103_normal.png,Normal breast.,0.0,0.0,0,35172,1,574,772,20260921,30
+BUSI,BUSI,underdescriptive,116_benign.png,116_benign.png,Benign tumor in the breast ultrasound image.,0.0,0.0,5501,0,0,588,766,20260921,30
+BUSI,BUSI,underdescriptive,116_malignant.png,116_malignant.png,Malignant tumor in the breast ultrasound image.,0.21786862376417784,0.23968155300845792,13582,19392,0,434,582,20260921,30
+BUSI,BUSI,underdescriptive,128_malignant.png,128_malignant.png,Malignant tumor in the breast ultrasound image.,0.7291333661831336,0.7455823651795538,105745,60669,0,468,625,20260921,30
+BUSI,BUSI,underdescriptive,129_benign.png,129_benign.png,Benign tumor in the breast ultrasound image.,0.8931862819156973,0.9414854628816407,6490,6748,0,587,775,20260921,30
+BUSI,BUSI,underdescriptive,129_malignant.png,129_malignant.png,Malignant tumor in the breast ultrasound image.,0.6930579388311295,0.7108869568436363,103510,55002,0,458,569,20260921,30
+BUSI,BUSI,underdescriptive,12_normal.png,12_normal.png,Normal breast.,0.0,0.0,0,41423,1,583,779,20260921,30
+BUSI,BUSI,underdescriptive,133_normal.png,133_normal.png,Normal breast.,1.0,1.0,0,0,1,471,560,20260921,30
+BUSI,BUSI,underdescriptive,134_benign.png,134_benign.png,Benign tumor in the breast ultrasound image.,0.8531021897810219,0.9239434688764291,1257,935,0,345,378,20260921,30
+BUSI,BUSI,underdescriptive,138_benign.png,138_benign.png,Benign tumor in the breast ultrasound image.,0.7782189449801474,0.8746927851749943,2052,1474,0,600,766,20260921,30
+BUSI,BUSI,underdescriptive,13_malignant.png,13_malignant.png,Malignant tumor in the breast ultrasound image.,0.8045613151552214,0.8375445884649702,15446,12353,0,393,468,20260921,30
+BUSI,BUSI,underdescriptive,13_normal.png,13_normal.png,Normal breast.,0.0,0.0,0,42129,1,574,779,20260921,30
+BUSI,BUSI,underdescriptive,140_malignant.png,140_malignant.png,Malignant tumor in the breast ultrasound image.,0.813123491914863,0.8402277404396059,29390,26144,0,463,546,20260921,30
+BUSI,BUSI,underdescriptive,141_benign.png,141_benign.png,Benign tumor in the breast ultrasound image.,0.1412958679031525,0.15853984191241383,136993,10414,0,471,567,20260921,30
+BUSI,BUSI,underdescriptive,154_benign.png,154_benign.png,Benign tumor in the breast ultrasound image.,0.8012446518864255,0.8648009278841989,2060,3082,0,464,556,20260921,30
+BUSI,BUSI,underdescriptive,165_malignant.png,165_malignant.png,Malignant tumor in the breast ultrasound image.,0.04342385699553111,0.05116101747047303,70769,1956,0,332,505,20260921,30
+BUSI,BUSI,underdescriptive,169_malignant.png,169_malignant.png,Malignant tumor in the breast ultrasound image.,0.05455640650546425,0.06372471392748058,1305,33558,0,463,557,20260921,30
+BUSI,BUSI,underdescriptive,186_benign.png,186_benign.png,Benign tumor in the breast ultrasound image.,0.9428819617504236,0.9614226171489937,33341,36882,0,574,741,20260921,30
+BUSI,BUSI,underdescriptive,187_malignant.png,187_malignant.png,Malignant tumor in the breast ultrasound image.,0.4963939621721553,0.5178281805532422,54503,43943,0,585,765,20260921,30
+BUSI,BUSI,underdescriptive,190_benign.png,190_benign.png,Benign tumor in the breast ultrasound image.,0.9368557303931506,0.9560817587453337,30729,33394,0,470,734,20260921,30
+BUSI,BUSI,underdescriptive,198_malignant.png,198_malignant.png,Malignant tumor in the breast ultrasound image.,0.3745721066005838,0.39883158381837697,33439,14178,0,677,616,20260921,30
+BUSI,BUSI,underdescriptive,199_malignant.png,199_malignant.png,Malignant tumor in the breast ultrasound image.,0.7329600516851513,0.7624579775962236,15851,21297,0,473,504,20260921,30
+BUSI,BUSI,underdescriptive,209_malignant.png,209_malignant.png,Malignant tumor in the breast ultrasound image.,0.8434662998624484,0.8951913849379974,5025,5880,0,471,508,20260921,30
+BUSI,BUSI,underdescriptive,20_benign.png,20_benign.png,Benign tumor in the breast ultrasound image.,0.8409469823274425,0.879356626147819,6488,8507,0,473,319,20260921,30
+BUSI,BUSI,underdescriptive,210_benign.png,210_benign.png,Benign tumor in the breast ultrasound image.,0.2810988044304051,0.30728078797018804,21372,3637,0,471,563,20260921,30
+BUSI,BUSI,underdescriptive,214_benign.png,214_benign.png,Benign tumor in the breast ultrasound image.,0.8589023426122415,0.8963482312828728,13344,10689,0,396,602,20260921,30
+BUSI,BUSI,underdescriptive,219_benign.png,219_benign.png,Benign tumor in the breast ultrasound image.,0.0,0.0,6119,254,0,396,608,20260921,30
+BUSI,BUSI,underdescriptive,220_benign.png,220_benign.png,Benign tumor in the breast ultrasound image.,0.9034314644665291,0.9476863031344387,7666,8333,0,396,609,20260921,30
+BUSI,BUSI,underdescriptive,227_benign.png,227_benign.png,Benign tumor in the breast ultrasound image.,0.7150514014585713,0.765585926295663,6774,4607,0,468,567,20260921,30
+BUSI,BUSI,underdescriptive,239_benign.png,239_benign.png,Benign tumor in the breast ultrasound image.,0.9066382135507964,0.9491050486962938,6227,6894,0,473,560,20260921,30
+BUSI,BUSI,underdescriptive,23_benign.png,23_benign.png,Benign tumor in the breast ultrasound image.,0.958154736390913,0.9822328274161569,18935,18393,0,583,779,20260921,30
+BUSI,BUSI,underdescriptive,240_benign.png,240_benign.png,Benign tumor in the breast ultrasound image.,0.8387407838961769,0.8618792644885955,28187,21590,0,473,556,20261921,30
+BUSI,BUSI,underdescriptive,244_benign.png,244_benign.png,Benign tumor in the breast ultrasound image.,0.9117149220489977,0.9612052948698759,5479,5746,0,475,561,20261921,30
+BUSI,BUSI,underdescriptive,24_benign.png,24_benign.png,Benign tumor in the breast ultrasound image.,0.9079911398875448,0.9514021368977958,5465,6273,0,467,556,20261921,30
+BUSI,BUSI,underdescriptive,264_benign.png,264_benign.png,Benign tumor in the breast ultrasound image.,0.9264885520092712,0.9573563135759959,16253,15674,0,391,462,20261921,30
+BUSI,BUSI,underdescriptive,270_benign.png,270_benign.png,Benign tumor in the breast ultrasound image.,0.2613257033857892,0.3427249245611417,3646,548,0,328,500,20261921,30
+BUSI,BUSI,underdescriptive,286_benign.png,286_benign.png,Benign tumor in the breast ultrasound image.,0.9611757664427745,0.9815985627336448,38246,36939,0,490,620,20261921,30
+BUSI,BUSI,underdescriptive,290_benign.png,290_benign.png,Benign tumor in the breast ultrasound image.,0.9086734349323549,0.9347251916240344,23937,20486,0,389,465,20261921,30
+BUSI,BUSI,underdescriptive,293_benign.png,293_benign.png,Benign tumor in the breast ultrasound image.,0.0,0.0,7486,0,0,389,473,20261921,30
+BUSI,BUSI,underdescriptive,299_benign.png,299_benign.png,Benign tumor in the breast ultrasound image.,0.0,0.0,10530,0,0,392,463,20261921,30
+BUSI,BUSI,underdescriptive,308_benign.png,308_benign.png,Benign tumor in the breast ultrasound image.,0.20239623448866068,0.27956510027590514,4201,473,0,468,552,20261921,30
+BUSI,BUSI,underdescriptive,30_malignant.png,30_malignant.png,Malignant tumor in the breast ultrasound image.,0.501186912994117,0.5212825433486594,70413,26477,0,468,573,20261921,30
+BUSI,BUSI,underdescriptive,333_benign.png,333_benign.png,Benign tumor in the breast ultrasound image.,0.48252916915811905,0.5118790730138674,48986,16237,0,569,777,20261921,30
+BUSI,BUSI,underdescriptive,337_benign.png,337_benign.png,Benign tumor in the breast ultrasound image.,0.0,0.0,7091,0,0,487,555,20261921,30
+BUSI,BUSI,underdescriptive,356_benign.png,356_benign.png,Benign tumor in the breast ultrasound image.,0.8703892370172917,0.8934845547480551,38618,33035,0,468,556,20261921,30
+BUSI,BUSI,underdescriptive,374_benign.png,374_benign.png,Benign tumor in the breast ultrasound image.,0.8337236533957846,0.9283724407087477,1415,1574,0,468,544,20261921,30
+BUSI,BUSI,underdescriptive,387_benign.png,387_benign.png,Benign tumor in the breast ultrasound image.,0.9540884130287606,0.9791089827443084,19230,20651,0,486,549,20261921,30
+BUSI,BUSI,underdescriptive,38_normal.png,38_normal.png,Normal breast.,0.0,0.0,0,17644,1,619,763,20261921,30
+BUSI,BUSI,underdescriptive,392_benign.png,392_benign.png,Benign tumor in the breast ultrasound image.,0.16087264249136102,0.17208717877721658,88348,7728,0,477,729,20261921,30
+BUSI,BUSI,underdescriptive,411_benign.png,411_benign.png,Benign tumor in the breast ultrasound image.,0.44764197813957046,0.4675615607468016,40403,11929,0,587,602,20261921,30
+BUSI,BUSI,underdescriptive,41_normal.png,41_normal.png,Normal breast.,1.0,1.0,0,0,1,600,761,20261921,30
+BUSI,BUSI,underdescriptive,426_benign.png,426_benign.png,Benign tumor in the breast ultrasound image.,0.1328408058253573,0.14181616924258728,79105,5628,0,465,549,20261921,30
+BUSI,BUSI,underdescriptive,428_benign.png,428_benign.png,Benign tumor in the breast ultrasound image.,0.8898218117361694,0.9262388881046428,17602,14555,0,382,769,20261921,30
+BUSI,BUSI,underdescriptive,431_benign.png,431_benign.png,Benign tumor in the breast ultrasound image.,0.0,0.0,4066,0,0,431,582,20261921,30
+BUSI,BUSI,underdescriptive,435_benign.png,435_benign.png,Benign tumor in the breast ultrasound image.,0.819871990246876,0.8812976490580919,3850,2712,0,469,552,20261921,30
+BUSI,BUSI,underdescriptive,48_malignant.png,48_malignant.png,Malignant tumor in the breast ultrasound image.,0.908451237043202,0.9429069943409303,12628,13806,0,493,552,20261921,30
+BUSI,BUSI,underdescriptive,49_benign.png,49_benign.png,Benign tumor in the breast ultrasound image.,0.9647724513602246,0.9756476947044439,143015,141166,0,576,777,20261921,30
+BUSI,BUSI,underdescriptive,49_normal.png,49_normal.png,Normal breast.,0.0,0.0,0,763,1,316,396,20261921,30
+BUSI,BUSI,underdescriptive,4_malignant.png,4_malignant.png,Malignant tumor in the breast ultrasound image.,0.8743074928293584,0.9097214216457367,13990,11461,0,473,432,20261921,30
+BUSI,BUSI,underdescriptive,53_malignant.png,53_malignant.png,Malignant tumor in the breast ultrasound image.,0.8330115265344333,0.8683550210537598,15881,18301,0,471,569,20261921,30
+BUSI,BUSI,underdescriptive,53_normal.png,53_normal.png,Normal breast.,0.0,0.0,0,20299,1,648,757,20261921,30
+BUSI,BUSI,underdescriptive,54_benign.png,54_benign.png,Benign tumor in the breast ultrasound image.,0.9264586892025533,0.9558145583756132,20750,23742,0,468,616,20261921,30
+BUSI,BUSI,underdescriptive,55_benign.png,55_benign.png,Benign tumor in the breast ultrasound image.,0.7146120211446845,0.7559388303645609,8946,6377,0,614,763,20261921,30
+BUSI,BUSI,underdescriptive,55_normal.png,55_normal.png,Normal breast.,0.0,0.0,0,1356,1,491,557,20262921,30
+BUSI,BUSI,underdescriptive,59_benign.png,59_benign.png,Benign tumor in the breast ultrasound image.,0.9289254937847937,0.9581517717526308,13832,12394,0,468,563,20262921,30
+BUSI,BUSI,underdescriptive,60_normal.png,60_normal.png,Normal breast.,0.0,0.0,0,11300,1,486,552,20262921,30
+BUSI,BUSI,underdescriptive,64_malignant.png,64_malignant.png,Malignant tumor in the breast ultrasound image.,0.8677494199535963,0.9011141463270028,25526,27056,0,479,772,20262921,30
+BUSI,BUSI,underdescriptive,65_benign.png,65_benign.png,Benign tumor in the breast ultrasound image.,0.9646273235878,0.9910765675894209,11242,10922,0,474,564,20262921,30
+BUSI,BUSI,underdescriptive,66_normal.png,66_normal.png,Normal breast.,0.0,0.0,0,5776,1,468,561,20262921,30
+BUSI,BUSI,underdescriptive,71_malignant.png,71_malignant.png,Malignant tumor in the breast ultrasound image.,0.39426345379792593,0.4200674962064682,74179,18490,0,592,528,20262921,30
+BUSI,BUSI,underdescriptive,71_normal.png,71_normal.png,Normal breast.,0.0,0.0,0,15678,1,470,547,20262921,30
+BUSI,BUSI,underdescriptive,72_benign.png,72_benign.png,Benign tumor in the breast ultrasound image.,0.9460295151089249,0.9688656570395621,20685,22005,0,465,557,20262921,30
+BUSI,BUSI,underdescriptive,73_normal.png,73_normal.png,Normal breast.,0.0,0.0,0,637,1,474,509,20262921,30
+BUSI,BUSI,underdescriptive,75_malignant.png,75_malignant.png,Malignant tumor in the breast ultrasound image.,0.28547786512205214,0.3086282414925463,39280,9060,0,412,441,20262921,30
+BUSI,BUSI,underdescriptive,80_benign.png,80_benign.png,Benign tumor in the breast ultrasound image.,0.9659906345079836,0.9799798892856448,60746,61191,0,473,561,20262921,30
+BUSI,BUSI,underdescriptive,87_malignant.png,87_malignant.png,Malignant tumor in the breast ultrasound image.,0.9013301902677219,0.9238513944340528,30544,28846,0,499,561,20262921,30
+BUSI,BUSI,underdescriptive,96_malignant.png,96_malignant.png,Malignant tumor in the breast ultrasound image.,0.7786999479979199,0.8042914245631207,57534,38616,0,483,560,20262921,30

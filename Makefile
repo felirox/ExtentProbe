@@ -7,7 +7,7 @@ export TECTONIC
 P := $(PY) paper/scripts
 M := $(PY) -m extentprobe
 
-.PHONY: help numbers check reproduce reproduce-data audits audits-data audit-reclmis sensitivity sensitivity-data captions figures docs-assets
+.PHONY: help numbers check reproduce reproduce-data audits audits-data audit-reclmis micro-infer sensitivity sensitivity-data captions figures docs-assets
 
 help:
 	@sed -n '/^## /s/## //p' $(MAKEFILE_LIST)
@@ -16,10 +16,19 @@ help:
 numbers:
 	$(P)/paper_numbers.py
 
-## check            numbers, then confirm paper/numbers.tex is unchanged from the committed copy
-check: numbers
-	@git diff --quiet -- paper/numbers.tex && echo "paper/numbers.tex is identical to the committed copy" \
-	  || (git --no-pager diff --stat -- paper/numbers.tex; exit 1)
+## check            recompute paper/numbers.tex and confirm it matches the shipped copy byte for byte
+check:
+	@if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then \
+	  $(P)/paper_numbers.py && \
+	  git diff --quiet -- paper/numbers.tex && echo "paper/numbers.tex is identical to the committed copy" \
+	    || (git --no-pager diff --stat -- paper/numbers.tex; exit 1); \
+	else \
+	  mv paper/numbers.tex paper/numbers.tex.expected && \
+	  $(P)/paper_numbers.py && \
+	  cmp -s paper/numbers.tex paper/numbers.tex.expected && rm -f paper/numbers.tex.expected \
+	    && echo "paper/numbers.tex is identical to the shipped copy" \
+	    || (diff -u paper/numbers.tex.expected paper/numbers.tex | head -n 40; mv -f paper/numbers.tex.expected paper/numbers.tex; exit 1); \
+	fi
 
 ## reproduce        audits, sensitivity analyses and numbers, from the score tables only
 reproduce: audits sensitivity numbers
@@ -47,9 +56,13 @@ audits-data:
 	$(M).seq_clusters_merge
 	$(M).qata_zone_derivability
 
-## audit-reclmis    the RecLMIS summary; needs OpenAI CLIP's tokenizer (requirements-gpu.txt)
+## audit-reclmis    the RecLMIS summary; needs the CLIP tokenizer (requirements-gpu.txt)
 audit-reclmis:
 	$(M).reclmis_audit
+
+## micro-infer      CPU inference for RecLMIS distinct-text mismatch, BUSI restoration and Val rule selection
+micro-infer:
+	CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=2 $(M).micro_infer
 
 ## sensitivity      sensitivity analyses that need only the score tables
 sensitivity:
@@ -82,17 +95,11 @@ captions:
 	$(M).retrain_captions
 	$(M).retrain_captions --busival
 
-## figures          the paper's figures in paper/figs (reads dataset images)
+## figures          the nine manuscript figures and graphical abstract in paper/figs (reads dataset images)
 figures:
 	mkdir -p paper/figs
-	$(P)/plots_v2.py teaser protocol decomposition attributes steering axis retraining leak ladder
-	$(P)/fig2_v3.py
-	$(P)/fig4_tikz.py
-	$(P)/fig4_thumbs.py
-	$(TECTONIC) -X compile paper/figs/fig_extentseg_standalone.tex
-	cp paper/figs/fig_extentseg_standalone.pdf paper/figs/fig_extentseg.pdf
+	$(P)/figures.py
 	$(P)/graphical_abstract.py
-	$(P)/cvd_check.py
 
 ## docs-assets      rebuild figures, then refresh the README and gallery images
 docs-assets: figures

@@ -1,0 +1,1006 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BTMRI,BTMRI,contradictory,100.png,100.png,The brain appears normal with no signs of tumors.,0.0,0.0,2443,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1004.png,1004.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1457,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1007.png,1007.png,The brain appears normal with no signs of tumors.,0.0,0.0,1399,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1008.png,1008.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2065,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1011.png,1011.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1337,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1015.png,1015.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1878,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1016.png,1016.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1619,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,102.png,102.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4753,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1023.png,1023.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3635,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1027.png,1027.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2091,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1029.png,1029.png,No visible abnormalities detected in the brain scan.,0.0,0.0,455,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1031.png,1031.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2834,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1035.png,1035.png,The brain appears normal with no signs of tumors.,0.0,0.0,3632,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1037.png,1037.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5707,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1039.png,1039.png,Imaging reveals normal brain structure without any lesions.,0.009038089089735314,0.02296988592558513,4626,21,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1040.png,1040.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4153,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1041.png,1041.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1718,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1047.png,1047.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4005,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1053.png,1053.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3494,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1054.png,1054.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3366,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1057.png,1057.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3567,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1060.png,1060.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3619,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1061.png,1061.png,The brain appears normal with no signs of tumors.,0.0,0.0,1709,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1069.png,1069.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1614,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1072.png,1072.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,341,0,0,256,256,20260921,30
+BTMRI,BTMRI,contradictory,1073.png,1073.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,362,0,0,256,256,20260921,30
+BTMRI,BTMRI,contradictory,1074.png,1074.png,The brain appears normal with no signs of tumors.,0.0,0.0,1496,0,0,256,256,20260921,30
+BTMRI,BTMRI,contradictory,1078.png,1078.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3952,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,108.png,108.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,8352,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1084.png,1084.png,The brain appears normal with no signs of tumors.,0.0,0.0,1331,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1085.png,1085.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1851,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1089.png,1089.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4128,0,0,512,512,20260921,30
+BTMRI,BTMRI,contradictory,1092.png,1092.png,The brain appears normal with no signs of tumors.,0.0,0.0,2820,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1093.png,1093.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2022,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1096.png,1096.png,The brain appears normal with no signs of tumors.,0.0,0.0,1954,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1103.png,1103.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3576,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1107.png,1107.png,The brain appears normal with no signs of tumors.,0.0,0.0,1653,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1111.png,1111.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2171,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1113.png,1113.png,The brain appears normal with no signs of tumors.,0.0,0.0,1724,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1114.png,1114.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2713,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1118.png,1118.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1794,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1120.png,1120.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2324,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1123.png,1123.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2131,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1124.png,1124.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2360,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1125.png,1125.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2641,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1126.png,1126.png,The brain appears normal with no signs of tumors.,0.0,0.0,2264,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1130.png,1130.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3540,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1134.png,1134.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1421,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1137.png,1137.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2220,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1138.png,1138.png,The brain appears normal with no signs of tumors.,0.0,0.0,1241,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,114.png,114.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1726,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1140.png,1140.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1791,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1144.png,1144.png,The brain appears normal with no signs of tumors.,0.0,0.0,1759,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1146.png,1146.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2170,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1148.png,1148.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1554,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1149.png,1149.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1511,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1150.png,1150.png,The brain appears normal with no signs of tumors.,0.0,0.0,1052,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1156.png,1156.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1880,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1160.png,1160.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2548,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1163.png,1163.png,No visible abnormalities detected in the brain scan.,0.0,0.0,4380,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1165.png,1165.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5292,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1169.png,1169.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3637,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,117.png,117.png,The brain appears normal with no signs of tumors.,0.0,0.0,10381,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1170.png,1170.png,No visible abnormalities detected in the brain scan.,0.0,0.0,4301,0,0,512,512,20261921,30
+BTMRI,BTMRI,contradictory,1177.png,1177.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2285,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1178.png,1178.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2688,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1179.png,1179.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2504,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1189.png,1189.png,The brain appears normal with no signs of tumors.,0.0,0.0,1222,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1192.png,1192.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2420,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,121.png,121.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5424,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1211.png,1211.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3735,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,122.png,122.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5034,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1223.png,1223.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1789,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1225.png,1225.png,The brain appears normal with no signs of tumors.,0.0,0.0,1226,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1239.png,1239.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1517,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,124.png,124.png,The brain appears normal with no signs of tumors.,0.0,0.0,4341,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1241.png,1241.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1480,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1243.png,1243.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1889,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1246.png,1246.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1615,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1247.png,1247.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2731,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1248.png,1248.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3118,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1249.png,1249.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2841,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1250.png,1250.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2077,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1251.png,1251.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1252,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1252.png,1252.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1462,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1253.png,1253.png,The brain appears normal with no signs of tumors.,0.0,0.0,1592,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1254.png,1254.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1418,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1267.png,1267.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,490,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1273.png,1273.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1365,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1279.png,1279.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5118,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,128.png,128.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6392,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1280.png,1280.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6210,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1281.png,1281.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5583,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1282.png,1282.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3881,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1283.png,1283.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1630,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,1293.png,1293.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1355,0,0,512,512,20262921,30
+BTMRI,BTMRI,contradictory,13.png,13.png,No evidence of abnormal growth or lesions in brain tissue.,0.27288428324697755,0.3359873363746521,8000,1264,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1309.png,1309.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1244,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,131.png,131.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4760,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1326.png,1326.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1589,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1331.png,1331.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,973,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1333.png,1333.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1626,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1334.png,1334.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1717,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1341.png,1341.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2282,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1345.png,1345.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1626,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1346.png,1346.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1027,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1353.png,1353.png,The brain appears normal with no signs of tumors.,0.0,0.0,4492,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1355.png,1355.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5318,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1361.png,1361.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3021,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1364.png,1364.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3346,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1365.png,1365.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3520,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1367.png,1367.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2098,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1368.png,1368.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1316,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1370.png,1370.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2349,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1371.png,1371.png,The brain appears normal with no signs of tumors.,0.0,0.0,1901,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1372.png,1372.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1383,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1373.png,1373.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1355,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1378.png,1378.png,The brain appears normal with no signs of tumors.,0.0,0.0,821,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,138.png,138.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3122,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1380.png,1380.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2729,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1381.png,1381.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,829,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1384.png,1384.png,The brain appears normal with no signs of tumors.,0.0,0.0,1310,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1387.png,1387.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1339,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1388.png,1388.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2065,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1397.png,1397.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4146,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1398.png,1398.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4058,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1399.png,1399.png,The brain appears normal with no signs of tumors.,0.0,0.0,3737,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1401.png,1401.png,The brain appears normal with no signs of tumors.,0.0,0.0,2133,0,0,512,512,20263921,30
+BTMRI,BTMRI,contradictory,1402.png,1402.png,The brain appears normal with no signs of tumors.,0.0,0.0,1511,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1406.png,1406.png,The brain appears normal with no signs of tumors.,0.0,0.0,1181,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1407.png,1407.png,The brain appears normal with no signs of tumors.,0.0,0.0,1045,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1410.png,1410.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1242,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1411.png,1411.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1130,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1425.png,1425.png,The brain appears normal with no signs of tumors.,0.0,0.0,1919,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1426.png,1426.png,Imaging reveals normal brain structure without any lesions.,0.42462087421944694,0.5582007759401011,1731,511,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1435.png,1435.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3071,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1436.png,1436.png,The brain appears normal with no signs of tumors.,0.0,0.0,3940,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1437.png,1437.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3192,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1442.png,1442.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2231,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1457.png,1457.png,The brain appears normal with no signs of tumors.,0.0,0.0,1684,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1458.png,1458.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1801,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1459.png,1459.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2066,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1461.png,1461.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2414,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1464.png,1464.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3584,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1465.png,1465.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3638,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1466.png,1466.png,The brain appears normal with no signs of tumors.,0.0,0.0,2975,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1472.png,1472.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,728,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1477.png,1477.png,No visible abnormalities detected in the brain scan.,0.0,0.0,832,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1480.png,1480.png,The brain appears normal with no signs of tumors.,0.0,0.0,1408,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1481.png,1481.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1522,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1482.png,1482.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1800,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1483.png,1483.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2059,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1484.png,1484.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1947,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1485.png,1485.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1936,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1488.png,1488.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,773,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1490.png,1490.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1532,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1491.png,1491.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,790,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1492.png,1492.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,719,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1493.png,1493.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2033,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1495.png,1495.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3364,0,0,512,512,20264921,30
+BTMRI,BTMRI,contradictory,1496.png,1496.png,The brain appears normal with no signs of tumors.,0.0,0.0,3480,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1497.png,1497.png,The brain appears normal with no signs of tumors.,0.0,0.0,3332,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1498.png,1498.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1916,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,150.png,150.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,7829,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1509.png,1509.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2990,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1519.png,1519.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1806,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,152.png,152.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3616,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1529.png,1529.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2032,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1533.png,1533.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1123,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1534.png,1534.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1262,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1535.png,1535.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1604,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1536.png,1536.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1307,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1545.png,1545.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1991,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1546.png,1546.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3814,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1547.png,1547.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4348,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1548.png,1548.png,The brain appears normal with no signs of tumors.,0.0,0.0,4195,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1551.png,1551.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2701,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1552.png,1552.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1345,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1555.png,1555.png,The brain appears normal with no signs of tumors.,0.0,0.0,1731,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1559.png,1559.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1326,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,156.png,156.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,12665,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1560.png,1560.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1733,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1563.png,1563.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,777,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1564.png,1564.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,850,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1574.png,1574.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2069,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1575.png,1575.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3029,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1577.png,1577.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2707,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1579.png,1579.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2458,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1583.png,1583.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5245,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1585.png,1585.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5116,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1587.png,1587.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6712,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1588.png,1588.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,8240,0,0,512,512,20265921,30
+BTMRI,BTMRI,contradictory,1590.png,1590.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1427,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1591.png,1591.png,The brain appears normal with no signs of tumors.,0.0,0.0,1687,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1596.png,1596.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1006,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,16.png,16.png,The brain appears normal with no signs of tumors.,0.0,0.0,684,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1600.png,1600.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1615,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1601.png,1601.png,The brain appears normal with no signs of tumors.,0.0,0.0,2078,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1619.png,1619.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2407,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1628.png,1628.png,No visible abnormalities detected in the brain scan.,0.0,0.0,996,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1629.png,1629.png,The brain appears normal with no signs of tumors.,0.0,0.0,2460,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1630.png,1630.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3457,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1644.png,1644.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1906,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1645.png,1645.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1802,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1646.png,1646.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2212,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1647.png,1647.png,The brain appears normal with no signs of tumors.,0.0,0.0,2380,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1648.png,1648.png,The brain appears normal with no signs of tumors.,0.0,0.0,2300,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1656.png,1656.png,The brain appears normal with no signs of tumors.,0.0,0.0,737,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1657.png,1657.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,610,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1665.png,1665.png,The brain appears normal with no signs of tumors.,0.0,0.0,769,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1666.png,1666.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1007,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,167.png,167.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5178,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1678.png,1678.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1996,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1684.png,1684.png,The brain appears normal with no signs of tumors.,0.0,0.0,1254,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1685.png,1685.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2852,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1686.png,1686.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3894,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1689.png,1689.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2678,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,169.png,169.png,The brain appears normal with no signs of tumors.,0.0,0.0,6109,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1696.png,1696.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2267,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1706.png,1706.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2188,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1715.png,1715.png,The brain appears normal with no signs of tumors.,0.0,0.0,1599,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1716.png,1716.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1833,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1718.png,1718.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2599,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1727.png,1727.png,No visible abnormalities detected in the brain scan.,0.0,0.0,10496,0,0,512,512,20266921,30
+BTMRI,BTMRI,contradictory,1728.png,1728.png,No visible abnormalities detected in the brain scan.,0.0,0.0,11550,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1729.png,1729.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,11684,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1730.png,1730.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,10912,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1734.png,1734.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3209,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1735.png,1735.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3952,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1736.png,1736.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3791,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,174.png,174.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5037,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1740.png,1740.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1831,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1744.png,1744.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1165,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1746.png,1746.png,The brain appears normal with no signs of tumors.,0.0,0.0,1393,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1752.png,1752.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1050,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1769.png,1769.png,The brain appears normal with no signs of tumors.,0.0,0.0,3805,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1771.png,1771.png,The brain appears normal with no signs of tumors.,0.0,0.0,1870,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1773.png,1773.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4138,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1774.png,1774.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2900,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1776.png,1776.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4789,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1789.png,1789.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,482,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1796.png,1796.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2006,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1798.png,1798.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1783,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1807.png,1807.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1836,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1816.png,1816.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1825,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1824.png,1824.png,The brain appears normal with no signs of tumors.,0.0,0.0,4495,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1825.png,1825.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5851,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1826.png,1826.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5971,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1827.png,1827.png,The brain appears normal with no signs of tumors.,0.0,0.0,6397,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1829.png,1829.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3866,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,183.png,183.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2997,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1834.png,1834.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2772,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1835.png,1835.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2216,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1843.png,1843.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1677,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1847.png,1847.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3714,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1852.png,1852.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,810,0,0,512,512,20267921,30
+BTMRI,BTMRI,contradictory,1853.png,1853.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4631,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1858.png,1858.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,13874,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1863.png,1863.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4765,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1869.png,1869.png,The brain appears normal with no signs of tumors.,0.0,0.0,1987,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1879.png,1879.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2843,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1880.png,1880.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1073,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1882.png,1882.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2366,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1886.png,1886.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,765,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1890.png,1890.png,No visible abnormalities detected in the brain scan.,0.0,0.0,9115,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1894.png,1894.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2931,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1900.png,1900.png,No visible abnormalities detected in the brain scan.,0.0,0.0,4144,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1901.png,1901.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5676,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1902.png,1902.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,8790,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1910.png,1910.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1901,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1911.png,1911.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,942,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1917.png,1917.png,The brain appears normal with no signs of tumors.,0.0,0.0,6827,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1933.png,1933.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5731,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1941.png,1941.png,No visible abnormalities detected in the brain scan.,0.0,0.0,9349,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1949.png,1949.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5589,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1950.png,1950.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1084,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1951.png,1951.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2723,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1955.png,1955.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3061,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1957.png,1957.png,The brain appears normal with no signs of tumors.,0.0,0.0,4038,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1978.png,1978.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6302,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,198.png,198.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2398,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1981.png,1981.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3149,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1984.png,1984.png,The brain appears normal with no signs of tumors.,0.0,0.0,1001,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1986.png,1986.png,The brain appears normal with no signs of tumors.,0.0,0.0,3061,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,1988.png,1988.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1729,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,2002.png,2002.png,The brain appears normal with no signs of tumors.,0.0,0.0,5931,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,2003.png,2003.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5244,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,2006.png,2006.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5863,0,0,512,512,20268921,30
+BTMRI,BTMRI,contradictory,2007.png,2007.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,7956,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2008.png,2008.png,No visible abnormalities detected in the brain scan.,0.0,0.0,9033,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2009.png,2009.png,No visible abnormalities detected in the brain scan.,0.0,0.0,8715,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2014.png,2014.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,7847,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2026.png,2026.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1771,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2029.png,2029.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3253,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2031.png,2031.png,The brain appears normal with no signs of tumors.,0.0,0.0,7269,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2039.png,2039.png,No visible abnormalities detected in the brain scan.,0.0,0.0,4421,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2055.png,2055.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3439,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2062.png,2062.png,The brain appears normal with no signs of tumors.,0.0,0.0,3278,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2064.png,2064.png,The brain appears normal with no signs of tumors.,0.0,0.0,3652,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2065.png,2065.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2027,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2066.png,2066.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2529,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2075.png,2075.png,The brain appears normal with no signs of tumors.,0.0,0.0,17472,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2076.png,2076.png,The brain appears normal with no signs of tumors.,0.0,0.0,14542,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2082.png,2082.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1757,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2108.png,2108.png,No visible abnormalities detected in the brain scan.,0.0,0.0,6562,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,211.png,211.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4638,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2110.png,2110.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1444,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2118.png,2118.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1289,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2127.png,2127.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,7725,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2136.png,2136.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3960,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2137.png,2137.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4582,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2148.png,2148.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1644,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,217.png,217.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3115,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2170.png,2170.png,The brain appears normal with no signs of tumors.,0.0,0.0,1870,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2176.png,2176.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5014,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2178.png,2178.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,10161,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2182.png,2182.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5706,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2188.png,2188.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6002,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2208.png,2208.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,8015,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2211.png,2211.png,The brain appears normal with no signs of tumors.,0.0,0.0,7088,0,0,512,512,20269921,30
+BTMRI,BTMRI,contradictory,2213.png,2213.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6285,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2214.png,2214.png,The brain appears normal with no signs of tumors.,0.0,0.0,3461,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2221.png,2221.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6582,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2226.png,2226.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5834,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2227.png,2227.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4593,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,223.png,223.png,Imaging reveals normal brain structure without any lesions.,0.8526951672862454,0.8964241101408634,7402,5510,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2237.png,2237.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1584,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2241.png,2241.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,7945,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2244.png,2244.png,The brain appears normal with no signs of tumors.,0.0,0.0,1235,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2245.png,2245.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1684,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2246.png,2246.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1781,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2248.png,2248.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3501,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2259.png,2259.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4149,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2272.png,2272.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3898,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2277.png,2277.png,The brain appears normal with no signs of tumors.,0.0,0.0,2706,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2278.png,2278.png,The brain appears normal with no signs of tumors.,0.0,0.0,1051,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,228.png,228.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2148,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2293.png,2293.png,The brain appears normal with no signs of tumors.,0.0,0.0,4649,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2326.png,2326.png,The brain appears normal with no signs of tumors.,0.0,0.0,2634,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,233.png,233.png,No evidence of abnormal growth or lesions in brain tissue.,0.9081194709643514,0.9534452941433837,6224,5193,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,234.png,234.png,No visible abnormalities detected in the brain scan.,0.8765163860220895,0.9308816249657773,6202,4844,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2344.png,2344.png,The brain appears normal with no signs of tumors.,0.0,0.0,10966,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2353.png,2353.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4193,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2364.png,2364.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,998,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,238.png,238.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1794,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2384.png,2384.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4382,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2386.png,2386.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,8953,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2388.png,2388.png,The brain appears normal with no signs of tumors.,0.0,0.0,15436,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2389.png,2389.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,11510,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2392.png,2392.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,9000,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2395.png,2395.png,The brain appears normal with no signs of tumors.,0.0,0.0,6652,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2399.png,2399.png,The brain appears normal with no signs of tumors.,0.0,0.0,12191,0,0,512,512,20270921,30
+BTMRI,BTMRI,contradictory,2400.png,2400.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5542,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2401.png,2401.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6680,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2406.png,2406.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3740,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2423.png,2423.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,7558,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2424.png,2424.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,12233,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2430.png,2430.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5748,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2442.png,2442.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3741,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2459.png,2459.png,The brain appears normal with no signs of tumors.,0.0,0.0,12348,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,246.png,246.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1292,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2472.png,2472.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4863,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2474.png,2474.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4922,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2486.png,2486.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4543,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2489.png,2489.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,12310,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,25.png,25.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3400,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2503.png,2503.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5596,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2504.png,2504.png,No visible abnormalities detected in the brain scan.,0.0,0.0,8714,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2511.png,2511.png,No evidence of abnormal growth or lesions in brain tissue.,0.029850746268656716,0.07285572255581264,2046,31,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2520.png,2520.png,The brain appears normal with no signs of tumors.,0.0,0.0,10222,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2522.png,2522.png,The brain appears normal with no signs of tumors.,0.0,0.0,2570,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2523.png,2523.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2057,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2532.png,2532.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,8242,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2533.png,2533.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,8970,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2537.png,2537.png,The brain appears normal with no signs of tumors.,0.0,0.0,5626,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2542.png,2542.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2605,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2545.png,2545.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2772,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2555.png,2555.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2279,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2556.png,2556.png,No visible abnormalities detected in the brain scan.,0.0,0.0,7560,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2557.png,2557.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,6447,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,256.png,256.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3545,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2565.png,2565.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,13705,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2575.png,2575.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,7055,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2577.png,2577.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6008,0,0,512,512,20271921,30
+BTMRI,BTMRI,contradictory,2581.png,2581.png,The brain appears normal with no signs of tumors.,0.0,0.0,3760,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2582.png,2582.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4104,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2589.png,2589.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2249,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2590.png,2590.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3303,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2591.png,2591.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3678,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2592.png,2592.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4304,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2593.png,2593.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3843,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2594.png,2594.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3024,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2602.png,2602.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,8429,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2605.png,2605.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6959,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2608.png,2608.png,The brain appears normal with no signs of tumors.,0.0,0.0,7693,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2609.png,2609.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4132,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,262.png,262.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3468,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2623.png,2623.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,7370,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,263.png,263.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2253,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2656.png,2656.png,No visible abnormalities detected in the brain scan.,0.0,0.0,4186,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2660.png,2660.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,7511,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2680.png,2680.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1539,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2685.png,2685.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1931,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2701.png,2701.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,5888,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2703.png,2703.png,The brain appears normal with no signs of tumors.,0.0,0.0,1715,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2705.png,2705.png,The brain appears normal with no signs of tumors.,0.0,0.0,5315,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2706.png,2706.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4581,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2716.png,2716.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4220,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2720.png,2720.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6523,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2721.png,2721.png,The brain appears normal with no signs of tumors.,0.0,0.0,6316,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2723.png,2723.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6493,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2740.png,2740.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,9301,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2752.png,2752.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,595,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2754.png,2754.png,The brain appears normal with no signs of tumors.,0.0,0.0,1411,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2766.png,2766.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,9449,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2768.png,2768.png,The brain appears normal with no signs of tumors.,0.0,0.0,15094,0,0,512,512,20272921,30
+BTMRI,BTMRI,contradictory,2771.png,2771.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6592,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2781.png,2781.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2479,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2782.png,2782.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3698,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2784.png,2784.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5054,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2787.png,2787.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,6309,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2794.png,2794.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1825,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,28.png,28.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2117,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2801.png,2801.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5817,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2807.png,2807.png,The brain appears normal with no signs of tumors.,0.0,0.0,2547,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2810.png,2810.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2675,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2816.png,2816.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3396,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2825.png,2825.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1523,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2827.png,2827.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1577,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2835.png,2835.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,789,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,284.png,284.png,The brain appears normal with no signs of tumors.,0.0,0.0,980,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2846.png,2846.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2058,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2866.png,2866.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2265,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2871.png,2871.png,The brain appears normal with no signs of tumors.,0.0,0.0,10413,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2875.png,2875.png,The brain appears normal with no signs of tumors.,0.0,0.0,1614,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2877.png,2877.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4729,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2878.png,2878.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,7461,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2882.png,2882.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,11020,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2883.png,2883.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1222,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2884.png,2884.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1638,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2885.png,2885.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1112,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2886.png,2886.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2992,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2891.png,2891.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3051,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2895.png,2895.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1168,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2897.png,2897.png,No visible abnormalities detected in the brain scan.,0.0,0.0,4275,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2898.png,2898.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3320,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2910.png,2910.png,The brain appears normal with no signs of tumors.,0.0,0.0,3972,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2912.png,2912.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2695,0,0,512,512,20273921,30
+BTMRI,BTMRI,contradictory,2916.png,2916.png,The brain appears normal with no signs of tumors.,0.0,0.0,1605,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2920.png,2920.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,9257,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2924.png,2924.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2814,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2927.png,2927.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2084,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2933.png,2933.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2080,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2940.png,2940.png,No visible abnormalities detected in the brain scan.,0.0,0.0,15771,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2941.png,2941.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,13371,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2943.png,2943.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4203,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2947.png,2947.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3592,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2951.png,2951.png,No visible abnormalities detected in the brain scan.,0.0,0.0,9121,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2955.png,2955.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2564,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2957.png,2957.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5387,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2958.png,2958.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6010,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2959.png,2959.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5845,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,296.png,296.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3633,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2961.png,2961.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3163,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2968.png,2968.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4251,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2969.png,2969.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5243,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2977.png,2977.png,The brain appears normal with no signs of tumors.,0.0,0.0,1862,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2978.png,2978.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2759,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2979.png,2979.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3185,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2980.png,2980.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3163,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2981.png,2981.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2486,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2982.png,2982.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1194,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2984.png,2984.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,6041,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2990.png,2990.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,11110,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,2991.png,2991.png,The brain appears normal with no signs of tumors.,0.0,0.0,12492,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,3001.png,3001.png,No visible abnormalities detected in the brain scan.,0.0,0.0,8209,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,3008.png,3008.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,4220,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,3015.png,3015.png,The brain appears normal with no signs of tumors.,0.0,0.0,6083,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,3016.png,3016.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6973,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,3018.png,3018.png,No visible abnormalities detected in the brain scan.,0.0,0.0,8686,0,0,512,512,20274921,30
+BTMRI,BTMRI,contradictory,3021.png,3021.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2475,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3031.png,3031.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,16899,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3039.png,3039.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,308,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,304.png,304.png,The brain appears normal with no signs of tumors.,0.0,0.0,9124,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3045.png,3045.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,7876,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3046.png,3046.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4376,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3047.png,3047.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,801,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3051.png,3051.png,No visible abnormalities detected in the brain scan.,0.0,0.0,9404,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3056.png,3056.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,4052,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,3063.png,3063.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1690,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,311.png,311.png,No visible abnormalities detected in the brain scan.,0.0,0.0,6108,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,32.png,32.png,The brain appears normal with no signs of tumors.,0.0,0.0,2885,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,321.png,321.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1920,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,323.png,323.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2274,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,324.png,324.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2100,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,332.png,332.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2871,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,333.png,333.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1137,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,350.png,350.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2000,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,351.png,351.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2172,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,354.png,354.png,The brain appears normal with no signs of tumors.,0.0,0.0,3992,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,404.png,404.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5102,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,41.png,41.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2422,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,415.png,415.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1505,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,429.png,429.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4410,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,442.png,442.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5744,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,443.png,443.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,9450,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,445.png,445.png,No visible abnormalities detected in the brain scan.,0.0,0.0,8790,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,452.png,452.png,The brain appears normal with no signs of tumors.,0.0,0.0,2700,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,457.png,457.png,The brain appears normal with no signs of tumors.,0.8374422689130293,0.8827994894490256,8936,6437,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,472.png,472.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2185,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,473.png,473.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1884,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,475.png,475.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1811,0,0,512,512,20275921,30
+BTMRI,BTMRI,contradictory,482.png,482.png,The brain appears normal with no signs of tumors.,0.0,0.0,4162,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,483.png,483.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3635,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,484.png,484.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1039,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,486.png,486.png,No evidence of abnormal growth or lesions in brain tissue.,0.7449263828093912,0.802975072825057,3138,1888,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,494.png,494.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1394,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,500.png,500.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3050,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,506.png,506.png,The brain appears normal with no signs of tumors.,0.0,0.0,5955,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,507.png,507.png,No visible abnormalities detected in the brain scan.,0.0,0.0,7447,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,518.png,518.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1000,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,519.png,519.png,The brain appears normal with no signs of tumors.,0.0,0.0,728,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,543.png,543.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5591,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,55.png,55.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1294,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,550.png,550.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,764,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,551.png,551.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2961,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,558.png,558.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1753,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,56.png,56.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1044,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,561.png,561.png,No visible abnormalities detected in the brain scan.,0.0,0.0,10454,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,562.png,562.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,7906,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,563.png,563.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5543,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,579.png,579.png,No visible abnormalities detected in the brain scan.,0.0,0.0,480,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,581.png,581.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5019,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,589.png,589.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3142,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,590.png,590.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3891,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,592.png,592.png,The brain appears normal with no signs of tumors.,0.0,0.0,2853,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,593.png,593.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4103,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,601.png,601.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5266,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,604.png,604.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3429,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,614.png,614.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3956,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,616.png,616.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3285,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,621.png,621.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,5448,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,623.png,623.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,7168,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,630.png,630.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5911,0,0,512,512,20276921,30
+BTMRI,BTMRI,contradictory,633.png,633.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2283,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,66.png,66.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3852,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,67.png,67.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2326,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,670.png,670.png,Imaging reveals normal brain structure without any lesions.,0.6182965299684543,0.7049754005056666,4599,2058,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,675.png,675.png,No visible abnormalities detected in the brain scan.,0.0,0.0,3130,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,681.png,681.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,9987,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,687.png,687.png,The brain appears normal with no signs of tumors.,0.0,0.0,2198,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,694.png,694.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3462,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,695.png,695.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1990,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,7.png,7.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2360,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,70.png,70.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1404,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,712.png,712.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,2671,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,713.png,713.png,The brain appears normal with no signs of tumors.,0.0,0.0,2935,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,714.png,714.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2701,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,723.png,723.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1990,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,727.png,727.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4159,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,729.png,729.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2684,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,761.png,761.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,1505,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,762.png,762.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1874,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,764.png,764.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,3682,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,769.png,769.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,4873,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,776.png,776.png,The brain appears normal with no signs of tumors.,0.0,0.0,7223,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,780.png,780.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,812,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,781.png,781.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,5146,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,782.png,782.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,6608,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,794.png,794.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,13184,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,828.png,828.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1161,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,837.png,837.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1701,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,847.png,847.png,The brain appears normal with no signs of tumors.,0.0,0.0,3163,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,856.png,856.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,6096,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,86.png,86.png,No visible abnormalities detected in the brain scan.,0.0,0.0,5454,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,865.png,865.png,The brain appears normal with no signs of tumors.,0.0,0.0,6588,0,0,512,512,20277921,30
+BTMRI,BTMRI,contradictory,867.png,867.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,13907,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,868.png,868.png,No visible abnormalities detected in the brain scan.,0.0,0.0,17868,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,900.png,900.png,No visible abnormalities detected in the brain scan.,0.0,0.0,11541,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,915.png,915.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,8397,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,921.png,921.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,825,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,922.png,922.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3409,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,929.png,929.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1654,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,93.png,93.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2541,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,933.png,933.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,3763,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,935.png,935.png,Imaging reveals normal brain structure without any lesions.,0.5042471042471043,0.5922735625524157,3874,1306,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,939.png,939.png,The brain appears normal with no signs of tumors.,0.0,0.0,1844,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,942.png,942.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2193,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,943.png,943.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,1596,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,944.png,944.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1263,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,945.png,945.png,The brain appears normal with no signs of tumors.,0.0,0.0,941,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,954.png,954.png,The brain appears normal with no signs of tumors.,0.0,0.0,660,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,956.png,956.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,492,0,0,256,256,20278921,30
+BTMRI,BTMRI,contradictory,958.png,958.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,1793,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,960.png,960.png,Healthy brain tissue with no suspicious findings.,0.0,0.0,2069,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,963.png,963.png,The brain appears normal with no signs of tumors.,0.0,0.0,1533,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,982.png,982.png,Imaging reveals normal brain structure without any lesions.,0.0,0.0,3601,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,99.png,99.png,No evidence of abnormal growth or lesions in brain tissue.,0.0,0.0,2400,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,992.png,992.png,No visible abnormalities detected in the brain scan.,0.0,0.0,1238,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,994.png,994.png,No visible abnormalities detected in the brain scan.,0.0,0.0,2585,0,0,512,512,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0000.png,Te-noTr_0000.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0001.png,Te-noTr_0001.png,Abnormal glioma growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,260,236,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0002.png,Te-noTr_0002.png,Abnormal glioma growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,258,314,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0003.png,Te-noTr_0003.png,Detected meningioma lesion located at the cerebellar area.,1.0,1.0,0,0,1,259,225,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0004.png,Te-noTr_0004.png,MRI reveals a glioma tumor located in the frontal region.,1.0,1.0,0,0,1,262,224,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0005.png,Te-noTr_0005.png,A pituitary tumor is present in the central region of the brain.,1.0,1.0,0,0,1,260,314,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0006.png,Te-noTr_0006.png,MRI reveals a glioma tumor located in the frontal region.,1.0,1.0,0,0,1,253,278,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0007.png,Te-noTr_0007.png,The occipital brain region contains a detected pituitary tumor.,0.0,0.0,0,346,1,236,236,20278921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0008.png,Te-noTr_0008.png,A glioma tumor is present in the brainstem region of the brain.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,contradictory,Te-noTr_0009.png,Te-noTr_0009.png,The frontal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0010.png,Te-no_0010.png,The temporal brain region contains a detected glioma tumor.,0.0,0.0,0,270,1,249,205,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0011.png,Te-no_0011.png,The frontal brain region contains a detected glioma tumor.,0.0,0.0,0,8,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0012.png,Te-no_0012.png,MRI reveals a glioma tumor located in the temporal region.,0.0,0.0,0,2,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0013.png,Te-no_0013.png,Abnormal glioma growth observed in the parietal part of the brain.,0.0,0.0,0,19,1,270,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0014.png,Te-no_0014.png,The cerebellar brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,261,235,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0015.png,Te-no_0015.png,Abnormal meningioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0016.png,Te-no_0016.png,Detected glioma lesion located at the occipital area.,0.0,0.0,0,13,1,218,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0017.png,Te-no_0017.png,Abnormal meningioma growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,236,212,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0018.png,Te-no_0018.png,A pituitary tumor is present in the brainstem region of the brain.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0019.png,Te-no_0019.png,Abnormal pituitary growth observed in the central part of the brain.,1.0,1.0,0,0,1,262,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0020.png,Te-no_0020.png,Detected meningioma lesion located at the brainstem area.,0.0,0.0,0,931,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0021.png,Te-no_0021.png,The parietal brain region contains a detected pituitary tumor.,0.0,0.0,0,6,1,231,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0022.png,Te-no_0022.png,MRI reveals a meningioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,290,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0023.png,Te-no_0023.png,A glioma tumor is present in the brainstem region of the brain.,0.0,0.0,0,550,1,227,235,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0024.png,Te-no_0024.png,Detected glioma lesion located at the parietal area.,0.0,0.0,0,252,1,234,209,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0025.png,Te-no_0025.png,MRI reveals a pituitary tumor located in the parietal region.,1.0,1.0,0,0,1,217,208,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0026.png,Te-no_0026.png,A pituitary tumor is present in the central region of the brain.,0.0,0.0,0,10,1,228,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0027.png,Te-no_0027.png,The occipital brain region contains a detected meningioma tumor.,0.0,0.0,0,173,1,295,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0028.png,Te-no_0028.png,Detected glioma lesion located at the central area.,1.0,1.0,0,0,1,234,234,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0029.png,Te-no_0029.png,The central brain region contains a detected pituitary tumor.,0.0,0.0,0,70,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0030.png,Te-no_0030.png,The occipital brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,257,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0031.png,Te-no_0031.png,MRI reveals a glioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,260,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0032.png,Te-no_0032.png,A pituitary tumor is present in the temporal region of the brain.,1.0,1.0,0,0,1,224,234,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0033.png,Te-no_0033.png,Detected glioma lesion located at the central area.,0.0,0.0,0,1409,1,213,227,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0034.png,Te-no_0034.png,MRI reveals a glioma tumor located in the brainstem region.,0.0,0.0,0,282,1,249,201,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0035.png,Te-no_0035.png,A glioma tumor is present in the occipital region of the brain.,0.0,0.0,0,112,1,263,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0036.png,Te-no_0036.png,Abnormal pituitary growth observed in the central part of the brain.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0037.png,Te-no_0037.png,The frontal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0038.png,Te-no_0038.png,A meningioma tumor is present in the temporal region of the brain.,0.0,0.0,0,237,1,236,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0039.png,Te-no_0039.png,Detected meningioma lesion located at the parietal area.,1.0,1.0,0,0,1,300,236,20279921,30
+BTMRI,BTMRI,contradictory,Te-no_0040.png,Te-no_0040.png,A meningioma tumor is present in the central region of the brain.,0.0,0.0,0,409,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0041.png,Te-no_0041.png,MRI reveals a glioma tumor located in the temporal region.,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0042.png,Te-no_0042.png,Abnormal glioma growth observed in the central part of the brain.,1.0,1.0,0,0,1,225,208,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0043.png,Te-no_0043.png,The temporal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,214,205,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0044.png,Te-no_0044.png,Detected meningioma lesion located at the parietal area.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0045.png,Te-no_0045.png,A pituitary tumor is present in the brainstem region of the brain.,0.0,0.0,0,7,1,251,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0046.png,Te-no_0046.png,A meningioma tumor is present in the occipital region of the brain.,0.0,0.0,0,19,1,228,235,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0047.png,Te-no_0047.png,MRI reveals a meningioma tumor located in the frontal region.,0.0,0.0,0,55,1,218,234,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0048.png,Te-no_0048.png,A pituitary tumor is present in the frontal region of the brain.,0.0,0.0,0,3,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0049.png,Te-no_0049.png,MRI reveals a meningioma tumor located in the cerebellar region.,0.0,0.0,0,171,1,280,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0050.png,Te-no_0050.png,Abnormal glioma growth observed in the frontal part of the brain.,0.0,0.0,0,164,1,251,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0051.png,Te-no_0051.png,Abnormal meningioma growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,309,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0052.png,Te-no_0052.png,The parietal brain region contains a detected meningioma tumor.,0.0,0.0,0,267,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0053.png,Te-no_0053.png,MRI reveals a glioma tumor located in the cerebellar region.,0.0,0.0,0,166,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0054.png,Te-no_0054.png,Detected glioma lesion located at the central area.,0.0,0.0,0,120,1,251,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0055.png,Te-no_0055.png,The brainstem brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0056.png,Te-no_0056.png,A pituitary tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0057.png,Te-no_0057.png,Abnormal pituitary growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,248,200,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0058.png,Te-no_0058.png,The frontal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0059.png,Te-no_0059.png,A meningioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,225,207,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0060.png,Te-no_0060.png,The cerebellar brain region contains a detected pituitary tumor.,0.0,0.0,0,6,1,229,235,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0061.png,Te-no_0061.png,Detected meningioma lesion located at the occipital area.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0062.png,Te-no_0062.png,The central brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,262,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0063.png,Te-no_0063.png,Abnormal meningioma growth observed in the central part of the brain.,1.0,1.0,0,0,1,243,200,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0064.png,Te-no_0064.png,Abnormal meningioma growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0065.png,Te-no_0065.png,The central brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,257,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0066.png,Te-no_0066.png,A meningioma tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0067.png,Te-no_0067.png,The parietal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,260,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0068.png,Te-no_0068.png,A pituitary tumor is present in the brainstem region of the brain.,0.0,0.0,0,5,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0069.png,Te-no_0069.png,MRI reveals a pituitary tumor located in the brainstem region.,0.0,0.0,0,44,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0070.png,Te-no_0070.png,The frontal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0071.png,Te-no_0071.png,Detected pituitary lesion located at the parietal area.,0.0,0.0,0,2,1,233,235,20280921,30
+BTMRI,BTMRI,contradictory,Te-no_0072.png,Te-no_0072.png,The cerebellar brain region contains a detected meningioma tumor.,0.0,0.0,0,55,1,231,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0073.png,Te-no_0073.png,A glioma tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,262,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0074.png,Te-no_0074.png,The parietal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,236,211,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0075.png,Te-no_0075.png,Detected glioma lesion located at the brainstem area.,0.0,0.0,0,13,1,290,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0076.png,Te-no_0076.png,Abnormal glioma growth observed in the parietal part of the brain.,0.0,0.0,0,387,1,229,235,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0077.png,Te-no_0077.png,MRI reveals a pituitary tumor located in the parietal region.,0.0,0.0,0,51,1,218,234,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0078.png,Te-no_0078.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,226,233,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0079.png,Te-no_0079.png,Detected meningioma lesion located at the brainstem area.,1.0,1.0,0,0,1,234,210,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0080.png,Te-no_0080.png,A glioma tumor is present in the parietal region of the brain.,0.0,0.0,0,182,1,275,220,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0081.png,Te-no_0081.png,Abnormal glioma growth observed in the parietal part of the brain.,0.0,0.0,0,117,1,263,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0082.png,Te-no_0082.png,Abnormal pituitary growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,224,234,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0083.png,Te-no_0083.png,The parietal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0084.png,Te-no_0084.png,The parietal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,260,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0085.png,Te-no_0085.png,The central brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0086.png,Te-no_0086.png,MRI reveals a glioma tumor located in the central region.,0.0,0.0,0,138,1,295,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0087.png,Te-no_0087.png,Abnormal glioma growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0088.png,Te-no_0088.png,The cerebellar brain region contains a detected pituitary tumor.,0.0,0.0,0,351,1,236,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0089.png,Te-no_0089.png,A glioma tumor is present in the parietal region of the brain.,0.0,0.0,0,47,1,234,218,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0090.png,Te-no_0090.png,Abnormal pituitary growth observed in the central part of the brain.,0.0,0.0,0,366,1,268,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0091.png,Te-no_0091.png,A glioma tumor is present in the parietal region of the brain.,1.0,1.0,0,0,1,280,212,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0092.png,Te-no_0092.png,A meningioma tumor is present in the brainstem region of the brain.,0.0,0.0,0,1123,1,300,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0093.png,Te-no_0093.png,Abnormal glioma growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0094.png,Te-no_0094.png,A meningioma tumor is present in the temporal region of the brain.,1.0,1.0,0,0,1,315,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0095.png,Te-no_0095.png,Detected pituitary lesion located at the occipital area.,1.0,1.0,0,0,1,252,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0096.png,Te-no_0096.png,MRI reveals a pituitary tumor located in the cerebellar region.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0097.png,Te-no_0097.png,MRI reveals a meningioma tumor located in the parietal region.,0.0,0.0,0,65,1,228,228,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0098.png,Te-no_0098.png,Abnormal pituitary growth observed in the central part of the brain.,0.0,0.0,0,1433,1,236,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0099.png,Te-no_0099.png,A glioma tumor is present in the temporal region of the brain.,0.0,0.0,0,1370,1,208,233,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0100.png,Te-no_0100.png,The parietal brain region contains a detected pituitary tumor.,0.0,0.0,0,39,1,273,236,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0101.png,Te-no_0101.png,A pituitary tumor is present in the frontal region of the brain.,0.0,0.0,0,15,1,351,321,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0102.png,Te-no_0102.png,The occipital brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,257,221,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0103.png,Te-no_0103.png,A meningioma tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,252,222,20281921,30
+BTMRI,BTMRI,contradictory,Te-no_0104.png,Te-no_0104.png,The frontal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,251,236,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0105.png,Te-no_0105.png,MRI reveals a pituitary tumor located in the cerebellar region.,1.0,1.0,0,0,1,194,259,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0106.png,Te-no_0106.png,Detected glioma lesion located at the brainstem area.,1.0,1.0,0,0,1,530,380,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0107.png,Te-no_0107.png,Detected pituitary lesion located at the temporal area.,0.0,0.0,0,56,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0108.png,Te-no_0108.png,MRI reveals a glioma tumor located in the frontal region.,1.0,1.0,0,0,1,192,192,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0109.png,Te-no_0109.png,Abnormal pituitary growth observed in the frontal part of the brain.,0.0,0.0,0,31,1,251,201,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0110.png,Te-no_0110.png,The cerebellar brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,252,200,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0111.png,Te-no_0111.png,Detected pituitary lesion located at the occipital area.,1.0,1.0,0,0,1,168,300,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0112.png,Te-no_0112.png,A pituitary tumor is present in the occipital region of the brain.,0.0,0.0,0,19,1,183,275,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0113.png,Te-no_0113.png,The temporal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,259,194,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0114.png,Te-no_0114.png,A pituitary tumor is present in the parietal region of the brain.,0.0,0.0,0,125,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0115.png,Te-no_0115.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0116.png,Te-no_0116.png,Abnormal meningioma growth observed in the cerebellar part of the brain.,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0117.png,Te-no_0117.png,Abnormal meningioma growth observed in the parietal part of the brain.,0.0,0.0,0,91,1,231,218,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0118.png,Te-no_0118.png,Abnormal glioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0119.png,Te-no_0119.png,A pituitary tumor is present in the brainstem region of the brain.,0.0,0.0,0,145,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0120.png,Te-no_0120.png,A pituitary tumor is present in the central region of the brain.,0.0,0.0,0,297,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0121.png,Te-no_0121.png,The frontal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0122.png,Te-no_0122.png,MRI reveals a pituitary tumor located in the occipital region.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0123.png,Te-no_0123.png,Detected meningioma lesion located at the occipital area.,0.0,0.0,0,3197,1,442,441,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0124.png,Te-no_0124.png,The occipital brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0125.png,Te-no_0125.png,The parietal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,222,227,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0126.png,Te-no_0126.png,Abnormal glioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0127.png,Te-no_0127.png,The parietal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,262,227,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0128.png,Te-no_0128.png,Abnormal meningioma growth observed in the cerebellar part of the brain.,0.0,0.0,0,1353,1,326,276,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0129.png,Te-no_0129.png,MRI reveals a pituitary tumor located in the cerebellar region.,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0130.png,Te-no_0130.png,A pituitary tumor is present in the brainstem region of the brain.,0.0,0.0,0,130,1,225,225,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0131.png,Te-no_0131.png,Abnormal glioma growth observed in the cerebellar part of the brain.,0.0,0.0,0,18,1,217,232,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0132.png,Te-no_0132.png,Detected meningioma lesion located at the brainstem area.,1.0,1.0,0,0,1,630,630,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0133.png,Te-no_0133.png,Detected pituitary lesion located at the central area.,1.0,1.0,0,0,1,361,642,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0134.png,Te-no_0134.png,Detected pituitary lesion located at the temporal area.,0.0,0.0,0,199,1,221,228,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0135.png,Te-no_0135.png,Detected pituitary lesion located at the parietal area.,1.0,1.0,0,0,1,244,206,20282921,30
+BTMRI,BTMRI,contradictory,Te-no_0136.png,Te-no_0136.png,Abnormal pituitary growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,442,442,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0137.png,Te-no_0137.png,MRI reveals a glioma tumor located in the occipital region.,1.0,1.0,0,0,1,340,339,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0138.png,Te-no_0138.png,Detected glioma lesion located at the occipital area.,1.0,1.0,0,0,1,454,442,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0139.png,Te-no_0139.png,MRI reveals a pituitary tumor located in the occipital region.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0140.png,Te-no_0140.png,Abnormal pituitary growth observed in the occipital part of the brain.,0.0,0.0,0,700,1,449,359,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0141.png,Te-no_0141.png,The occipital brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0142.png,Te-no_0142.png,MRI reveals a pituitary tumor located in the temporal region.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0143.png,Te-no_0143.png,Abnormal pituitary growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0144.png,Te-no_0144.png,A meningioma tumor is present in the central region of the brain.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0145.png,Te-no_0145.png,A meningioma tumor is present in the brainstem region of the brain.,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0146.png,Te-no_0146.png,A glioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0147.png,Te-no_0147.png,MRI reveals a meningioma tumor located in the cerebellar region.,0.0,0.0,0,92,1,222,227,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0148.png,Te-no_0148.png,MRI reveals a glioma tumor located in the brainstem region.,0.0,0.0,0,1,1,201,173,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0149.png,Te-no_0149.png,The cerebellar brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0150.png,Te-no_0150.png,Detected pituitary lesion located at the central area.,1.0,1.0,0,0,1,282,230,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0151.png,Te-no_0151.png,MRI reveals a pituitary tumor located in the cerebellar region.,0.0,0.0,0,114,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0152.png,Te-no_0152.png,A meningioma tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0153.png,Te-no_0153.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0154.png,Te-no_0154.png,Abnormal pituitary growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,442,441,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0155.png,Te-no_0155.png,Abnormal meningioma growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,680,680,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0156.png,Te-no_0156.png,Abnormal glioma growth observed in the cerebellar part of the brain.,1.0,1.0,0,0,1,444,468,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0157.png,Te-no_0157.png,A pituitary tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0158.png,Te-no_0158.png,A meningioma tumor is present in the temporal region of the brain.,0.0,0.0,0,113,1,221,228,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0159.png,Te-no_0159.png,The parietal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0160.png,Te-no_0160.png,Detected meningioma lesion located at the central area.,0.0,0.0,0,18,1,251,201,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0161.png,Te-no_0161.png,MRI reveals a glioma tumor located in the brainstem region.,0.0,0.0,0,115,1,201,173,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0162.png,Te-no_0162.png,A glioma tumor is present in the brainstem region of the brain.,0.0,0.0,0,47,1,198,150,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0163.png,Te-no_0163.png,A pituitary tumor is present in the central region of the brain.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0164.png,Te-no_0164.png,A glioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0165.png,Te-no_0165.png,Detected meningioma lesion located at the central area.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0166.png,Te-no_0166.png,MRI reveals a glioma tumor located in the central region.,1.0,1.0,0,0,1,262,227,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0167.png,Te-no_0167.png,MRI reveals a glioma tumor located in the brainstem region.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,contradictory,Te-no_0168.png,Te-no_0168.png,Detected glioma lesion located at the parietal area.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0169.png,Te-no_0169.png,The brainstem brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0170.png,Te-no_0170.png,A meningioma tumor is present in the central region of the brain.,0.0,0.0,0,126,1,361,642,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0171.png,Te-no_0171.png,Abnormal glioma growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0172.png,Te-no_0172.png,Detected meningioma lesion located at the central area.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0173.png,Te-no_0173.png,A glioma tumor is present in the central region of the brain.,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0174.png,Te-no_0174.png,Detected meningioma lesion located at the parietal area.,1.0,1.0,0,0,1,400,393,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0175.png,Te-no_0175.png,MRI reveals a pituitary tumor located in the central region.,1.0,1.0,0,0,1,454,442,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0176.png,Te-no_0176.png,A pituitary tumor is present in the central region of the brain.,1.0,1.0,0,0,1,262,227,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0177.png,Te-no_0177.png,Detected meningioma lesion located at the frontal area.,0.0,0.0,0,1496,1,326,276,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0178.png,Te-no_0178.png,A pituitary tumor is present in the brainstem region of the brain.,1.0,1.0,0,0,1,192,192,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0179.png,Te-no_0179.png,MRI reveals a pituitary tumor located in the frontal region.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0180.png,Te-no_0180.png,Abnormal pituitary growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0181.png,Te-no_0181.png,MRI reveals a meningioma tumor located in the temporal region.,1.0,1.0,0,0,1,280,420,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0182.png,Te-no_0182.png,Abnormal pituitary growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0183.png,Te-no_0183.png,Abnormal pituitary growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,168,300,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0184.png,Te-no_0184.png,Abnormal pituitary growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,183,275,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0185.png,Te-no_0185.png,Detected glioma lesion located at the occipital area.,1.0,1.0,0,0,1,221,228,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0186.png,Te-no_0186.png,MRI reveals a meningioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,259,194,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0187.png,Te-no_0187.png,Abnormal glioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,243,207,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0188.png,Te-no_0188.png,Abnormal glioma growth observed in the temporal part of the brain.,0.0,0.0,0,175,1,214,235,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0189.png,Te-no_0189.png,Detected meningioma lesion located at the temporal area.,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0190.png,Te-no_0190.png,The temporal brain region contains a detected meningioma tumor.,0.0,0.0,0,379,1,234,215,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0191.png,Te-no_0191.png,A glioma tumor is present in the frontal region of the brain.,0.0,0.0,0,770,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0192.png,Te-no_0192.png,A meningioma tumor is present in the parietal region of the brain.,0.0,0.0,0,612,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0193.png,Te-no_0193.png,The cerebellar brain region contains a detected pituitary tumor.,0.0,0.0,0,4,1,213,236,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0194.png,Te-no_0194.png,Abnormal pituitary growth observed in the frontal part of the brain.,0.0,0.0,0,267,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0195.png,Te-no_0195.png,The brainstem brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0196.png,Te-no_0196.png,MRI reveals a glioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0197.png,Te-no_0197.png,Abnormal pituitary growth observed in the cerebellar part of the brain.,0.0,0.0,0,217,1,630,630,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0198.png,Te-no_0198.png,Detected pituitary lesion located at the parietal area.,1.0,1.0,0,0,1,530,380,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0199.png,Te-no_0199.png,The frontal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,contradictory,Te-no_0200.png,Te-no_0200.png,A glioma tumor is present in the parietal region of the brain.,0.0,0.0,0,519,1,251,201,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0201.png,Te-no_0201.png,Detected pituitary lesion located at the occipital area.,1.0,1.0,0,0,1,168,300,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0202.png,Te-no_0202.png,A glioma tumor is present in the parietal region of the brain.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0203.png,Te-no_0203.png,A glioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0204.png,Te-no_0204.png,MRI reveals a meningioma tumor located in the brainstem region.,0.0,0.0,0,46,1,214,235,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0205.png,Te-no_0205.png,The parietal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0206.png,Te-no_0206.png,A meningioma tumor is present in the brainstem region of the brain.,0.0,0.0,0,513,1,251,201,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0207.png,Te-no_0207.png,Abnormal pituitary growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0208.png,Te-no_0208.png,MRI reveals a glioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,252,200,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0209.png,Te-no_0209.png,MRI reveals a glioma tumor located in the temporal region.,0.0,0.0,0,303,1,198,150,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0210.png,Te-no_0210.png,Abnormal pituitary growth observed in the central part of the brain.,0.0,0.0,0,312,1,225,225,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0211.png,Te-no_0211.png,A glioma tumor is present in the parietal region of the brain.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0212.png,Te-no_0212.png,Detected meningioma lesion located at the cerebellar area.,1.0,1.0,0,0,1,417,428,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0213.png,Te-no_0213.png,A glioma tumor is present in the brainstem region of the brain.,0.0,0.0,0,124,1,225,225,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0214.png,Te-no_0214.png,Detected meningioma lesion located at the temporal area.,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0215.png,Te-no_0215.png,Detected meningioma lesion located at the occipital area.,0.0,0.0,0,130,1,251,201,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0216.png,Te-no_0216.png,Abnormal glioma growth observed in the occipital part of the brain.,0.0,0.0,0,2178,1,326,276,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0217.png,Te-no_0217.png,A meningioma tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0218.png,Te-no_0218.png,Abnormal meningioma growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0219.png,Te-no_0219.png,The frontal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0220.png,Te-no_0220.png,MRI reveals a pituitary tumor located in the central region.,0.0,0.0,0,2090,1,361,642,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0221.png,Te-no_0221.png,The temporal brain region contains a detected glioma tumor.,0.0,0.0,0,258,1,280,420,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0222.png,Te-no_0222.png,The central brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,244,206,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0223.png,Te-no_0223.png,A meningioma tumor is present in the central region of the brain.,1.0,1.0,0,0,1,442,442,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0224.png,Te-no_0224.png,Detected meningioma lesion located at the brainstem area.,1.0,1.0,0,0,1,512,512,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0225.png,Te-no_0225.png,The cerebellar brain region contains a detected pituitary tumor.,0.0,0.0,0,1377,1,680,680,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0226.png,Te-no_0226.png,Detected meningioma lesion located at the temporal area.,0.0,0.0,0,296,1,444,468,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0227.png,Te-no_0227.png,Abnormal meningioma growth observed in the brainstem part of the brain.,0.0,0.0,0,644,1,449,359,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0228.png,Te-no_0228.png,A glioma tumor is present in the cerebellar region of the brain.,0.0,0.0,0,815,1,393,350,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0229.png,Te-no_0229.png,Detected meningioma lesion located at the parietal area.,1.0,1.0,0,0,1,248,208,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0230.png,Te-no_0230.png,A glioma tumor is present in the parietal region of the brain.,0.0,0.0,0,56,1,250,201,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0231.png,Te-no_0231.png,Abnormal meningioma growth observed in the central part of the brain.,0.0,0.0,0,29,1,257,196,20285921,30
+BTMRI,BTMRI,contradictory,Te-no_0232.png,Te-no_0232.png,Detected glioma lesion located at the occipital area.,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0233.png,Te-no_0233.png,A meningioma tumor is present in the central region of the brain.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0234.png,Te-no_0234.png,MRI reveals a meningioma tumor located in the temporal region.,0.0,0.0,0,849,1,361,642,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0235.png,Te-no_0235.png,The cerebellar brain region contains a detected pituitary tumor.,0.0,0.0,0,76,1,280,420,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0236.png,Te-no_0236.png,The central brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,244,206,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0237.png,Te-no_0237.png,The central brain region contains a detected glioma tumor.,0.0,0.0,0,2413,1,282,230,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0238.png,Te-no_0238.png,MRI reveals a meningioma tumor located in the brainstem region.,0.0,0.0,0,105,1,262,227,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0239.png,Te-no_0239.png,MRI reveals a glioma tumor located in the brainstem region.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0240.png,Te-no_0240.png,Abnormal pituitary growth observed in the central part of the brain.,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0241.png,Te-no_0241.png,Abnormal meningioma growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,417,428,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0242.png,Te-no_0242.png,Detected pituitary lesion located at the temporal area.,0.0,0.0,0,446,1,361,642,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0243.png,Te-no_0243.png,Abnormal pituitary growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0244.png,Te-no_0244.png,MRI reveals a meningioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0245.png,Te-no_0245.png,Abnormal pituitary growth observed in the cerebellar part of the brain.,1.0,1.0,0,0,1,442,442,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0246.png,Te-no_0246.png,MRI reveals a pituitary tumor located in the temporal region.,0.0,0.0,0,701,1,400,393,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0247.png,Te-no_0247.png,Abnormal pituitary growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,454,442,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0248.png,Te-no_0248.png,Abnormal meningioma growth observed in the frontal part of the brain.,0.0,0.0,0,100,1,449,359,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0249.png,Te-no_0249.png,Abnormal pituitary growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,221,228,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0250.png,Te-no_0250.png,Abnormal meningioma growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,252,200,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0251.png,Te-no_0251.png,A meningioma tumor is present in the cerebellar region of the brain.,1.0,1.0,0,0,1,234,215,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0252.png,Te-no_0252.png,Abnormal pituitary growth observed in the brainstem part of the brain.,0.0,0.0,0,3,1,198,150,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0253.png,Te-no_0253.png,Abnormal glioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0254.png,Te-no_0254.png,MRI reveals a glioma tumor located in the parietal region.,0.0,0.0,0,14,1,192,192,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0255.png,Te-no_0255.png,The brainstem brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0256.png,Te-no_0256.png,A pituitary tumor is present in the central region of the brain.,1.0,1.0,0,0,1,630,630,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0257.png,Te-no_0257.png,Abnormal glioma growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,231,218,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0258.png,Te-no_0258.png,Abnormal meningioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0259.png,Te-no_0259.png,The parietal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0260.png,Te-no_0260.png,Abnormal meningioma growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,444,468,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0261.png,Te-no_0261.png,MRI reveals a meningioma tumor located in the cerebellar region.,0.0,0.0,0,222,1,201,173,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0262.png,Te-no_0262.png,Abnormal glioma growth observed in the central part of the brain.,0.0,0.0,0,2039,1,326,276,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0263.png,Te-no_0263.png,Abnormal glioma growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,contradictory,Te-no_0264.png,Te-no_0264.png,Abnormal meningioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0265.png,Te-no_0265.png,The occipital brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0266.png,Te-no_0266.png,Detected pituitary lesion located at the frontal area.,1.0,1.0,0,0,1,442,400,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0267.png,Te-no_0267.png,Detected pituitary lesion located at the central area.,1.0,1.0,0,0,1,512,512,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0268.png,Te-no_0268.png,A glioma tumor is present in the temporal region of the brain.,1.0,1.0,0,0,1,454,442,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0269.png,Te-no_0269.png,A meningioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,630,630,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0270.png,Te-no_0270.png,A meningioma tumor is present in the temporal region of the brain.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0271.png,Te-no_0271.png,MRI reveals a glioma tumor located in the central region.,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0272.png,Te-no_0272.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0273.png,Te-no_0273.png,The temporal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0274.png,Te-no_0274.png,The occipital brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0275.png,Te-no_0275.png,A glioma tumor is present in the brainstem region of the brain.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0276.png,Te-no_0276.png,A glioma tumor is present in the cerebellar region of the brain.,1.0,1.0,0,0,1,417,428,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0277.png,Te-no_0277.png,Detected pituitary lesion located at the frontal area.,1.0,1.0,0,0,1,201,173,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0278.png,Te-no_0278.png,Detected glioma lesion located at the cerebellar area.,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0279.png,Te-no_0279.png,MRI reveals a pituitary tumor located in the frontal region.,1.0,1.0,0,0,1,234,215,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0280.png,Te-no_0280.png,MRI reveals a glioma tumor located in the temporal region.,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0281.png,Te-no_0281.png,The brainstem brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0282.png,Te-no_0282.png,Detected meningioma lesion located at the brainstem area.,0.0,0.0,0,125,1,225,225,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0283.png,Te-no_0283.png,Detected glioma lesion located at the frontal area.,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0284.png,Te-no_0284.png,The frontal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0285.png,Te-no_0285.png,Detected pituitary lesion located at the parietal area.,1.0,1.0,0,0,1,251,201,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0286.png,Te-no_0286.png,Abnormal glioma growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0287.png,Te-no_0287.png,MRI reveals a pituitary tumor located in the temporal region.,0.0,0.0,0,272,1,326,276,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0288.png,Te-no_0288.png,Detected pituitary lesion located at the parietal area.,1.0,1.0,0,0,1,217,232,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0289.png,Te-no_0289.png,The temporal brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,236,214,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0290.png,Te-no_0290.png,Detected pituitary lesion located at the central area.,1.0,1.0,0,0,1,361,642,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0291.png,Te-no_0291.png,MRI reveals a meningioma tumor located in the cerebellar region.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0292.png,Te-no_0292.png,The central brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,400,393,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0293.png,Te-no_0293.png,Detected glioma lesion located at the parietal area.,0.0,0.0,0,86,1,449,359,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0294.png,Te-no_0294.png,MRI reveals a meningioma tumor located in the frontal region.,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0295.png,Te-no_0295.png,A meningioma tumor is present in the frontal region of the brain.,0.0,0.0,0,64,1,225,225,20287921,30
+BTMRI,BTMRI,contradictory,Te-no_0296.png,Te-no_0296.png,A glioma tumor is present in the brainstem region of the brain.,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0297.png,Te-no_0297.png,Detected glioma lesion located at the central area.,1.0,1.0,0,0,1,540,504,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0298.png,Te-no_0298.png,Abnormal pituitary growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,244,206,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0299.png,Te-no_0299.png,MRI reveals a pituitary tumor located in the brainstem region.,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0300.png,Te-no_0300.png,Abnormal glioma growth observed in the parietal part of the brain.,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0301.png,Te-no_0301.png,MRI reveals a meningioma tumor located in the parietal region.,0.0,0.0,0,69,1,225,225,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0302.png,Te-no_0302.png,The cerebellar brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0303.png,Te-no_0303.png,Abnormal meningioma growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0304.png,Te-no_0304.png,A meningioma tumor is present in the cerebellar region of the brain.,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0305.png,Te-no_0305.png,A glioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0306.png,Te-no_0306.png,The central brain region contains a detected glioma tumor.,0.0,0.0,0,283,1,198,150,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0307.png,Te-no_0307.png,The cerebellar brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0308.png,Te-no_0308.png,MRI reveals a pituitary tumor located in the brainstem region.,0.0,0.0,0,528,1,168,300,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0309.png,Te-no_0309.png,Detected glioma lesion located at the central area.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0310.png,Te-no_0310.png,A glioma tumor is present in the central region of the brain.,1.0,1.0,0,0,1,222,227,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0311.png,Te-no_0311.png,The temporal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,201,173,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0312.png,Te-no_0312.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,183,275,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0313.png,Te-no_0313.png,Detected meningioma lesion located at the temporal area.,0.0,0.0,0,554,1,630,630,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0314.png,Te-no_0314.png,MRI reveals a pituitary tumor located in the temporal region.,0.0,0.0,0,17,1,225,225,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0315.png,Te-no_0315.png,MRI reveals a glioma tumor located in the parietal region.,1.0,1.0,0,0,1,243,207,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0316.png,Te-no_0316.png,Abnormal glioma growth observed in the cerebellar part of the brain.,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0317.png,Te-no_0317.png,The parietal brain region contains a detected meningioma tumor.,0.0,0.0,0,303,1,234,215,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0318.png,Te-no_0318.png,The central brain region contains a detected meningioma tumor.,0.0,0.0,0,292,1,225,225,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0319.png,Te-no_0319.png,Detected pituitary lesion located at the cerebellar area.,0.0,0.0,0,197,1,221,228,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0320.png,Te-no_0320.png,MRI reveals a pituitary tumor located in the occipital region.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0321.png,Te-no_0321.png,Abnormal meningioma growth observed in the cerebellar part of the brain.,1.0,1.0,0,0,1,474,356,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0322.png,Te-no_0322.png,The cerebellar brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,530,380,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0323.png,Te-no_0323.png,The parietal brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,442,400,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0324.png,Te-no_0324.png,A pituitary tumor is present in the temporal region of the brain.,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0325.png,Te-no_0325.png,Detected glioma lesion located at the central area.,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0326.png,Te-no_0326.png,The frontal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0327.png,Te-no_0327.png,A pituitary tumor is present in the temporal region of the brain.,0.0,0.0,0,15,1,231,218,20288921,30
+BTMRI,BTMRI,contradictory,Te-no_0328.png,Te-no_0328.png,Abnormal pituitary growth observed in the parietal part of the brain.,0.0,0.0,0,8,1,242,208,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0329.png,Te-no_0329.png,Abnormal glioma growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,251,201,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0330.png,Te-no_0330.png,MRI reveals a pituitary tumor located in the frontal region.,0.0,0.0,0,525,1,221,228,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0331.png,Te-no_0331.png,The central brain region contains a detected glioma tumor.,0.0,0.0,0,336,1,168,300,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0332.png,Te-no_0332.png,Detected pituitary lesion located at the frontal area.,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0333.png,Te-no_0333.png,Detected meningioma lesion located at the cerebellar area.,1.0,1.0,0,0,1,417,428,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0334.png,Te-no_0334.png,Detected pituitary lesion located at the cerebellar area.,0.0,0.0,0,19,1,183,275,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0335.png,Te-no_0335.png,MRI reveals a pituitary tumor located in the central region.,0.0,0.0,0,229,1,221,228,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0336.png,Te-no_0336.png,The cerebellar brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,243,207,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0337.png,Te-no_0337.png,A glioma tumor is present in the occipital region of the brain.,1.0,1.0,0,0,1,252,200,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0338.png,Te-no_0338.png,The brainstem brain region contains a detected pituitary tumor.,0.0,0.0,0,395,1,234,215,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0339.png,Te-no_0339.png,Abnormal pituitary growth observed in the frontal part of the brain.,0.0,0.0,0,130,1,225,225,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0340.png,Te-no_0340.png,MRI reveals a meningioma tumor located in the occipital region.,1.0,1.0,0,0,1,449,359,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0341.png,Te-no_0341.png,Detected meningioma lesion located at the central area.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0342.png,Te-no_0342.png,Abnormal meningioma growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0343.png,Te-no_0343.png,The brainstem brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,222,227,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0344.png,Te-no_0344.png,Abnormal meningioma growth observed in the frontal part of the brain.,0.0,0.0,0,302,1,238,212,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0345.png,Te-no_0345.png,A meningioma tumor is present in the central region of the brain.,0.0,0.0,0,328,1,250,201,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0346.png,Te-no_0346.png,Abnormal glioma growth observed in the frontal part of the brain.,0.0,0.0,0,13,1,217,232,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0347.png,Te-no_0347.png,A glioma tumor is present in the cerebellar region of the brain.,0.0,0.0,0,96,1,361,642,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0348.png,Te-no_0348.png,Detected meningioma lesion located at the central area.,1.0,1.0,0,0,1,442,442,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0349.png,Te-no_0349.png,Detected glioma lesion located at the temporal area.,0.0,0.0,0,294,1,400,393,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0350.png,Te-no_0350.png,Detected meningioma lesion located at the central area.,0.0,0.0,0,250,1,238,212,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0351.png,Te-no_0351.png,MRI reveals a meningioma tumor located in the brainstem region.,1.0,1.0,0,0,1,244,206,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0352.png,Te-no_0352.png,Detected glioma lesion located at the frontal area.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0353.png,Te-no_0353.png,A glioma tumor is present in the brainstem region of the brain.,0.0,0.0,0,113,1,236,214,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0354.png,Te-no_0354.png,The occipital brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0355.png,Te-no_0355.png,A glioma tumor is present in the frontal region of the brain.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0356.png,Te-no_0356.png,A pituitary tumor is present in the central region of the brain.,0.0,0.0,0,4,1,262,227,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0357.png,Te-no_0357.png,MRI reveals a glioma tumor located in the parietal region.,0.0,0.0,0,228,1,250,201,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0358.png,Te-no_0358.png,Detected glioma lesion located at the parietal area.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0359.png,Te-no_0359.png,The parietal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,contradictory,Te-no_0360.png,Te-no_0360.png,A meningioma tumor is present in the cerebellar region of the brain.,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0361.png,Te-no_0361.png,Detected glioma lesion located at the cerebellar area.,1.0,1.0,0,0,1,512,512,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0362.png,Te-no_0362.png,A glioma tumor is present in the temporal region of the brain.,1.0,1.0,0,0,1,444,468,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0363.png,Te-no_0363.png,MRI reveals a meningioma tumor located in the frontal region.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0364.png,Te-no_0364.png,A meningioma tumor is present in the parietal region of the brain.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0365.png,Te-no_0365.png,Abnormal meningioma growth observed in the occipital part of the brain.,0.0,0.0,0,461,1,630,630,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0366.png,Te-no_0366.png,The central brain region contains a detected meningioma tumor.,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0367.png,Te-no_0367.png,Abnormal meningioma growth observed in the frontal part of the brain.,0.0,0.0,0,16,1,449,359,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0368.png,Te-no_0368.png,MRI reveals a glioma tumor located in the brainstem region.,0.0,0.0,0,321,1,198,150,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0369.png,Te-no_0369.png,Abnormal glioma growth observed in the frontal part of the brain.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0370.png,Te-no_0370.png,The parietal brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,192,192,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0371.png,Te-no_0371.png,Abnormal meningioma growth observed in the cerebellar part of the brain.,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0372.png,Te-no_0372.png,MRI reveals a meningioma tumor located in the parietal region.,0.0,0.0,0,211,1,221,228,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0373.png,Te-no_0373.png,MRI reveals a meningioma tumor located in the frontal region.,1.0,1.0,0,0,1,417,428,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0374.png,Te-no_0374.png,Detected meningioma lesion located at the frontal area.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0375.png,Te-no_0375.png,The brainstem brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0376.png,Te-no_0376.png,A pituitary tumor is present in the cerebellar region of the brain.,1.0,1.0,0,0,1,242,208,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0377.png,Te-no_0377.png,The cerebellar brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,262,227,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0378.png,Te-no_0378.png,The occipital brain region contains a detected glioma tumor.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0379.png,Te-no_0379.png,Detected glioma lesion located at the temporal area.,1.0,1.0,0,0,1,442,442,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0380.png,Te-no_0380.png,MRI reveals a glioma tumor located in the occipital region.,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0381.png,Te-no_0381.png,A pituitary tumor is present in the parietal region of the brain.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0382.png,Te-no_0382.png,A meningioma tumor is present in the central region of the brain.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0383.png,Te-no_0383.png,The brainstem brain region contains a detected glioma tumor.,0.0,0.0,0,52,1,225,225,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0384.png,Te-no_0384.png,The central brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0385.png,Te-no_0385.png,Detected meningioma lesion located at the parietal area.,0.0,0.0,0,88,1,231,218,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0386.png,Te-no_0386.png,Detected meningioma lesion located at the central area.,0.0,0.0,0,95,1,225,225,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0387.png,Te-no_0387.png,Abnormal pituitary growth observed in the central part of the brain.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0388.png,Te-no_0388.png,Detected pituitary lesion located at the central area.,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0389.png,Te-no_0389.png,MRI reveals a pituitary tumor located in the cerebellar region.,1.0,1.0,0,0,1,222,227,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0390.png,Te-no_0390.png,A meningioma tumor is present in the frontal region of the brain.,0.0,0.0,0,295,1,251,201,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0391.png,Te-no_0391.png,A pituitary tumor is present in the temporal region of the brain.,0.0,0.0,0,180,1,251,201,20290921,30
+BTMRI,BTMRI,contradictory,Te-no_0392.png,Te-no_0392.png,Abnormal pituitary growth observed in the temporal part of the brain.,1.0,1.0,0,0,1,168,300,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0393.png,Te-no_0393.png,Detected glioma lesion located at the parietal area.,1.0,1.0,0,0,1,183,275,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0394.png,Te-no_0394.png,MRI reveals a pituitary tumor located in the central region.,1.0,1.0,0,0,1,259,194,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0395.png,Te-no_0395.png,MRI reveals a meningioma tumor located in the occipital region.,0.0,0.0,0,48,1,243,207,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0396.png,Te-no_0396.png,Abnormal glioma growth observed in the occipital part of the brain.,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0397.png,Te-no_0397.png,MRI reveals a pituitary tumor located in the occipital region.,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0398.png,Te-no_0398.png,MRI reveals a meningioma tumor located in the occipital region.,0.0,0.0,0,155,1,231,218,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0399.png,Te-no_0399.png,MRI reveals a pituitary tumor located in the occipital region.,0.0,0.0,0,84,1,242,208,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0400.png,Te-no_0400.png,Abnormal pituitary growth observed in the brainstem part of the brain.,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0401.png,Te-no_0401.png,The brainstem brain region contains a detected pituitary tumor.,1.0,1.0,0,0,1,213,236,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0402.png,Te-no_0402.png,Detected meningioma lesion located at the occipital area.,0.0,0.0,0,149,1,225,225,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0403.png,Te-no_0403.png,MRI reveals a meningioma tumor located in the central region.,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,contradictory,Te-no_0404.png,Te-no_0404.png,A meningioma tumor is present in the temporal region of the brain.,0.0,0.0,0,344,1,168,300,20291921,30

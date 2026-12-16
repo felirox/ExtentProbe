@@ -1,0 +1,79 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BUSI,BUSI,original,102_malignant.png,102_malignant.png,One medium triangular-shaped irregular tumor at the right in the breast ultrasound image.,0.8319070543897071,0.8496993899454929,63800,54807,0,551,916,20260921,30
+BUSI,BUSI,original,103_normal.png,103_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,574,772,20260921,30
+BUSI,BUSI,original,116_benign.png,116_benign.png,One small square-shaped regular tumor at the top left in the breast ultrasound image.,0.0,0.0,5501,11721,0,588,766,20260921,30
+BUSI,BUSI,original,116_malignant.png,116_malignant.png,One small oval-shaped malignant tumor at the top left in the breast ultrasound image.,0.21931064819178686,0.23926921657033606,13582,18245,0,434,582,20260921,30
+BUSI,BUSI,original,128_malignant.png,128_malignant.png,One large circle-shaped malignant tumor at the center in the breast ultrasound image.,0.9149277215065394,0.9288491207534005,105745,97635,0,468,625,20260921,30
+BUSI,BUSI,original,129_benign.png,129_benign.png,One small circle-shaped benign tumor at the top in the breast ultrasound image.,0.8950432730133753,0.9459487525348281,6490,6220,0,587,775,20260921,30
+BUSI,BUSI,original,129_malignant.png,129_malignant.png,One large circle-shaped irregular tumor at the center in the breast ultrasound image.,0.8608251871992404,0.8775341080676174,103510,81854,0,458,569,20260921,30
+BUSI,BUSI,original,12_normal.png,12_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,583,779,20260921,30
+BUSI,BUSI,original,133_normal.png,133_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,471,560,20260921,30
+BUSI,BUSI,original,134_benign.png,134_benign.png,One small kidney-shaped regular tumor at the top right in the breast ultrasound image.,0.8985167837626854,0.9714424673492509,1257,1305,0,345,378,20260921,30
+BUSI,BUSI,original,138_benign.png,138_benign.png,One small circle-shaped regular tumor at the top in the breast ultrasound image.,0.8575956531582523,0.9328044544020229,2052,2365,0,600,766,20260921,30
+BUSI,BUSI,original,13_malignant.png,13_malignant.png,One medium square-shaped malignant tumor at the center in the breast ultrasound image.,0.5380091133548789,0.5638634196836101,15446,34371,0,393,468,20260921,30
+BUSI,BUSI,original,13_normal.png,13_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,574,779,20260921,30
+BUSI,BUSI,original,140_malignant.png,140_malignant.png,One medium circle-shaped malignant tumor at the top right in the breast ultrasound image.,0.864858814876403,0.889108988351562,29390,33152,0,463,546,20260921,30
+BUSI,BUSI,original,141_benign.png,141_benign.png,One large circle-shaped benign tumor at the center in the breast ultrasound image.,0.9250124359109941,0.9383915105474773,136993,118316,0,471,567,20260921,30
+BUSI,BUSI,original,154_benign.png,154_benign.png,One small circle-shaped regular tumor at the top in the breast ultrasound image.,0.9372967951695309,0.9831575735621422,2060,2246,0,464,556,20260921,30
+BUSI,BUSI,original,165_malignant.png,165_malignant.png,One large circle-shaped malignant tumor at the right in the breast ultrasound image.,0.8340620507906086,0.8558677375347967,70769,62799,0,332,505,20260921,30
+BUSI,BUSI,original,169_malignant.png,169_malignant.png,One small square-shaped malignant tumor at the right in the breast ultrasound image.,0.08865342163355408,0.10204171760323685,1305,21345,0,463,557,20260921,30
+BUSI,BUSI,original,186_benign.png,186_benign.png,One small circle-shaped regular tumor at the center in the breast ultrasound image.,0.9533173111936494,0.9721426556217423,33341,35314,0,574,741,20260921,30
+BUSI,BUSI,original,187_malignant.png,187_malignant.png,"Three medium square-shaped irregular tumors at the top, top, top in the breast ultrasound image.",0.7685118126443704,0.7852993492397471,54503,76670,0,585,765,20260921,30
+BUSI,BUSI,original,190_benign.png,190_benign.png,One medium oval-shaped regular tumor at the center in the breast ultrasound image.,0.903895322604903,0.9235368432547987,30729,35761,0,470,734,20260921,30
+BUSI,BUSI,original,198_malignant.png,198_malignant.png,"Two medium circle-shaped malignant tumors at the top, top in the breast ultrasound image.",0.3581266573988622,0.38229568646534207,33439,52162,0,677,616,20260921,30
+BUSI,BUSI,original,199_malignant.png,199_malignant.png,One small circle-shaped irregular tumor at the top in the breast ultrasound image.,0.8929597949925546,0.9255830959460637,15851,13026,0,473,504,20260921,30
+BUSI,BUSI,original,209_malignant.png,209_malignant.png,"Two small square-shaped irregular tumors at the top, top in the breast ultrasound image.",0.8258367085909187,0.8751147944858919,5025,4357,0,471,508,20260921,30
+BUSI,BUSI,original,20_benign.png,20_benign.png,One small oval-shaped regular tumor at the top in the breast ultrasound image.,0.8978076126544312,0.938292079177369,6488,7515,0,473,319,20260921,30
+BUSI,BUSI,original,210_benign.png,210_benign.png,One medium square-shaped regular tumor at the left in the breast ultrasound image.,0.7762220848673779,0.804543728348133,21372,15839,0,471,563,20260921,30
+BUSI,BUSI,original,214_benign.png,214_benign.png,One small circle-shaped regular tumor at the top right in the breast ultrasound image.,0.9484808454425363,0.9772644540239044,13344,12394,0,396,602,20260921,30
+BUSI,BUSI,original,219_benign.png,219_benign.png,One small heart-shaped regular tumor at the top right in the breast ultrasound image.,0.47411571796673696,0.5130542955120789,6119,15226,0,396,608,20260921,30
+BUSI,BUSI,original,220_benign.png,220_benign.png,One small square-shaped benign tumor at the right in the breast ultrasound image.,0.9304676005884986,0.9718646831483214,7666,7967,0,396,609,20260921,30
+BUSI,BUSI,original,227_benign.png,227_benign.png,One small star-shaped benign tumor at the center in the breast ultrasound image.,0.9241500844408547,0.9733091146309539,6774,6845,0,468,567,20260921,30
+BUSI,BUSI,original,239_benign.png,239_benign.png,One small square-shaped regular tumor at the top in the breast ultrasound image.,0.9011676715256048,0.9485415613991155,6227,6876,0,473,560,20260921,30
+BUSI,BUSI,original,23_benign.png,23_benign.png,One small circle-shaped regular tumor at the center in the breast ultrasound image.,0.9358482167695988,0.9664887828356529,18935,17011,0,583,779,20260921,30
+BUSI,BUSI,original,240_benign.png,240_benign.png,"Two medium circle-shaped regular tumors at the center, center in the breast ultrasound image.",0.8902088671480705,0.9117188391515558,28187,23329,0,473,556,20261921,30
+BUSI,BUSI,original,244_benign.png,244_benign.png,One small diamond-shaped regular tumor at the top right in the breast ultrasound image.,0.9325964848704476,0.9743248892193777,5479,5559,0,475,561,20261921,30
+BUSI,BUSI,original,24_benign.png,24_benign.png,One small circle-shaped regular tumor at the center in the breast ultrasound image.,0.9112200435729847,0.961021097324997,5465,5551,0,467,556,20261921,30
+BUSI,BUSI,original,264_benign.png,264_benign.png,One medium circle-shaped benign tumor at the top in the breast ultrasound image.,0.9315916730553754,0.9603663573886726,16253,17661,0,391,462,20261921,30
+BUSI,BUSI,original,270_benign.png,270_benign.png,One small square-shaped benign tumor at the top right in the breast ultrasound image.,0.8989468405215647,0.9460348638075401,3646,4330,0,328,500,20261921,30
+BUSI,BUSI,original,286_benign.png,286_benign.png,One medium square-shaped benign tumor at the top in the breast ultrasound image.,0.9605771314223077,0.9779637149284318,38246,40211,0,490,620,20261921,30
+BUSI,BUSI,original,290_benign.png,290_benign.png,One medium square-shaped benign tumor at the top in the breast ultrasound image.,0.9551406848781687,0.9809719516076126,23937,24860,0,389,465,20261921,30
+BUSI,BUSI,original,293_benign.png,293_benign.png,One small square-shaped benign tumor at the left in the breast ultrasound image.,0.9330990498503189,0.9723445000553235,7486,7880,0,389,473,20261921,30
+BUSI,BUSI,original,299_benign.png,299_benign.png,One small rectangle-shaped regular tumor at the left in the breast ultrasound image.,0.22878579731586177,0.2562497354320691,10530,8396,0,392,463,20261921,30
+BUSI,BUSI,original,308_benign.png,308_benign.png,One small square-shaped regular tumor at the top in the breast ultrasound image.,0.7855859663954349,0.835955283087172,4201,5262,0,468,552,20261921,30
+BUSI,BUSI,original,30_malignant.png,30_malignant.png,One medium oval-shaped irregular tumor at the center in the breast ultrasound image.,0.8959356294221595,0.9138252920022535,70413,72758,0,468,573,20261921,30
+BUSI,BUSI,original,333_benign.png,333_benign.png,One medium circle-shaped regular tumor at the top right in the breast ultrasound image.,0.9555112678215545,0.9727345561527644,48986,48859,0,569,777,20261921,30
+BUSI,BUSI,original,337_benign.png,337_benign.png,One small circle-shaped benign tumor at the top right in the breast ultrasound image.,0.8745226404800873,0.9182777901253854,7091,7573,0,487,555,20261921,30
+BUSI,BUSI,original,356_benign.png,356_benign.png,One medium circle-shaped regular tumor at the top in the breast ultrasound image.,0.9304314912944739,0.9522524426886134,38618,40642,0,468,556,20261921,30
+BUSI,BUSI,original,374_benign.png,374_benign.png,One small square-shaped benign tumor at the top in the breast ultrasound image.,0.7350248495945593,0.8199393679466062,1415,2408,0,468,544,20261921,30
+BUSI,BUSI,original,387_benign.png,387_benign.png,One small oval-shaped regular tumor at the center in the breast ultrasound image.,0.9730163247354668,0.9942975329610887,19230,19423,0,486,549,20261921,30
+BUSI,BUSI,original,38_normal.png,38_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,619,763,20261921,30
+BUSI,BUSI,original,392_benign.png,392_benign.png,One medium square-shaped benign tumor at the center in the breast ultrasound image.,0.9496145020907888,0.9632407677227726,88348,90771,0,477,729,20261921,30
+BUSI,BUSI,original,411_benign.png,411_benign.png,One medium oval-shaped benign tumor at the top in the breast ultrasound image.,0.9575968246924537,0.9760246244471361,40403,40723,0,587,602,20261921,30
+BUSI,BUSI,original,41_normal.png,41_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,600,761,20261921,30
+BUSI,BUSI,original,426_benign.png,426_benign.png,One large square-shaped benign tumor at the top in the breast ultrasound image.,0.9167177667573569,0.9322531698374241,79105,88866,0,465,549,20261921,30
+BUSI,BUSI,original,428_benign.png,428_benign.png,One small circle-shaped benign tumor at the right in the breast ultrasound image.,0.920534643619666,0.9554632033229024,17602,16589,0,382,769,20261921,30
+BUSI,BUSI,original,431_benign.png,431_benign.png,One small circle-shaped benign tumor at the top right in the breast ultrasound image.,0.875356309924851,0.9402675978497667,4066,3652,0,431,582,20261921,30
+BUSI,BUSI,original,435_benign.png,435_benign.png,One small circle-shaped regular tumor at the top in the breast ultrasound image.,0.8223241590214068,0.8887497140604459,3850,2690,0,469,552,20261921,30
+BUSI,BUSI,original,48_malignant.png,48_malignant.png,One small circle-shaped malignant tumor at the top right in the breast ultrasound image.,0.9197784810126582,0.954253468799868,12628,12652,0,493,552,20261921,30
+BUSI,BUSI,original,49_benign.png,49_benign.png,One large oval-shaped benign tumor at the right in the breast ultrasound image.,0.970662213568553,0.9812411890431813,143015,145623,0,576,777,20261921,30
+BUSI,BUSI,original,49_normal.png,49_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,316,396,20261921,30
+BUSI,BUSI,original,4_malignant.png,4_malignant.png,One small circle-shaped malignant tumor at the left in the breast ultrasound image.,0.8762862118094032,0.9116312353946048,13990,11278,0,473,432,20261921,30
+BUSI,BUSI,original,53_malignant.png,53_malignant.png,"Three small square-shaped malignant tumors at the top, top, center in the breast ultrasound image.",0.8224908731821174,0.8577328061912286,15881,17537,0,471,569,20261921,30
+BUSI,BUSI,original,53_normal.png,53_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,648,757,20261921,30
+BUSI,BUSI,original,54_benign.png,54_benign.png,"Three small oval-shaped regular tumors at the top right, top left, top right in the breast ultrasound image.",0.9401101915233621,0.9685490686600544,20750,21177,0,468,616,20261921,30
+BUSI,BUSI,original,55_benign.png,55_benign.png,One small circle-shaped regular tumor at the center in the breast ultrasound image.,0.9216994582264043,0.9596015109033905,8946,8589,0,614,763,20261921,30
+BUSI,BUSI,original,55_normal.png,55_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,491,557,20262921,30
+BUSI,BUSI,original,59_benign.png,59_benign.png,One small circle-shaped regular tumor at the top right in the breast ultrasound image.,0.9016259211603697,0.9371139068445626,13832,11815,0,468,563,20262921,30
+BUSI,BUSI,original,60_normal.png,60_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,486,552,20262921,30
+BUSI,BUSI,original,64_malignant.png,64_malignant.png,One small oval-shaped irregular tumor at the center in the breast ultrasound image.,0.7747725845337223,0.807608135592418,25526,23833,0,479,772,20262921,30
+BUSI,BUSI,original,65_benign.png,65_benign.png,One small oval-shaped benign tumor at the top right in the breast ultrasound image.,0.9623423423423424,0.990476476986558,11242,10958,0,474,564,20262921,30
+BUSI,BUSI,original,66_normal.png,66_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,468,561,20262921,30
+BUSI,BUSI,original,71_malignant.png,71_malignant.png,One medium circle-shaped irregular tumor at the center in the breast ultrasound image.,0.8994272340949683,0.9192141113201894,74179,71954,0,592,528,20262921,30
+BUSI,BUSI,original,71_normal.png,71_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,470,547,20262921,30
+BUSI,BUSI,original,72_benign.png,72_benign.png,One small circle-shaped benign tumor at the left in the breast ultrasound image.,0.9352990131970039,0.9595435477178081,20685,21370,0,465,557,20262921,30
+BUSI,BUSI,original,73_normal.png,73_normal.png,No tumor in the breast ultrasound image.,1.0,1.0,0,0,1,474,509,20262921,30
+BUSI,BUSI,original,75_malignant.png,75_malignant.png,One medium square-shaped irregular tumor at the top right in the breast ultrasound image.,0.7868653589004838,0.8103705909997069,39280,33261,0,412,441,20262921,30
+BUSI,BUSI,original,80_benign.png,80_benign.png,One medium oval-shaped regular tumor at the center in the breast ultrasound image.,0.9618900856734508,0.9749840715880079,60746,64497,0,473,561,20262921,30
+BUSI,BUSI,original,87_malignant.png,87_malignant.png,One medium oval-shaped malignant tumor at the top right in the breast ultrasound image.,0.9203303185214314,0.9427527985320562,30544,33031,0,499,561,20262921,30
+BUSI,BUSI,original,96_malignant.png,96_malignant.png,One medium circle-shaped irregular tumor at the top right in the breast ultrasound image.,0.8902083274708988,0.9107744630205866,57534,49077,0,483,560,20262921,30

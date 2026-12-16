@@ -1,0 +1,361 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+ColonDB,Kvasir,original,1.png,1.png,"one small white rectangle polyp, located in center of the image",0.0,0.0,1462,800,0,500,574,20260921,30
+ColonDB,Kvasir,original,10.png,10.png,"one small white square polyp, located in bottom of the image",0.0,0.0039268304031064094,6024,1235,0,500,574,20260921,30
+ColonDB,Kvasir,original,100.png,100.png,"one small white round polyp, located in right of the image",0.7670122663551402,0.796823016088166,16133,11259,0,500,574,20260921,30
+ColonDB,Kvasir,original,101.png,101.png,"one small white oval polyp, located in right of the image",0.9498885494922811,0.9808910300179124,11834,12392,0,500,574,20260921,30
+ColonDB,Kvasir,original,102.png,102.png,"one medium white oval polyp, located in center of the image",0.9391461116118988,0.965128157047646,30175,30840,0,500,574,20260921,30
+ColonDB,Kvasir,original,103.png,103.png,"one medium white oval polyp, located in right of the image",0.9373228014189073,0.9608920925119296,38082,37751,0,500,574,20260921,30
+ColonDB,Kvasir,original,104.png,104.png,"one medium white round polyp, located in bottom of the image",0.9506768932218269,0.9711405542588025,42803,43769,0,500,574,20260921,30
+ColonDB,Kvasir,original,105.png,105.png,"one medium white round polyp, located in bottom right of the image",0.9149280471594521,0.9391719207974384,33966,35246,0,500,574,20260921,30
+ColonDB,Kvasir,original,106.png,106.png,"one medium white round polyp, located in bottom of the image",0.47084208893339163,0.4968993463612316,25476,45431,0,500,574,20260921,30
+ColonDB,Kvasir,original,107.png,107.png,"one small white round polyp, located in bottom of the image",0.17084036449544382,0.2136704200984047,16804,12826,0,500,574,20260921,30
+ColonDB,Kvasir,original,108.png,108.png,"one medium white circle polyp, located in bottom right of the image",0.8565318633274723,0.896450815910797,23033,19053,0,500,574,20260921,30
+ColonDB,Kvasir,original,109.png,109.png,"one small white round polyp, located in bottom right of the image",0.8968785970614124,0.9263707010251808,14955,14583,0,500,574,20260921,30
+ColonDB,Kvasir,original,11.png,11.png,"one medium white circle polyp, located in right of the image",0.9213229847669963,0.9454423898032279,32369,29733,0,500,574,20260921,30
+ColonDB,Kvasir,original,110.png,110.png,"one small white round polyp, located in bottom right of the image",0.914066747792766,0.9335495178526912,20399,18224,0,500,574,20260921,30
+ColonDB,Kvasir,original,111.png,111.png,"one medium white round polyp, located in right of the image",0.8744465406383553,0.8948492268454342,27791,24155,0,500,574,20260921,30
+ColonDB,Kvasir,original,112.png,112.png,"one small white oval polyp, located in right of the image",0.8823997331348952,0.9051954287093797,20602,18369,0,500,574,20260921,30
+ColonDB,Kvasir,original,113.png,113.png,"one medium white oval polyp, located in center of the image",0.8852110429882695,0.9108009485835545,25131,31303,0,500,574,20260921,30
+ColonDB,Kvasir,original,114.png,114.png,"one small white circle polyp, located in center of the image",0.5482823112511074,0.6029356176889492,14728,5590,0,500,574,20260921,30
+ColonDB,Kvasir,original,115.png,115.png,"one small white circle polyp, located in center of the image",0.3722726588754577,0.411921261318757,6985,12952,0,500,574,20260921,30
+ColonDB,Kvasir,original,116.png,116.png,"one small white circle polyp, located in center of the image",0.3824578084145472,0.4194158546464866,4024,12804,0,500,574,20260921,30
+ColonDB,Kvasir,original,117.png,117.png,"one small white round polyp, located in right of the image",0.7523661350965902,0.7911502158765178,8449,6977,0,500,574,20260921,30
+ColonDB,Kvasir,original,118.png,118.png,"one small white a circle polyp, located in right of the image",0.7558257345491388,0.7883519512279187,10102,7664,0,500,574,20260921,30
+ColonDB,Kvasir,original,119.png,119.png,"one small white oval polyp, located in right of the image",0.44063551694450964,0.47805781043272183,9357,3420,0,500,574,20260921,30
+ColonDB,Kvasir,original,12.png,12.png,"one small white circle polyp, located in bottom left of the image",0.07120352867044738,0.09465745237048982,8918,604,0,500,574,20260921,30
+ColonDB,Kvasir,original,120.png,120.png,"one small yellow oval polyp, located in right of the image",0.6371703078146992,0.6778962080386249,10482,5859,0,500,574,20260921,30
+ColonDB,Kvasir,original,121.png,121.png,"one medium white oval polyp, located in right of the image",0.9391078818391594,0.958843995048883,51945,52929,0,500,574,20260921,30
+ColonDB,Kvasir,original,122.png,122.png,"one medium white circle polyp, located in right of the image",0.801034650549338,0.8201122309790979,44869,33225,0,500,574,20260921,30
+ColonDB,Kvasir,original,123.png,123.png,"one medium white circle polyp, located in right of the image",0.8057984157798529,0.8255748806642027,40676,29895,0,500,574,20260921,30
+ColonDB,Kvasir,original,124.png,124.png,"one medium white a circle polyp, located in bottom right of the image",0.8517653566051071,0.8871302237914753,33056,32030,0,500,574,20260921,30
+ColonDB,Kvasir,original,125.png,125.png,"one medium white round polyp, located in right of the image",0.8565974836003871,0.8816722125205244,41976,32416,0,500,574,20260921,30
+ColonDB,Kvasir,original,126.png,126.png,"two medium white round polyp, located in bottom right, bottom right of the image",0.9436666032086672,0.9680480961296202,27967,29814,0,500,574,20260921,30
+ColonDB,Kvasir,original,128.png,128.png,"one small white oval polyp, located in right of the image",0.8799553010196954,0.9062382005876791,18942,16853,0,500,574,20260921,30
+ColonDB,Kvasir,original,129.png,129.png,"one medium white oval polyp, located in right of the image",0.9525544595684876,0.9731931867318897,38167,38679,0,500,574,20261921,30
+ColonDB,Kvasir,original,13.png,13.png,"one small white circle polyp, located in bottom left of the image",0.8916040955631399,0.9356329958520474,7343,7307,0,500,574,20261921,30
+ColonDB,Kvasir,original,130.png,130.png,"one medium white oval polyp, located in right of the image",0.9703566593916623,0.9889400832804469,35877,36517,0,500,574,20261921,30
+ColonDB,Kvasir,original,131.png,131.png,"one small white circle polyp, located in center of the image",0.44593608638552457,0.5174730199905209,15243,5316,0,500,574,20261921,30
+ColonDB,Kvasir,original,132.png,132.png,"one small white oval polyp, located in right of the image",0.9434287827122961,0.9772919496259069,12190,12151,0,500,574,20261921,30
+ColonDB,Kvasir,original,133.png,133.png,"one small white oval polyp, located in bottom right of the image",0.9100340077633884,0.9434097675559874,13460,15651,0,500,574,20261921,30
+ColonDB,Kvasir,original,134.png,134.png,"one small white oval polyp, located in right of the image",0.9553879987433239,0.9831914267933588,15914,15916,0,500,574,20261921,30
+ColonDB,Kvasir,original,135.png,135.png,"one small white oval polyp, located in right of the image",0.9500556999628667,0.9794794694426185,15948,16368,0,500,574,20261921,30
+ColonDB,Kvasir,original,136.png,136.png,"one small white a circle polyp, located in bottom right of the image",0.9445204193816534,0.9740267555091726,18788,18505,0,500,574,20261921,30
+ColonDB,Kvasir,original,137.png,137.png,"one medium white round polyp, located in bottom of the image",0.9394103109374102,0.9599535768605721,43373,43622,0,500,574,20261921,30
+ColonDB,Kvasir,original,138.png,138.png,"one medium white round polyp, located in bottom right of the image",0.9425803051392586,0.9646707063035639,36721,37278,0,500,574,20261921,30
+ColonDB,Kvasir,original,139.png,139.png,"one medium white round polyp, located in bottom right of the image",0.8955980009584446,0.9307097730743628,23419,20402,0,500,574,20261921,30
+ColonDB,Kvasir,original,14.png,14.png,"one small white circle polyp, located in bottom of the image",0.9259679137036655,0.9498416537140776,13768,15341,0,500,574,20261921,30
+ColonDB,Kvasir,original,140.png,140.png,"one medium white round polyp, located in bottom right of the image",0.9223826337672106,0.949057549602743,22988,24875,0,500,574,20261921,30
+ColonDB,Kvasir,original,141.png,141.png,"one medium white oval polyp, located in right of the image",0.9425078191640602,0.9688915762551706,26426,26329,0,500,574,20261921,30
+ColonDB,Kvasir,original,142.png,142.png,"one medium white oval polyp, located in right of the image",0.9486440552722973,0.9697812871550809,26191,27941,0,500,574,20261921,30
+ColonDB,Kvasir,original,143.png,143.png,"one small white round polyp, located in right of the image",0.89813988360884,0.925736720469012,13881,14128,0,500,574,20261921,30
+ColonDB,Kvasir,original,145.png,145.png,"one medium white round polyp, located in bottom right of the image",0.9545859765630047,0.9743686645264559,37594,39805,0,500,574,20261921,30
+ColonDB,Kvasir,original,146.png,146.png,"one small white round polyp, located in bottom right of the image",0.8872038511153761,0.9148909633504361,16338,15445,0,500,574,20261921,30
+ColonDB,Kvasir,original,147.png,147.png,"one small white oval polyp, located in bottom right of the image",0.9053607864960119,0.9463405244231199,13307,13648,0,500,574,20261921,30
+ColonDB,Kvasir,original,148.png,148.png,"one small white a circle polyp, located in bottom right of the image",0.8891105121293801,0.9261065650966471,18606,18494,0,500,574,20261921,30
+ColonDB,Kvasir,original,149.png,149.png,"one medium white thumb polyp, located in center of the image",0.8422631872955071,0.8620867943111952,27635,35020,0,500,574,20261921,30
+ColonDB,Kvasir,original,15.png,15.png,"one small white circle polyp, located in bottom right of the image",0.9009529831534258,0.9358247877032568,10014,12127,0,500,574,20261921,30
+ColonDB,Kvasir,original,151.png,151.png,"one small white oval polyp, located in center of the image",0.904773735581189,0.9336804577887188,14602,13573,0,500,574,20261921,30
+ColonDB,Kvasir,original,152.png,152.png,"one small white oval polyp, located in center of the image",0.605544087289885,0.6396912826938581,12154,21756,0,500,574,20261921,30
+ColonDB,Kvasir,original,153.png,153.png,"one small white circle polyp, located in right of the image",0.6581835162269437,0.7108473587313663,13255,12443,0,500,574,20261921,30
+ColonDB,Kvasir,original,154.png,154.png,"one small white circle polyp, located in bottom of the image",0.8646137400814045,0.9004574883426437,11878,12445,0,500,574,20261921,30
+ColonDB,Kvasir,original,155.png,155.png,"one small white circle polyp, located in center of the image",0.8601738480231798,0.896441040851286,9989,11409,0,500,574,20261921,30
+ColonDB,Kvasir,original,156.png,156.png,"one small white square polyp, located in bottom of the image",0.9499467518636848,0.9831531959130657,8780,9061,0,500,574,20261921,30
+ColonDB,Kvasir,original,157.png,157.png,"one small white circle polyp, located in bottom of the image",0.8765753150630126,0.9167750903252619,6666,8331,0,500,574,20261921,30
+ColonDB,Kvasir,original,158.png,158.png,"one small white circle polyp, located in bottom of the image",0.9144928566351553,0.9514973049856162,6496,7573,0,500,574,20261921,30
+ColonDB,Kvasir,original,159.png,159.png,"one small white circle polyp, located in center of the image",0.9230566187145308,0.9620515743439328,7197,7957,0,500,574,20261921,30
+ColonDB,Kvasir,original,16.png,16.png,"one medium white oval polyp, located in right of the image",0.934460582412024,0.9556793471096448,26542,28814,0,500,574,20262921,30
+ColonDB,Kvasir,original,161.png,161.png,"one small brown circle polyp, located in center of the image",0.7987855368479161,0.844004512341027,6823,7669,0,500,574,20262921,30
+ColonDB,Kvasir,original,163.png,163.png,"one small yellow square polyp, located in center of the image",0.9003833609887281,0.9358470846298913,8105,9372,0,500,574,20262921,30
+ColonDB,Kvasir,original,164.png,164.png,"one small white circle polyp, located in center of the image",0.9112223016440314,0.943437414380897,9649,11336,0,500,574,20262921,30
+ColonDB,Kvasir,original,165.png,165.png,"one small white circle polyp, located in bottom of the image",0.950664365139898,0.9765956482795753,11947,12964,0,500,574,20262921,30
+ColonDB,Kvasir,original,166.png,166.png,"one small white oval polyp, located in bottom of the image",0.8922485903711507,0.9207787830294367,15110,17168,0,500,574,20262921,30
+ColonDB,Kvasir,original,167.png,167.png,"one small white circle polyp, located in bottom of the image",0.8783502899026365,0.9125672918394883,8313,9969,0,500,574,20262921,30
+ColonDB,Kvasir,original,168.png,168.png,"one small white circle polyp, located in bottom of the image",0.8705913375964137,0.9158778008102668,7277,7892,0,500,574,20262921,30
+ColonDB,Kvasir,original,169.png,169.png,"one small white round polyp, located in bottom of the image",0.934449923482401,0.9616480423556015,11358,12166,0,500,574,20262921,30
+ColonDB,Kvasir,original,17.png,17.png,"one small white circle polyp, located in right of the image",0.9484237971083195,0.9712956858358016,20788,21402,0,500,574,20262921,30
+ColonDB,Kvasir,original,170.png,170.png,"one small white circle polyp, located in bottom of the image",0.9524328163845152,0.9781054378489252,21557,20678,0,500,574,20262921,30
+ColonDB,Kvasir,original,171.png,171.png,"one medium white round polyp, located in bottom of the image",0.9116872427983539,0.9291924576168302,52865,44335,0,500,574,20262921,30
+ColonDB,Kvasir,original,173.png,173.png,"one small white circle polyp, located in center of the image",0.881179853445877,0.9137436805621647,9815,11747,0,500,574,20262921,30
+ColonDB,Kvasir,original,174.png,174.png,"one small white circle polyp, located in center of the image",0.7932224339496318,0.8238665853692516,8127,11290,0,500,574,20262921,30
+ColonDB,Kvasir,original,175.png,175.png,"one small white square polyp, located in center of the image",0.9280553420445811,0.957316972561036,12121,13899,0,500,574,20262921,30
+ColonDB,Kvasir,original,176.png,176.png,"one small white circle polyp, located in center of the image",0.9058176854686981,0.93776698475503,12732,14375,0,500,574,20262921,30
+ColonDB,Kvasir,original,177.png,177.png,"one small white circle polyp, located in center of the image",0.8204990896433544,0.8519264305784108,7732,10942,0,500,574,20262921,30
+ColonDB,Kvasir,original,178.png,178.png,"one small white circle polyp, located in right of the image",0.8757396449704142,0.9127135084486392,7446,8947,0,500,574,20262921,30
+ColonDB,Kvasir,original,179.png,179.png,"one small brown circle polyp, located in left of the image",0.8685890129929337,0.9041713565952175,7994,9554,0,500,574,20262921,30
+ColonDB,Kvasir,original,18.png,18.png,"one small white circle polyp, located in bottom right of the image",0.9225289403383793,0.9515439456596357,14442,15879,0,500,574,20262921,30
+ColonDB,Kvasir,original,180.png,180.png,"one small white circle polyp, located in center of the image",0.897265921308664,0.924142582293596,13692,16629,0,500,574,20262921,30
+ColonDB,Kvasir,original,181.png,181.png,"one small white circle polyp, located in left of the image",0.9566720911310008,0.9832991038845436,10010,9654,0,500,574,20262921,30
+ColonDB,Kvasir,original,182.png,182.png,"one small white circle polyp, located in left of the image",0.8891668155559526,0.9237206786907524,7696,9095,0,500,574,20262921,30
+ColonDB,Kvasir,original,183.png,183.png,"one small white circle polyp, located in left of the image",0.7926147976563565,0.8279840038759713,5825,8853,0,500,574,20262921,30
+ColonDB,Kvasir,original,184.png,184.png,"one small white circle polyp, located in left of the image",0.8805203697363917,0.9211544324388689,6468,8137,0,500,574,20262921,30
+ColonDB,Kvasir,original,185.png,185.png,"one small white circle polyp, located in center of the image",0.7502639296187683,0.8028567326695498,3198,5327,0,500,574,20262921,30
+ColonDB,Kvasir,original,186.png,186.png,"one small white circle polyp, located in center of the image",0.9143000125109471,0.9665498303669395,3899,4094,0,500,574,20262921,30
+ColonDB,Kvasir,original,187.png,187.png,"one small pink circle polyp, located in center of the image",0.9134970658552488,0.9637985223054495,4354,4848,0,500,574,20262921,30
+ColonDB,Kvasir,original,188.png,188.png,"one small white circle polyp, located in center of the image",0.8690312334568555,0.9187432596251808,4117,5328,0,500,574,20262921,30
+ColonDB,Kvasir,original,189.png,189.png,"one small white circle polyp, located in bottom of the image",0.864723641430562,0.905696394019329,8451,8773,0,500,574,20262921,30
+ColonDB,Kvasir,original,19.png,19.png,"one small white circle polyp, located in center of the image",0.9450721557221166,0.9709154337862531,18010,17746,0,500,574,20262921,30
+ColonDB,Kvasir,original,190.png,190.png,"one small white circle polyp, located in right of the image",0.8670452320344625,0.9048240961578656,6652,8669,0,500,574,20262921,30
+ColonDB,Kvasir,original,191.png,191.png,"one small pink circle polyp, located in top of the image",0.9418099849724495,0.9707240912553096,11511,12445,0,500,574,20263921,30
+ColonDB,Kvasir,original,192.png,192.png,"one small white circle polyp, located in center of the image",0.8272130868194598,0.8522358512316381,9903,13571,0,500,574,20263921,30
+ColonDB,Kvasir,original,193.png,193.png,"one small white circle polyp, located in bottom of the image",0.8850528025995126,0.9141986725547758,11016,13604,0,500,574,20263921,30
+ColonDB,Kvasir,original,194.png,194.png,"one small white circle polyp, located in center of the image",0.8835848475515861,0.9113579629668646,11958,14018,0,500,574,20263921,30
+ColonDB,Kvasir,original,195.png,195.png,"one small white circle polyp, located in center of the image",0.8188733325983905,0.850145207139824,7579,10563,0,500,574,20263921,30
+ColonDB,Kvasir,original,196.png,196.png,"one small brown circle polyp, located in top left of the image",0.8624930128563443,0.8976244888007889,7909,9981,0,500,574,20263921,30
+ColonDB,Kvasir,original,197.png,197.png,"one small white circle polyp, located in center of the image",0.9357500079635588,0.9617990148014757,15185,16208,0,500,574,20263921,30
+ColonDB,Kvasir,original,198.png,198.png,"one small white circle polyp, located in left of the image",0.7347452296078842,0.7710627324569275,5262,9045,0,500,574,20263921,30
+ColonDB,Kvasir,original,199.png,199.png,"one small white circle polyp, located in bottom left of the image",0.817220961761939,0.8535143768870012,7818,10253,0,500,574,20263921,30
+ColonDB,Kvasir,original,2.png,2.png,"one small white square polyp, located in top of the image",0.0,0.0,1053,0,0,500,574,20263921,30
+ColonDB,Kvasir,original,20.png,20.png,"one medium white oval polyp, located in center of the image",0.9208334662880118,0.9422233242691047,29757,32921,0,500,574,20263921,30
+ColonDB,Kvasir,original,200.png,200.png,"two small brown circle polyp, located in center, center of the image",0.9210688591983556,0.9644110809903368,4671,5059,0,500,574,20263921,30
+ColonDB,Kvasir,original,202.png,202.png,"one small white circle polyp, located in center of the image",0.8525430242985865,0.8847154170773138,9986,13431,0,500,574,20263921,30
+ColonDB,Kvasir,original,203.png,203.png,"one small white circle polyp, located in right of the image",0.8871234269734334,0.9157627741093608,7065,8669,0,500,574,20263921,30
+ColonDB,Kvasir,original,205.png,205.png,"one small white triangular polyp, located in right of the image",0.0021454294690062066,0.008199893396825579,2368,10683,0,500,574,20263921,30
+ColonDB,Kvasir,original,206.png,206.png,"one small white triangular polyp, located in center of the image",0.19095080673015247,0.21236664666969482,2194,18073,0,500,574,20263921,30
+ColonDB,Kvasir,original,207.png,207.png,"one small white rectangle polyp, located in right of the image",0.32951917224589167,0.3597305946667922,3014,13416,0,500,574,20263921,30
+ColonDB,Kvasir,original,208.png,208.png,"one small white triangular polyp, located in center of the image",0.20767638158942506,0.24013713116249874,1569,10989,0,500,574,20263921,30
+ColonDB,Kvasir,original,209.png,209.png,"one small white circle polyp, located in bottom right of the image",0.7247606019151847,0.785981245362961,2649,4661,0,500,574,20263921,30
+ColonDB,Kvasir,original,21.png,21.png,"one small white oval polyp, located in left of the image",0.938176347842966,0.964297056630932,20981,20233,0,500,574,20263921,30
+ColonDB,Kvasir,original,210.png,210.png,"one small brown circle polyp, located in bottom right of the image",0.8211461079506036,0.8633751210701327,5957,8457,0,500,574,20263921,30
+ColonDB,Kvasir,original,211.png,211.png,"one small white circle polyp, located in bottom right of the image",0.8731337195072204,0.9226708631997377,6730,5527,0,500,574,20263921,30
+ColonDB,Kvasir,original,212.png,212.png,"one small white circle polyp, located in bottom right of the image",0.9340952380952381,0.9620022391685543,12693,13557,0,500,574,20263921,30
+ColonDB,Kvasir,original,213.png,213.png,"one small white circle polyp, located in bottom right of the image",0.9057248420801717,0.9355852347617477,11670,13501,0,500,574,20263921,30
+ColonDB,Kvasir,original,214.png,214.png,"one small white circle polyp, located in bottom of the image",0.8817702429648613,0.9153961853482716,8964,11327,0,500,574,20263921,30
+ColonDB,Kvasir,original,215.png,215.png,"one small white circle polyp, located in center of the image",0.9141414141414141,0.9445393685320713,9441,10755,0,500,574,20263921,30
+ColonDB,Kvasir,original,216.png,216.png,"one small orange circle polyp, located in bottom of the image",0.9229919721360914,0.9530794112472566,11317,12226,0,500,574,20263921,30
+ColonDB,Kvasir,original,217.png,217.png,"one small white round polyp, located in right of the image",0.8713789107763615,0.9145629382795539,7636,9624,0,500,574,20263921,30
+ColonDB,Kvasir,original,218.png,218.png,"one small yellow round polyp, located in right of the image",0.9335515390724651,0.9573635360020916,20000,21551,0,500,574,20263921,30
+ColonDB,Kvasir,original,219.png,219.png,"one small yellow circle polyp, located in right of the image",0.9373477104047052,0.9635713204060583,17527,18178,0,500,574,20263921,30
+ColonDB,Kvasir,original,22.png,22.png,"one small white oval polyp, located in left of the image",0.9327356904839138,0.9594236435025948,16571,17340,0,500,574,20263921,30
+ColonDB,Kvasir,original,220.png,220.png,"one small white circle polyp, located in right of the image",0.929213857428381,0.9595040814541781,11576,12440,0,500,574,20263921,30
+ColonDB,Kvasir,original,221.png,221.png,"one small yellow round polyp, located in bottom of the image",0.7209878071424151,0.7469809987467316,11845,20469,0,500,574,20264921,30
+ColonDB,Kvasir,original,222.png,222.png,"one small yellow round polyp, located in bottom left of the image",0.9176669744536781,0.948466074378971,12075,13917,0,500,574,20264921,30
+ColonDB,Kvasir,original,223.png,223.png,"one small yellow round polyp, located in bottom of the image",0.9129087779690189,0.9461094460777665,10999,12241,0,500,574,20264921,30
+ColonDB,Kvasir,original,224.png,224.png,"one small yellow round polyp, located in bottom of the image",0.8184823677581864,0.8678203768213686,5220,7484,0,500,574,20264921,30
+ColonDB,Kvasir,original,225.png,225.png,"one small yellow round polyp, located in bottom of the image",0.8190747330960854,0.8861793603858757,3086,3939,0,500,574,20264921,30
+ColonDB,Kvasir,original,226.png,226.png,"one small white circle polyp, located in bottom right of the image",0.8619067196564798,0.8970562855172461,12105,9786,0,500,574,20264921,30
+ColonDB,Kvasir,original,227.png,227.png,"one medium orange circle polyp, located in center of the image",0.9227859891428087,0.9393408913550602,53122,53167,0,500,574,20264921,30
+ColonDB,Kvasir,original,228.png,228.png,"one medium white circle polyp, located in center of the image",0.9540842931506097,0.9691884701307404,54510,54799,0,500,574,20264921,30
+ColonDB,Kvasir,original,229.png,229.png,"one medium white oval polyp, located in right of the image",0.9309705672675426,0.9558169075796051,23745,25350,0,500,574,20264921,30
+ColonDB,Kvasir,original,23.png,23.png,"one small white circle polyp, located in bottom right of the image",0.9100061387354205,0.9412400417185199,15034,17546,0,500,574,20264921,30
+ColonDB,Kvasir,original,230.png,230.png,"one small white oval polyp, located in right of the image",0.9362772850223312,0.9661639991944204,15275,16519,0,500,574,20264921,30
+ColonDB,Kvasir,original,231.png,231.png,"one small white circle polyp, located in right of the image",0.8750171303275318,0.919476362599811,6839,7755,0,500,574,20264921,30
+ColonDB,Kvasir,original,232.png,232.png,"one small orange round polyp, located in bottom of the image",0.9420215117135701,0.9686097872603504,13233,13915,0,500,574,20264921,30
+ColonDB,Kvasir,original,233.png,233.png,"one small white round polyp, located in bottom of the image",0.9194287960172933,0.9518279457074071,14995,15537,0,500,574,20264921,30
+ColonDB,Kvasir,original,234.png,234.png,"one small white circle polyp, located in center of the image",0.948777001270648,0.9789800765437904,12265,12919,0,500,574,20264921,30
+ColonDB,Kvasir,original,235.png,235.png,"one small orange circle polyp, located in bottom of the image",0.8718072872533592,0.9129763745528989,7585,8937,0,500,574,20264921,30
+ColonDB,Kvasir,original,237.png,237.png,"one medium white a circle polyp, located in center of the image",0.9164851331088918,0.9363629335205748,33659,37035,0,500,574,20264921,30
+ColonDB,Kvasir,original,238.png,238.png,"one medium white circle polyp, located in center of the image",0.9527620789912123,0.9732205672782386,29844,31378,0,500,574,20264921,30
+ColonDB,Kvasir,original,239.png,239.png,"one small white circle polyp, located in center of the image",0.9490102261000094,0.9712665107713334,20664,21972,0,500,574,20264921,30
+ColonDB,Kvasir,original,24.png,24.png,"one medium white circle polyp, located in center of the image",0.9095647438640165,0.932485952753172,23922,27496,0,500,574,20264921,30
+ColonDB,Kvasir,original,240.png,240.png,"one small white oval polyp, located in center of the image",0.9249830606911238,0.9544788665877069,15524,15469,0,500,574,20264921,30
+ColonDB,Kvasir,original,241.png,241.png,"one small white circle polyp, located in center of the image",0.9160007795751316,0.9487420398972279,10904,9620,0,500,574,20264921,30
+ColonDB,Kvasir,original,242.png,242.png,"one small white oval polyp, located in center of the image",0.8864451796281627,0.9215757882850721,9826,11635,0,500,574,20264921,30
+ColonDB,Kvasir,original,243.png,243.png,"one small white circle polyp, located in center of the image",0.9131537055598137,0.9483041457445309,7878,9083,0,500,574,20264921,30
+ColonDB,Kvasir,original,244.png,244.png,"one small white octagon polyp, located in bottom right of the image",0.7801219512195122,0.8240789926564835,7896,8504,0,500,574,20264921,30
+ColonDB,Kvasir,original,245.png,245.png,"one small white oval polyp, located in center of the image",0.8863625774588827,0.9214927209396799,9826,11637,0,500,574,20264921,30
+ColonDB,Kvasir,original,247.png,247.png,"one small white octagon polyp, located in bottom right of the image",0.78022915650902,0.8244401160845043,7896,8512,0,500,574,20264921,30
+ColonDB,Kvasir,original,248.png,248.png,"one small white oval polyp, located in center of the image",0.8856384217636372,0.9207615606189201,9826,11641,0,500,574,20264921,30
+ColonDB,Kvasir,original,249.png,249.png,"one small white circle polyp, located in center of the image",0.9136385087305333,0.9484393293949321,7878,9074,0,500,574,20264921,30
+ColonDB,Kvasir,original,25.png,25.png,"one small white a circle polyp, located in bottom of the image",0.8974397972116603,0.935751413490041,9233,10492,0,500,574,20264921,30
+ColonDB,Kvasir,original,250.png,250.png,"one small white octagon polyp, located in bottom right of the image",0.7797375648458956,0.8237383390286109,7896,8489,0,500,574,20264921,30
+ColonDB,Kvasir,original,251.png,251.png,"one small white oval polyp, located in center of the image",0.8861974192947315,0.9213225313424858,9826,11641,0,500,574,20264921,30
+ColonDB,Kvasir,original,252.png,252.png,"one small white circle polyp, located in center of the image",0.9136385087305333,0.9484393293949321,7878,9074,0,500,574,20265921,30
+ColonDB,Kvasir,original,253.png,253.png,"one small white octagon polyp, located in bottom right of the image",0.7791842475386779,0.8232018664904924,7896,8457,0,500,574,20265921,30
+ColonDB,Kvasir,original,254.png,254.png,"one small white oval polyp, located in center of the image",0.8860323226677844,0.9211524045979869,9826,11645,0,500,574,20265921,30
+ColonDB,Kvasir,original,255.png,255.png,"one small white circle polyp, located in center of the image",0.9139619969314292,0.948720423340886,7878,9068,0,500,574,20265921,30
+ColonDB,Kvasir,original,256.png,256.png,"one small white octagon polyp, located in bottom right of the image",0.7815545808966862,0.8257308491027504,7896,8520,0,500,574,20265921,30
+ColonDB,Kvasir,original,257.png,257.png,"one small white oval polyp, located in center of the image",0.8858166922683052,0.9212964265929127,9826,11657,0,500,574,20265921,30
+ColonDB,Kvasir,original,258.png,258.png,"one small white circle polyp, located in center of the image",0.9136385087305333,0.9484393293949321,7878,9074,0,500,574,20265921,30
+ColonDB,Kvasir,original,259.png,259.png,"one small white octagon polyp, located in bottom right of the image",0.7800511508951407,0.8241926178882935,7896,8526,0,500,574,20265921,30
+ColonDB,Kvasir,original,26.png,26.png,"one small white circle polyp, located in center of the image",0.9078794452622608,0.949439010283379,6043,6864,0,500,574,20265921,30
+ColonDB,Kvasir,original,260.png,260.png,"one small white oval polyp, located in center of the image",0.8861974192947315,0.9215173672360003,9826,11641,0,500,574,20265921,30
+ColonDB,Kvasir,original,261.png,261.png,"one small white circle polyp, located in center of the image",0.9136385087305333,0.9484393293949321,7878,9074,0,500,574,20265921,30
+ColonDB,Kvasir,original,262.png,262.png,"one small white octagon polyp, located in bottom right of the image",0.7802170996462984,0.8246437219335054,7896,8502,0,500,574,20265921,30
+ColonDB,Kvasir,original,263.png,263.png,"one small white oval polyp, located in center of the image",0.8866315642327943,0.9218598035127921,9826,11635,0,500,574,20265921,30
+ColonDB,Kvasir,original,264.png,264.png,"one small white rectangle polyp, located in left of the image",0.6163003663003663,0.661684204519345,4044,9060,0,500,574,20265921,30
+ColonDB,Kvasir,original,265.png,265.png,"one small white square polyp, located in right of the image",0.0005669469904563923,0.005603449160072463,3966,6617,0,500,574,20265921,30
+ColonDB,Kvasir,original,266.png,266.png,"one small pink a circle polyp, located in bottom of the image",0.7612810066525708,0.807655739186138,10508,8883,0,500,574,20265921,30
+ColonDB,Kvasir,original,267.png,267.png,"one small white round polyp, located in center of the image",0.8762755102040817,0.941582019667901,2460,2244,0,500,574,20265921,30
+ColonDB,Kvasir,original,268.png,268.png,"one small white square polyp, located in left of the image",0.34877072612921667,0.44922174790038644,2856,642,0,500,574,20265921,30
+ColonDB,Kvasir,original,269.png,269.png,"one small white circle polyp, located in center of the image",0.7305472177326252,0.7813311455487556,4956,8037,0,500,574,20265921,30
+ColonDB,Kvasir,original,27.png,27.png,"one small white square polyp, located in bottom right of the image",0.027265170407315045,0.057845673325391575,5613,402,0,500,574,20265921,30
+ColonDB,Kvasir,original,270.png,270.png,"one small white circle polyp, located in center of the image",0.0,0.0,16504,2045,0,500,574,20265921,30
+ColonDB,Kvasir,original,271.png,271.png,"one small white rectangle polyp, located in left of the image",0.6150799695354151,0.660400372085852,4044,9086,0,500,574,20265921,30
+ColonDB,Kvasir,original,272.png,272.png,"one small white square polyp, located in right of the image",0.0005655042412818096,0.005588379604802894,3966,6644,0,500,574,20265921,30
+ColonDB,Kvasir,original,273.png,273.png,"one small white square polyp, located in bottom right of the image",0.3975684740078256,0.4295705838168147,5602,8710,0,500,574,20265921,30
+ColonDB,Kvasir,original,274.png,274.png,"one medium white circle polyp, located in right of the image",0.6474242261968512,0.6752801672855645,23902,13446,0,500,574,20265921,30
+ColonDB,Kvasir,original,275.png,275.png,"one medium white round polyp, located in right of the image",0.624655946689845,0.6488596527511409,26867,14551,0,500,574,20265921,30
+ColonDB,Kvasir,original,277.png,277.png,"one small white round polyp, located in right of the image",0.7488433045385253,0.7736943418509704,22938,14453,0,500,574,20265921,30
+ColonDB,Kvasir,original,278.png,278.png,"one small white circle polyp, located in right of the image",0.0,0.0,14614,0,0,500,574,20265921,30
+ColonDB,Kvasir,original,279.png,279.png,"one small white round polyp, located in right of the image",0.6815441080089134,0.7109828572031318,19268,11248,0,500,574,20265921,30
+ColonDB,Kvasir,original,28.png,28.png,"one medium white round polyp, located in right of the image",0.9306963994416696,0.9530273483924153,28559,30904,0,500,574,20265921,30
+ColonDB,Kvasir,original,280.png,280.png,"one small white round polyp, located in right of the image",0.7916195953579132,0.8203294243488926,16347,12864,0,500,574,20265921,30
+ColonDB,Kvasir,original,281.png,281.png,"one small white circle polyp, located in right of the image",0.8552886819736889,0.8843674598584998,15135,13218,0,500,574,20265921,30
+ColonDB,Kvasir,original,283.png,283.png,"one small white circle polyp, located in bottom right of the image",0.8838262067608129,0.9170005639664343,9032,11291,0,500,574,20266921,30
+ColonDB,Kvasir,original,284.png,284.png,"one small white octagon polyp, located in bottom right of the image",0.7686696340257171,0.8035861183831551,17819,14533,0,500,574,20266921,30
+ColonDB,Kvasir,original,285.png,285.png,"two small white round polyp, located in bottom right, bottom right of the image",0.90139397730319,0.92620269370096,22490,22274,0,500,574,20266921,30
+ColonDB,Kvasir,original,286.png,286.png,"one medium white round polyp, located in bottom right of the image",0.5615738467972144,0.5806155018097197,34433,20566,0,500,574,20266921,30
+ColonDB,Kvasir,original,287.png,287.png,"one medium white round polyp, located in right of the image",0.6277453176601002,0.653715150728261,26654,16647,0,500,574,20266921,30
+ColonDB,Kvasir,original,288.png,288.png,"one medium white round polyp, located in right of the image",0.6562555614878092,0.678484995560666,29169,15783,0,500,574,20266921,30
+ColonDB,Kvasir,original,289.png,289.png,"one medium white round polyp, located in right of the image",0.7326843158380791,0.7566508828091846,31830,20146,0,500,574,20266921,30
+ColonDB,Kvasir,original,29.png,29.png,"one medium white circle polyp, located in right of the image",0.43054543245869775,0.45232640459933615,24381,41475,0,500,574,20266921,30
+ColonDB,Kvasir,original,290.png,290.png,"one small white a circle polyp, located in right of the image",0.7297483911950727,0.754492234442297,20948,15259,0,500,574,20266921,30
+ColonDB,Kvasir,original,291.png,291.png,"one small white a circle polyp, located in right of the image",0.6190320684475213,0.6416698394551718,20768,9854,0,500,574,20266921,30
+ColonDB,Kvasir,original,292.png,292.png,"one small white circle polyp, located in top of the image",0.0,0.0,14204,6741,0,500,574,20266921,30
+ColonDB,Kvasir,original,293.png,293.png,"one small white circle polyp, located in center of the image",0.3367131893912283,0.37927476148883804,20529,4620,0,500,574,20266921,30
+ColonDB,Kvasir,original,294.png,294.png,"one medium white circle polyp, located in right of the image",0.6475374732334047,0.6753951165672922,23902,13458,0,500,574,20266921,30
+ColonDB,Kvasir,original,295.png,295.png,"one medium white round polyp, located in right of the image",0.6249126442875389,0.6490747408480357,26867,14630,0,500,574,20266921,30
+ColonDB,Kvasir,original,296.png,296.png,"one medium white oval polyp, located in right of the image",0.6999386082120544,0.722823403344557,35367,20015,0,500,574,20266921,30
+ColonDB,Kvasir,original,297.png,297.png,"one small white round polyp, located in right of the image",0.7484554280670785,0.7735655280749636,22938,14451,0,500,574,20266921,30
+ColonDB,Kvasir,original,298.png,298.png,"one small white circle polyp, located in right of the image",0.0,0.0,14614,0,0,500,574,20266921,30
+ColonDB,Kvasir,original,299.png,299.png,"one small white round polyp, located in right of the image",0.6810172272354389,0.7105218411356979,19268,11207,0,500,574,20266921,30
+ColonDB,Kvasir,original,3.png,3.png,"one small white circle polyp, located in bottom left of the image",0.65579811736431,0.6876375106033222,14597,10368,0,500,574,20266921,30
+ColonDB,Kvasir,original,301.png,301.png,"one large white a circle polyp, located in center of the image",0.8536110697812825,0.8714486839819391,92374,75651,0,500,574,20266921,30
+ColonDB,Kvasir,original,303.png,303.png,"one large white round polyp, located in center of the image",0.7886307418755865,0.7996333073236829,150083,154739,0,500,574,20266921,30
+ColonDB,Kvasir,original,304.png,304.png,"one large white round polyp, located in center of the image",0.8899917163001473,0.9024317604629701,141911,124878,0,500,574,20266921,30
+ColonDB,Kvasir,original,305.png,305.png,"one large white round polyp, located in center of the image",0.8484650207326816,0.8600460474149442,137169,125701,0,500,574,20266921,30
+ColonDB,Kvasir,original,306.png,306.png,"nineteen large white round polyp, located in right, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left of the image",0.7783900640074605,0.7908594465399289,114977,120933,0,500,574,20266921,30
+ColonDB,Kvasir,original,307.png,307.png,"one medium white round polyp, located in right of the image",0.5777907897909276,0.5983918368387571,82531,33601,0,500,574,20266921,30
+ColonDB,Kvasir,original,308.png,308.png,"one large white circle polyp, located in center of the image",0.8030065736600244,0.8194252549177485,112080,82028,0,500,574,20266921,30
+ColonDB,Kvasir,original,309.png,309.png,"one medium white circle polyp, located in center of the image",0.5048979591836734,0.5340357961538732,65893,22307,0,500,574,20266921,30
+ColonDB,Kvasir,original,31.png,31.png,"one small white circle polyp, located in bottom of the image",0.9508468197214904,0.9759636824160242,12703,13867,0,500,574,20266921,30
+ColonDB,Kvasir,original,310.png,310.png,"one large yellow round polyp, located in center of the image",0.9466910340751622,0.9574302075773304,181248,167305,0,500,574,20266921,30
+ColonDB,Kvasir,original,311.png,311.png,"two large white round polyp, located in right, top left of the image",0.7343503815275082,0.7515743102321333,115797,70166,0,500,574,20266921,30
+ColonDB,Kvasir,original,312.png,312.png,"two large orange round polyp, located in right, top left of the image",0.8401614221495709,0.8573081734750926,111933,83827,0,500,574,20266921,30
+ColonDB,Kvasir,original,313.png,313.png,"one medium white circle polyp, located in right of the image",0.6987162932016711,0.7180310930328305,85611,46039,0,500,574,20266921,30
+ColonDB,Kvasir,original,314.png,314.png,"one large white octagon polyp, located in right of the image",0.6959281313461605,0.7121396849211985,94431,50834,0,500,574,20267921,30
+ColonDB,Kvasir,original,315.png,315.png,"one medium white circle polyp, located in right of the image",0.7762064440880595,0.796149603288881,71306,45297,0,500,574,20267921,30
+ColonDB,Kvasir,original,316.png,316.png,"one medium white circle polyp, located in left of the image",0.7826581961427238,0.8004947520119347,51677,36157,0,500,574,20267921,30
+ColonDB,Kvasir,original,317.png,317.png,"one large white round polyp, located in right of the image",0.854606978421257,0.8709584770829312,89972,72271,0,500,574,20267921,30
+ColonDB,Kvasir,original,318.png,318.png,"four large white round polyp, located in center, top left, center, left of the image",0.8605276509386098,0.8744345233310735,109978,87122,0,500,574,20267921,30
+ColonDB,Kvasir,original,319.png,319.png,"one large white round polyp, located in right of the image",0.8259351223592835,0.8424434205886948,88341,62281,0,500,574,20267921,30
+ColonDB,Kvasir,original,32.png,32.png,"one medium white circle polyp, located in bottom of the image",0.9325607422650637,0.9531120929620767,26280,29118,0,500,574,20267921,30
+ColonDB,Kvasir,original,320.png,320.png,"two medium white octagon polyp, located in right, top left of the image",0.656476357946021,0.6786267167066589,83194,40780,0,500,574,20267921,30
+ColonDB,Kvasir,original,321.png,321.png,"one medium yellow round polyp, located in bottom of the image",0.8487558440435532,0.872467717810173,83392,78525,0,500,574,20267921,30
+ColonDB,Kvasir,original,322.png,322.png,"one large red round polyp, located in center of the image",0.9164233349900597,0.9282147613086004,134986,122550,0,500,574,20267921,30
+ColonDB,Kvasir,original,323.png,323.png,"one medium red triangular polyp, located in left of the image",0.37213974362518776,0.386232450501916,78930,29583,0,500,574,20267921,30
+ColonDB,Kvasir,original,325.png,325.png,"one medium brown circle polyp, located in top of the image",0.06055753693864182,0.07437607422367809,51624,44549,0,500,574,20267921,30
+ColonDB,Kvasir,original,326.png,326.png,"one medium brown circle polyp, located in top of the image",0.8131436327224062,0.830796899543733,44476,60883,0,500,574,20267921,30
+ColonDB,Kvasir,original,327.png,327.png,"one medium white circle polyp, located in top of the image",0.7588486544071525,0.7723176210195418,42568,57871,0,500,574,20267921,30
+ColonDB,Kvasir,original,328.png,328.png,"one medium white circle polyp, located in top of the image",0.8780480593683245,0.8933579363938396,63444,71847,0,500,574,20267921,30
+ColonDB,Kvasir,original,329.png,329.png,"one medium white circle polyp, located in top of the image",0.9467938468324419,0.9647493528445957,54796,54026,0,500,574,20267921,30
+ColonDB,Kvasir,original,33.png,33.png,"one small white circle polyp, located in bottom right of the image",0.9473406535430474,0.9732808462424085,14440,15887,0,500,574,20267921,30
+ColonDB,Kvasir,original,330.png,330.png,"one large white round polyp, located in top of the image",0.94568904314901,0.9587866796820067,102053,100779,0,500,574,20267921,30
+ColonDB,Kvasir,original,331.png,331.png,"one medium red a circle polyp, located in left of the image",0.9689171460288627,0.9823319902048865,80842,77702,0,500,574,20267921,30
+ColonDB,Kvasir,original,332.png,332.png,"one large yellow round polyp, located in center of the image",0.9319510968221683,0.9476474279506555,120843,107772,0,500,574,20267921,30
+ColonDB,Kvasir,original,333.png,333.png,"one medium yellow round polyp, located in left of the image",0.9633308776349248,0.9781972103609222,64781,61456,0,500,574,20267921,30
+ColonDB,Kvasir,original,334.png,334.png,"two medium yellow round polyp, located in left, top left of the image",0.9433275370897924,0.9575641777364776,67235,67910,0,500,574,20267921,30
+ColonDB,Kvasir,original,335.png,335.png,"one large yellow round polyp, located in center of the image",0.9457126521733068,0.9580124784298829,107501,107632,0,500,574,20267921,30
+ColonDB,Kvasir,original,336.png,336.png,"one large yellow round polyp, located in center of the image",0.9635450151201276,0.9754895724434254,105809,104176,0,500,574,20267921,30
+ColonDB,Kvasir,original,337.png,337.png,"one large orange round polyp, located in center of the image",0.894625214387516,0.9078073333754451,110181,96804,0,500,574,20267921,30
+ColonDB,Kvasir,original,338.png,338.png,"one large yellow round polyp, located in center of the image",0.9665017288385075,0.977946930737802,106283,109758,0,500,574,20267921,30
+ColonDB,Kvasir,original,339.png,339.png,"one large yellow round polyp, located in center of the image",0.9657608837245656,0.9784436550700955,96322,95593,0,500,574,20267921,30
+ColonDB,Kvasir,original,34.png,34.png,"one small white oval polyp, located in left of the image",0.9183634109381458,0.946588925721225,18579,17716,0,500,574,20267921,30
+ColonDB,Kvasir,original,340.png,340.png,"ten medium brown round polyp, located in bottom, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom left, bottom, bottom left of the image",0.8975235446721127,0.9202555298029522,79130,76213,0,500,574,20267921,30
+ColonDB,Kvasir,original,341.png,341.png,"one small white circle polyp, located in top of the image",0.0,0.0,1249,0,0,500,574,20267921,30
+ColonDB,Kvasir,original,342.png,342.png,"one small green circle polyp, located in top of the image",0.0,0.0,856,0,0,500,574,20267921,30
+ColonDB,Kvasir,original,343.png,343.png,"one small white square polyp, located in top of the image",0.31107719699860104,0.39033183647020786,3604,4259,0,500,574,20267921,30
+ColonDB,Kvasir,original,344.png,344.png,"one small white square polyp, located in top of the image",0.8207920792079207,0.8763405757019115,3044,3016,0,500,574,20268921,30
+ColonDB,Kvasir,original,345.png,345.png,"one small white octagon polyp, located in top of the image",0.0,0.0,2295,1718,0,500,574,20268921,30
+ColonDB,Kvasir,original,346.png,346.png,"one small white circle polyp, located in top right of the image",0.0,0.0,5744,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,347.png,347.png,"one small white circle polyp, located in right of the image",0.47417864742824517,0.5016726557713278,6848,12419,0,500,574,20268921,30
+ColonDB,Kvasir,original,348.png,348.png,"one small white circle polyp, located in center of the image",0.31340353382116726,0.3376085080958549,5281,17131,0,500,574,20268921,30
+ColonDB,Kvasir,original,349.png,349.png,"one small white circle polyp, located in right of the image",0.0,0.0,4162,6163,0,500,574,20268921,30
+ColonDB,Kvasir,original,35.png,35.png,"one medium white circle polyp, located in center of the image",0.8988214689677819,0.9207648256992418,25224,29590,0,500,574,20268921,30
+ColonDB,Kvasir,original,350.png,350.png,"one small white square polyp, located in bottom right of the image",0.0,0.0,4388,2530,0,500,574,20268921,30
+ColonDB,Kvasir,original,351.png,351.png,"one small white square polyp, located in center of the image",0.0,0.0,2430,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,352.png,352.png,"one small black square polyp, located in center of the image",0.0,0.0,2341,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,353.png,353.png,"one small black square polyp, located in center of the image",0.0,0.0,1838,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,354.png,354.png,"one small black square polyp, located in center of the image",0.0,0.0,1791,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,355.png,355.png,"one small black square polyp, located in center of the image",0.0,0.0,1394,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,356.png,356.png,"one small white square polyp, located in center of the image",0.0,0.0,1331,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,357.png,357.png,"one small white square polyp, located in center of the image",0.0,0.0,1244,1770,0,500,574,20268921,30
+ColonDB,Kvasir,original,358.png,358.png,"one small black square polyp, located in center of the image",0.0,0.0,1147,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,359.png,359.png,"one small black square polyp, located in center of the image",0.0,0.0,1191,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,36.png,36.png,"one small white round polyp, located in bottom of the image",0.9458095835492405,0.9726389825781011,19213,17454,0,500,574,20268921,30
+ColonDB,Kvasir,original,361.png,361.png,"one small brown circle polyp, located in top of the image",0.035211267605633804,0.05312541905151577,9765,175,0,500,574,20268921,30
+ColonDB,Kvasir,original,362.png,362.png,"one small brown circle polyp, located in top of the image",0.1999324552516042,0.2528559017666573,7397,1486,0,500,574,20268921,30
+ColonDB,Kvasir,original,363.png,363.png,"one small red circle polyp, located in center of the image",0.7627249854848074,0.8171478432938457,5195,5139,0,500,574,20268921,30
+ColonDB,Kvasir,original,364.png,364.png,"one small white circle polyp, located in center of the image",0.8858028852635836,0.941808498497603,3596,3821,0,500,574,20268921,30
+ColonDB,Kvasir,original,365.png,365.png,"one small white circle polyp, located in center of the image",0.8566488978533352,0.9215153595612446,3430,3511,0,500,574,20268921,30
+ColonDB,Kvasir,original,366.png,366.png,"one small white circle polyp, located in center of the image",0.5367809180196432,0.5779296871368912,3279,6699,0,500,574,20268921,30
+ColonDB,Kvasir,original,367.png,367.png,"one small white circle polyp, located in center of the image",0.8067465321563683,0.8712134234311208,3424,2920,0,500,574,20268921,30
+ColonDB,Kvasir,original,368.png,368.png,"one small white circle polyp, located in center of the image",0.4882337729506077,0.6176930364043246,2923,944,0,500,574,20268921,30
+ColonDB,Kvasir,original,369.png,369.png,"one small white circle polyp, located in center of the image",0.8539019963702359,0.9227782788364384,2438,1970,0,500,574,20268921,30
+ColonDB,Kvasir,original,37.png,37.png,"one small white circle polyp, located in bottom right of the image",0.937152604181984,0.9652719010651755,16369,17634,0,500,574,20268921,30
+ColonDB,Kvasir,original,370.png,370.png,"one small white circle polyp, located in center of the image",0.3671114316624594,0.4786738486812737,2264,509,0,500,574,20268921,30
+ColonDB,Kvasir,original,371.png,371.png,"one small yellow circle polyp, located in center of the image",0.0,0.0,1733,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,372.png,372.png,"one small white circle polyp, located in center of the image",0.0,0.0,1799,0,0,500,574,20268921,30
+ColonDB,Kvasir,original,373.png,373.png,"one small white circle polyp, located in center of the image",0.0,0.0,1969,332,0,500,574,20268921,30
+ColonDB,Kvasir,original,374.png,374.png,"one small white circle polyp, located in center of the image",0.0,0.0,2064,120,0,500,574,20269921,30
+ColonDB,Kvasir,original,375.png,375.png,"one small white circle polyp, located in center of the image",0.0,0.0,2056,0,0,500,574,20269921,30
+ColonDB,Kvasir,original,376.png,376.png,"one small white circle polyp, located in center of the image",0.5153410783437593,0.6074683071960335,2265,1092,0,500,574,20269921,30
+ColonDB,Kvasir,original,377.png,377.png,"one small white circle polyp, located in center of the image",0.0,0.0,2531,0,0,500,574,20269921,30
+ColonDB,Kvasir,original,378.png,378.png,"one small white circle polyp, located in center of the image",0.0,0.0,2316,0,0,500,574,20269921,30
+ColonDB,Kvasir,original,379.png,379.png,"one small white circle polyp, located in center of the image",0.0,0.0,1989,0,0,500,574,20269921,30
+ColonDB,Kvasir,original,38.png,38.png,"one small white circle polyp, located in center of the image",0.9355474127888506,0.9578993994470969,22597,24616,0,500,574,20269921,30
+ColonDB,Kvasir,original,380.png,380.png,"one small yellow square polyp, located in center of the image",0.0,0.0,2085,580,0,500,574,20269921,30
+ColonDB,Kvasir,original,39.png,39.png,"one small white square polyp, located in center of the image",0.6588717248442434,0.7059066195450083,3860,7857,0,500,574,20269921,30
+ColonDB,Kvasir,original,4.png,4.png,"one small white circle polyp, located in bottom of the image",0.7100628604083329,0.7499272982722864,9811,9438,0,500,574,20269921,30
+ColonDB,Kvasir,original,40.png,40.png,"one small white circle polyp, located in center of the image",0.8178183357636766,0.8535044768305646,8693,12566,0,500,574,20269921,30
+ColonDB,Kvasir,original,41.png,41.png,"one small white square polyp, located in center of the image",0.8572694474333818,0.8964560279004322,7522,8277,0,500,574,20269921,30
+ColonDB,Kvasir,original,42.png,42.png,"one small green square polyp, located in top of the image",0.8631116891562347,0.9087735290103635,5395,6907,0,500,574,20269921,30
+ColonDB,Kvasir,original,43.png,43.png,"one small white oval polyp, located in center of the image",0.8794205368555603,0.9220098284639707,7337,9092,0,500,574,20269921,30
+ColonDB,Kvasir,original,44.png,44.png,"one small white square polyp, located in center of the image",0.6739231125521075,0.718176322465809,3029,5607,0,500,574,20269921,30
+ColonDB,Kvasir,original,45.png,45.png,"one small white oval polyp, located in top of the image",0.8624982644513353,0.8987723609178405,10284,11323,0,500,574,20269921,30
+ColonDB,Kvasir,original,46.png,46.png,"one small white circle polyp, located in top of the image",0.8325152961742756,0.8760666484743695,6390,8483,0,500,574,20269921,30
+ColonDB,Kvasir,original,47.png,47.png,"one small white square polyp, located in center of the image",0.8527946371953982,0.9009304761521124,5040,5999,0,500,574,20269921,30
+ColonDB,Kvasir,original,48.png,48.png,"one small white circle polyp, located in center of the image",0.8270676691729323,0.8716689455801796,7044,6788,0,500,574,20269921,30
+ColonDB,Kvasir,original,49.png,49.png,"one small orange round polyp, located in center of the image",0.8928197174833382,0.925820905100162,11435,12422,0,500,574,20269921,30
+ColonDB,Kvasir,original,5.png,5.png,"one small white a circle polyp, located in bottom of the image",0.7858999688052407,0.8227526465051902,7753,11481,0,500,574,20269921,30
+ColonDB,Kvasir,original,51.png,51.png,"one small white square polyp, located in center of the image",0.5485714285714286,0.6001370581003775,2352,6223,0,500,574,20269921,30
+ColonDB,Kvasir,original,53.png,53.png,"one small green square polyp, located in top of the image",0.7647185680396809,0.8129675445812353,4047,5227,0,500,574,20269921,30
+ColonDB,Kvasir,original,54.png,54.png,"one small white square polyp, located in center of the image",0.8097287184284377,0.8635473590891549,4496,6194,0,500,574,20269921,30
+ColonDB,Kvasir,original,56.png,56.png,"one small green square polyp, located in center of the image",0.8295888736053798,0.8904846589124142,2906,3637,0,500,574,20269921,30
+ColonDB,Kvasir,original,57.png,57.png,"one small white circle polyp, located in left of the image",0.8456009360895972,0.8870561413514014,9500,8447,0,500,574,20269921,30
+ColonDB,Kvasir,original,58.png,58.png,"one small white circle polyp, located in center of the image",0.8803915290673741,0.9146475065593337,11408,10455,0,500,574,20269921,30
+ColonDB,Kvasir,original,59.png,59.png,"one small white circle polyp, located in center of the image",0.861817377846562,0.8996733131872682,8930,9162,0,500,574,20269921,30
+ColonDB,Kvasir,original,6.png,6.png,"one small white circle polyp, located in center of the image",0.9310198899703767,0.9725064975139543,5524,6291,0,500,574,20269921,30
+ColonDB,Kvasir,original,60.png,60.png,"one small white square polyp, located in center of the image",0.7857202435565935,0.8363608047002459,5104,6885,0,500,574,20269921,30
+ColonDB,Kvasir,original,61.png,61.png,"one small yellow circle polyp, located in right of the image",0.8021173286635358,0.8316925352641414,11408,13718,0,500,574,20269921,30
+ColonDB,Kvasir,original,62.png,62.png,"one medium white round polyp, located in bottom right of the image",0.9358273718775654,0.9516717862417653,42977,42293,0,500,574,20269921,30
+ColonDB,Kvasir,original,63.png,63.png,"one medium white round polyp, located in bottom of the image",0.9201017547502855,0.9371949404936084,36802,40246,0,500,574,20270921,30
+ColonDB,Kvasir,original,64.png,64.png,"one medium white oval polyp, located in bottom of the image",0.9011274672792673,0.9219195391595072,32731,33435,0,500,574,20270921,30
+ColonDB,Kvasir,original,65.png,65.png,"one medium white round polyp, located in right of the image",0.891925967018004,0.9148434085617987,29739,29748,0,500,574,20270921,30
+ColonDB,Kvasir,original,66.png,66.png,"one small white oval polyp, located in right of the image",0.9409510290986516,0.964035400314441,20657,21613,0,500,574,20270921,30
+ColonDB,Kvasir,original,67.png,67.png,"one small white oval polyp, located in right of the image",0.932521916302512,0.9578560063237428,17457,19844,0,500,574,20270921,30
+ColonDB,Kvasir,original,68.png,68.png,"one small white oval polyp, located in right of the image",0.8874939973931536,0.915672856721517,14013,15141,0,500,574,20270921,30
+ColonDB,Kvasir,original,69.png,69.png,"one small white oval polyp, located in bottom right of the image",0.879768115942029,0.9135741223956607,8747,8503,0,500,574,20270921,30
+ColonDB,Kvasir,original,7.png,7.png,"one small white circle polyp, located in center of the image",0.8934880498787668,0.9393579527346639,5746,5802,0,500,574,20270921,30
+ColonDB,Kvasir,original,70.png,70.png,"one small white round polyp, located in bottom right of the image",0.8185368393647487,0.8622621665600197,4756,6767,0,500,574,20270921,30
+ColonDB,Kvasir,original,71.png,71.png,"one small brown oval polyp, located in top right of the image",0.0,0.0,5298,5038,0,500,574,20270921,30
+ColonDB,Kvasir,original,72.png,72.png,"one medium white a circle polyp, located in bottom right of the image",0.9168033271906542,0.9382132654105035,27559,31590,0,500,574,20270921,30
+ColonDB,Kvasir,original,73.png,73.png,"one small white oval polyp, located in right of the image",0.9592898075457948,0.9880530319002527,15186,15003,0,500,574,20270921,30
+ColonDB,Kvasir,original,74.png,74.png,"one small white rectangle polyp, located in bottom of the image",0.9140475385828546,0.9573950315426429,4505,4372,0,500,574,20270921,30
+ColonDB,Kvasir,original,75.png,75.png,"one medium white circle polyp, located in bottom right of the image",0.8459192967172218,0.8710142039152796,25301,25205,0,500,574,20270921,30
+ColonDB,Kvasir,original,76.png,76.png,"one small white oval polyp, located in right of the image",0.9367757153112501,0.9623000365637067,20237,18767,0,500,574,20270921,30
+ColonDB,Kvasir,original,77.png,77.png,"one small white circle polyp, located in center of the image",0.924676085206061,0.9641756187988386,6778,6883,0,500,574,20270921,30
+ColonDB,Kvasir,original,78.png,78.png,"one small white circle polyp, located in right of the image",0.7951626127357201,0.8392514472492167,7960,6676,0,500,574,20270921,30
+ColonDB,Kvasir,original,79.png,79.png,"one small white circle polyp, located in center of the image",0.8770243443736286,0.9277637325862536,4734,4837,0,500,574,20270921,30
+ColonDB,Kvasir,original,8.png,8.png,"one small white circle polyp, located in center of the image",0.8666890530557421,0.9144474198471789,5803,6109,0,500,574,20270921,30
+ColonDB,Kvasir,original,80.png,80.png,"one small white circle polyp, located in top of the image",0.004123711340206186,0.017253051535431833,2904,6,0,500,574,20270921,30
+ColonDB,Kvasir,original,81.png,81.png,"one small white circle polyp, located in top of the image",0.5779927448609432,0.6505260935222414,2932,1203,0,500,574,20270921,30
+ColonDB,Kvasir,original,82.png,82.png,"one small white octagon polyp, located in top right of the image",0.6737922188969645,0.7466206138566658,3100,1578,0,500,574,20270921,30
+ColonDB,Kvasir,original,83.png,83.png,"one small white circle polyp, located in right of the image",0.7956935403104657,0.8812837759253579,2020,1974,0,500,574,20270921,30
+ColonDB,Kvasir,original,84.png,84.png,"one small white square polyp, located in top right of the image",0.8707653701380176,0.9314538327101988,2985,3391,0,500,574,20270921,30
+ColonDB,Kvasir,original,85.png,85.png,"one small white circle polyp, located in center of the image",0.8854203618304364,0.9455695476786491,2616,3022,0,500,574,20270921,30
+ColonDB,Kvasir,original,86.png,86.png,"one small white circle polyp, located in center of the image",0.5590327169274538,0.6322420950472479,2690,1528,0,500,574,20270921,30
+ColonDB,Kvasir,original,87.png,87.png,"one small white square polyp, located in center of the image",0.7668034080151467,0.8295823379395849,2432,3906,0,500,574,20270921,30
+ColonDB,Kvasir,original,88.png,88.png,"one small white circle polyp, located in center of the image",0.48439262880782247,0.56867331932867,2015,644,0,500,574,20270921,30
+ColonDB,Kvasir,original,89.png,89.png,"one small white circle polyp, located in top of the image",0.0,0.0,1674,1462,0,500,574,20270921,30
+ColonDB,Kvasir,original,9.png,9.png,"one small white circle polyp, located in top of the image",0.9131365652240404,0.9501554239147618,6195,6883,0,500,574,20270921,30
+ColonDB,Kvasir,original,90.png,90.png,"one small white circle polyp, located in center of the image",0.43418158969525605,0.5365652932636975,2490,693,0,500,574,20270921,30
+ColonDB,Kvasir,original,91.png,91.png,"one small white circle polyp, located in right of the image",0.10656753407682776,0.16927196948595594,1452,162,0,500,574,20270921,30
+ColonDB,Kvasir,original,92.png,92.png,"one small white square polyp, located in right of the image",0.0,0.0,1752,372,0,500,574,20271921,30
+ColonDB,Kvasir,original,93.png,93.png,"one small white circle polyp, located in right of the image",0.8187305295950156,0.8670655338962978,5273,4999,0,500,574,20271921,30
+ColonDB,Kvasir,original,94.png,94.png,"one small white circle polyp, located in top right of the image",0.24098733354985385,0.3159953394134419,2708,371,0,500,574,20271921,30
+ColonDB,Kvasir,original,95.png,95.png,"one small white circle polyp, located in right of the image",0.8911388168354113,0.9316437559809134,5454,6497,0,500,574,20271921,30
+ColonDB,Kvasir,original,96.png,96.png,"one small white circle polyp, located in right of the image",0.9084528532194079,0.9551652265520105,6957,6151,0,500,574,20271921,30
+ColonDB,Kvasir,original,97.png,97.png,"one small white circle polyp, located in center of the image",0.9151520372125075,0.9614201265371537,5638,5971,0,500,574,20271921,30
+ColonDB,Kvasir,original,98.png,98.png,"one small white oval polyp, located in bottom right of the image",0.9048484623659903,0.9460187062665607,13307,13650,0,500,574,20271921,30
+ColonDB,Kvasir,original,99.png,99.png,"one small white a circle polyp, located in bottom right of the image",0.8896093370076187,0.9267459364057332,18606,18408,0,500,574,20271921,30

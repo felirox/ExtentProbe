@@ -1,0 +1,1006 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BTMRI,BTMRI,underdescriptive,100.png,100.png,A tumor is visible in the brain scan.,0.0,0.0,2443,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1004.png,1004.png,A tumor is visible in the brain scan.,0.0,0.0,1457,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1007.png,1007.png,A tumor is visible in the brain scan.,0.0,0.0,1399,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1008.png,1008.png,A tumor is visible in the brain scan.,0.0,0.0,2065,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1011.png,1011.png,A tumor is visible in the brain scan.,0.0,0.0,1337,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1015.png,1015.png,A tumor is visible in the brain scan.,0.0,0.0,1878,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1016.png,1016.png,A tumor is visible in the brain scan.,0.0,0.0,1619,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,102.png,102.png,A tumor is visible in the brain scan.,0.0,0.0,4753,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1023.png,1023.png,A tumor is visible in the brain scan.,0.0,0.0,3635,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1027.png,1027.png,A tumor is visible in the brain scan.,0.0,0.0,2091,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1029.png,1029.png,A tumor is visible in the brain scan.,0.0,0.0,455,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1031.png,1031.png,A tumor is visible in the brain scan.,0.0,0.0,2834,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1035.png,1035.png,A tumor is visible in the brain scan.,0.8052631578947368,0.8693392873651619,3632,2448,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1037.png,1037.png,A tumor is visible in the brain scan.,0.6083881980004877,0.66570494536216,5707,2495,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1039.png,1039.png,A tumor is visible in the brain scan.,0.6681053085886923,0.7225152759495208,4626,2325,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1040.png,1040.png,A tumor is visible in the brain scan.,0.5114695340501793,0.5753349834308026,4153,1427,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1041.png,1041.png,A tumor is visible in the brain scan.,0.5041358293426208,0.6195327035714049,1718,579,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1047.png,1047.png,A tumor is visible in the brain scan.,0.6605351170568562,0.7297026296318792,4005,1975,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1053.png,1053.png,A tumor is visible in the brain scan.,0.0,0.0,3494,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1054.png,1054.png,A tumor is visible in the brain scan.,0.0,0.0,3366,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1057.png,1057.png,A tumor is visible in the brain scan.,0.0,0.0,3567,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1060.png,1060.png,A tumor is visible in the brain scan.,0.0,0.0,3619,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1061.png,1061.png,A tumor is visible in the brain scan.,0.0,0.0,1709,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1069.png,1069.png,A tumor is visible in the brain scan.,0.0,0.0,1614,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1072.png,1072.png,A tumor is visible in the brain scan.,0.0,0.0,341,0,0,256,256,20260921,30
+BTMRI,BTMRI,underdescriptive,1073.png,1073.png,A tumor is visible in the brain scan.,0.0,0.0,362,0,0,256,256,20260921,30
+BTMRI,BTMRI,underdescriptive,1074.png,1074.png,A tumor is visible in the brain scan.,0.0,0.0,1496,0,0,256,256,20260921,30
+BTMRI,BTMRI,underdescriptive,1078.png,1078.png,A tumor is visible in the brain scan.,0.0,0.0,3952,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,108.png,108.png,A tumor is visible in the brain scan.,0.0,0.0,8352,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1084.png,1084.png,A tumor is visible in the brain scan.,0.0,0.0,1331,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1085.png,1085.png,A tumor is visible in the brain scan.,0.0,0.0,1851,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1089.png,1089.png,A tumor is visible in the brain scan.,0.0,0.0,4128,0,0,512,512,20260921,30
+BTMRI,BTMRI,underdescriptive,1092.png,1092.png,A tumor is visible in the brain scan.,0.0,0.0,2820,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1093.png,1093.png,A tumor is visible in the brain scan.,0.0,0.0,2022,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1096.png,1096.png,A tumor is visible in the brain scan.,0.0,0.0,1954,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1103.png,1103.png,A tumor is visible in the brain scan.,0.0,0.0,3576,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1107.png,1107.png,A tumor is visible in the brain scan.,0.0,0.0,1653,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1111.png,1111.png,A tumor is visible in the brain scan.,0.0,0.0,2171,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1113.png,1113.png,A tumor is visible in the brain scan.,0.0,0.0,1724,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1114.png,1114.png,A tumor is visible in the brain scan.,0.0,0.0,2713,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1118.png,1118.png,A tumor is visible in the brain scan.,0.0,0.0,1794,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1120.png,1120.png,A tumor is visible in the brain scan.,0.0,0.0,2324,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1123.png,1123.png,A tumor is visible in the brain scan.,0.0,0.0,2131,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1124.png,1124.png,A tumor is visible in the brain scan.,0.0,0.0,2360,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1125.png,1125.png,A tumor is visible in the brain scan.,0.36267823930564164,0.4363751737025722,2641,585,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1126.png,1126.png,A tumor is visible in the brain scan.,0.4498459431701472,0.5358131336035515,2264,657,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1130.png,1130.png,A tumor is visible in the brain scan.,0.0,0.0,3540,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1134.png,1134.png,A tumor is visible in the brain scan.,0.0,0.0,1421,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1137.png,1137.png,A tumor is visible in the brain scan.,0.0,0.0,2220,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1138.png,1138.png,A tumor is visible in the brain scan.,0.0,0.0,1241,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,114.png,114.png,A tumor is visible in the brain scan.,0.0,0.0,1726,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1140.png,1140.png,A tumor is visible in the brain scan.,0.0,0.0,1791,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1144.png,1144.png,A tumor is visible in the brain scan.,0.0,0.0,1759,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1146.png,1146.png,A tumor is visible in the brain scan.,0.0,0.0,2170,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1148.png,1148.png,A tumor is visible in the brain scan.,0.0,0.0,1554,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1149.png,1149.png,A tumor is visible in the brain scan.,0.0,0.0,1511,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1150.png,1150.png,A tumor is visible in the brain scan.,0.0,0.0,1052,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1156.png,1156.png,A tumor is visible in the brain scan.,0.0,0.0,1880,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1160.png,1160.png,A tumor is visible in the brain scan.,0.8249942356467604,0.9043289438236334,2548,1789,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1163.png,1163.png,A tumor is visible in the brain scan.,0.5237613751263903,0.5980362293102329,4380,1554,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1165.png,1165.png,A tumor is visible in the brain scan.,0.0,0.0,5292,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1169.png,1169.png,A tumor is visible in the brain scan.,0.0,0.0,3637,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,117.png,117.png,A tumor is visible in the brain scan.,0.49035971223021585,0.5240382513723018,10381,3519,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1170.png,1170.png,A tumor is visible in the brain scan.,0.0,0.0,4301,0,0,512,512,20261921,30
+BTMRI,BTMRI,underdescriptive,1177.png,1177.png,A tumor is visible in the brain scan.,0.47003682624707066,0.5588694740442364,2285,702,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1178.png,1178.png,A tumor is visible in the brain scan.,0.10903974674639465,0.15757766418619937,2688,155,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1179.png,1179.png,A tumor is visible in the brain scan.,0.0,0.0,2504,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1189.png,1189.png,A tumor is visible in the brain scan.,0.0,0.0,1222,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1192.png,1192.png,A tumor is visible in the brain scan.,0.0,0.0,2420,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,121.png,121.png,A tumor is visible in the brain scan.,0.0,0.0,5424,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1211.png,1211.png,A tumor is visible in the brain scan.,0.0,0.0,3735,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,122.png,122.png,A tumor is visible in the brain scan.,0.5126954525892985,0.5656577353098109,5034,1937,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1223.png,1223.png,A tumor is visible in the brain scan.,0.0,0.0,1789,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1225.png,1225.png,A tumor is visible in the brain scan.,0.0,0.0,1226,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1239.png,1239.png,A tumor is visible in the brain scan.,0.0,0.0,1517,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,124.png,124.png,A tumor is visible in the brain scan.,0.0,0.0,4341,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1241.png,1241.png,A tumor is visible in the brain scan.,0.0,0.0,1480,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1243.png,1243.png,A tumor is visible in the brain scan.,0.0,0.0,1889,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1246.png,1246.png,A tumor is visible in the brain scan.,0.0,0.0,1615,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1247.png,1247.png,A tumor is visible in the brain scan.,0.0,0.0,2731,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1248.png,1248.png,A tumor is visible in the brain scan.,0.0,0.0,3118,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1249.png,1249.png,A tumor is visible in the brain scan.,0.0,0.0,2841,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1250.png,1250.png,A tumor is visible in the brain scan.,0.0,0.0,2077,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1251.png,1251.png,A tumor is visible in the brain scan.,0.0,0.0,1252,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1252.png,1252.png,A tumor is visible in the brain scan.,0.0,0.0,1462,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1253.png,1253.png,A tumor is visible in the brain scan.,0.0,0.0,1592,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1254.png,1254.png,A tumor is visible in the brain scan.,0.0,0.0,1418,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1267.png,1267.png,A tumor is visible in the brain scan.,0.0,0.0,490,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1273.png,1273.png,A tumor is visible in the brain scan.,0.0,0.0,1365,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1279.png,1279.png,A tumor is visible in the brain scan.,0.0,0.0,5118,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,128.png,128.png,A tumor is visible in the brain scan.,0.0,0.0,6392,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1280.png,1280.png,A tumor is visible in the brain scan.,0.0,0.0,6210,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1281.png,1281.png,A tumor is visible in the brain scan.,0.0,0.0,5583,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1282.png,1282.png,A tumor is visible in the brain scan.,0.0,0.0,3881,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1283.png,1283.png,A tumor is visible in the brain scan.,0.0,0.0,1630,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,1293.png,1293.png,A tumor is visible in the brain scan.,0.0,0.0,1355,0,0,512,512,20262921,30
+BTMRI,BTMRI,underdescriptive,13.png,13.png,A tumor is visible in the brain scan.,0.9234690455429606,0.966841903352645,8000,6909,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1309.png,1309.png,A tumor is visible in the brain scan.,0.6185452526374237,0.7495152842102469,1244,557,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,131.png,131.png,A tumor is visible in the brain scan.,0.0,0.0,4760,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1326.png,1326.png,A tumor is visible in the brain scan.,0.0,0.0,1589,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1331.png,1331.png,A tumor is visible in the brain scan.,0.0,0.0,973,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1333.png,1333.png,A tumor is visible in the brain scan.,0.0,0.0,1626,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1334.png,1334.png,A tumor is visible in the brain scan.,0.0,0.0,1717,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1341.png,1341.png,A tumor is visible in the brain scan.,0.0,0.0,2282,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1345.png,1345.png,A tumor is visible in the brain scan.,0.0,0.0,1626,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1346.png,1346.png,A tumor is visible in the brain scan.,0.0,0.0,1027,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1353.png,1353.png,A tumor is visible in the brain scan.,0.0,0.0,4492,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1355.png,1355.png,A tumor is visible in the brain scan.,0.0,0.0,5318,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1361.png,1361.png,A tumor is visible in the brain scan.,0.0,0.0,3021,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1364.png,1364.png,A tumor is visible in the brain scan.,0.0,0.0,3346,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1365.png,1365.png,A tumor is visible in the brain scan.,0.0,0.0,3520,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1367.png,1367.png,A tumor is visible in the brain scan.,0.0,0.0,2098,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1368.png,1368.png,A tumor is visible in the brain scan.,0.0,0.0,1316,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1370.png,1370.png,A tumor is visible in the brain scan.,0.0,0.0,2349,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1371.png,1371.png,A tumor is visible in the brain scan.,0.0,0.0,1901,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1372.png,1372.png,A tumor is visible in the brain scan.,0.0,0.0,1383,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1373.png,1373.png,A tumor is visible in the brain scan.,0.0,0.0,1355,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1378.png,1378.png,A tumor is visible in the brain scan.,0.0,0.0,821,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,138.png,138.png,A tumor is visible in the brain scan.,0.0,0.0,3122,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1380.png,1380.png,A tumor is visible in the brain scan.,0.0,0.0,2729,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1381.png,1381.png,A tumor is visible in the brain scan.,0.0,0.0,829,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1384.png,1384.png,A tumor is visible in the brain scan.,0.0,0.0,1310,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1387.png,1387.png,A tumor is visible in the brain scan.,0.0,0.0,1339,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1388.png,1388.png,A tumor is visible in the brain scan.,0.0,0.0,2065,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1397.png,1397.png,A tumor is visible in the brain scan.,0.0,0.0,4146,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1398.png,1398.png,A tumor is visible in the brain scan.,0.0,0.0,4058,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1399.png,1399.png,A tumor is visible in the brain scan.,0.0,0.0,3737,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1401.png,1401.png,A tumor is visible in the brain scan.,0.0,0.0,2133,0,0,512,512,20263921,30
+BTMRI,BTMRI,underdescriptive,1402.png,1402.png,A tumor is visible in the brain scan.,0.0,0.0,1511,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1406.png,1406.png,A tumor is visible in the brain scan.,0.0,0.0,1181,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1407.png,1407.png,A tumor is visible in the brain scan.,0.0,0.0,1045,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1410.png,1410.png,A tumor is visible in the brain scan.,0.0,0.0,1242,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1411.png,1411.png,A tumor is visible in the brain scan.,0.0,0.0,1130,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1425.png,1425.png,A tumor is visible in the brain scan.,0.0,0.0,1919,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1426.png,1426.png,A tumor is visible in the brain scan.,0.8944752996199942,0.9718513249830694,1731,1690,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1435.png,1435.png,A tumor is visible in the brain scan.,0.0,0.0,3071,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1436.png,1436.png,A tumor is visible in the brain scan.,0.0,0.0,3940,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1437.png,1437.png,A tumor is visible in the brain scan.,0.0,0.0,3192,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1442.png,1442.png,A tumor is visible in the brain scan.,0.0,0.0,2231,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1457.png,1457.png,A tumor is visible in the brain scan.,0.0,0.0,1684,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1458.png,1458.png,A tumor is visible in the brain scan.,0.0,0.0,1801,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1459.png,1459.png,A tumor is visible in the brain scan.,0.0,0.0,2066,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1461.png,1461.png,A tumor is visible in the brain scan.,0.0,0.0,2414,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1464.png,1464.png,A tumor is visible in the brain scan.,0.0,0.0,3584,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1465.png,1465.png,A tumor is visible in the brain scan.,0.0,0.0,3638,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1466.png,1466.png,A tumor is visible in the brain scan.,0.0,0.0,2975,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1472.png,1472.png,A tumor is visible in the brain scan.,0.0,0.0,728,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1477.png,1477.png,A tumor is visible in the brain scan.,0.0,0.0,832,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1480.png,1480.png,A tumor is visible in the brain scan.,0.0,0.0,1408,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1481.png,1481.png,A tumor is visible in the brain scan.,0.0,0.0,1522,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1482.png,1482.png,A tumor is visible in the brain scan.,0.0,0.0,1800,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1483.png,1483.png,A tumor is visible in the brain scan.,0.0,0.0,2059,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1484.png,1484.png,A tumor is visible in the brain scan.,0.0,0.0,1947,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1485.png,1485.png,A tumor is visible in the brain scan.,0.0,0.0,1936,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1488.png,1488.png,A tumor is visible in the brain scan.,0.0,0.0,773,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1490.png,1490.png,A tumor is visible in the brain scan.,0.0,0.0,1532,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1491.png,1491.png,A tumor is visible in the brain scan.,0.0,0.0,790,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1492.png,1492.png,A tumor is visible in the brain scan.,0.0,0.0,719,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1493.png,1493.png,A tumor is visible in the brain scan.,0.0,0.0,2033,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1495.png,1495.png,A tumor is visible in the brain scan.,0.0,0.0,3364,0,0,512,512,20264921,30
+BTMRI,BTMRI,underdescriptive,1496.png,1496.png,A tumor is visible in the brain scan.,0.2176696542893726,0.2789773340281762,3480,425,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1497.png,1497.png,A tumor is visible in the brain scan.,0.0,0.0,3332,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1498.png,1498.png,A tumor is visible in the brain scan.,0.0,0.0,1916,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,150.png,150.png,A tumor is visible in the brain scan.,0.0,0.0,7829,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1509.png,1509.png,A tumor is visible in the brain scan.,0.0,0.0,2990,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1519.png,1519.png,A tumor is visible in the brain scan.,0.7410526315789474,0.8393009381569596,1806,1519,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,152.png,152.png,A tumor is visible in the brain scan.,0.03638338311159381,0.07934060651436817,3616,67,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1529.png,1529.png,A tumor is visible in the brain scan.,0.0,0.0,2032,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1533.png,1533.png,A tumor is visible in the brain scan.,0.0,0.0,1123,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1534.png,1534.png,A tumor is visible in the brain scan.,0.0,0.0,1262,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1535.png,1535.png,A tumor is visible in the brain scan.,0.0,0.0,1604,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1536.png,1536.png,A tumor is visible in the brain scan.,0.0,0.0,1307,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1545.png,1545.png,A tumor is visible in the brain scan.,0.0,0.0,1991,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1546.png,1546.png,A tumor is visible in the brain scan.,0.8821392239500072,0.9420789182672256,3814,3067,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1547.png,1547.png,A tumor is visible in the brain scan.,0.4608849557522124,0.5182563386810902,4348,1302,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1548.png,1548.png,A tumor is visible in the brain scan.,0.4130887081520711,0.47489709593468954,4195,1092,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1551.png,1551.png,A tumor is visible in the brain scan.,0.06379928315412187,0.10330614545969961,2701,89,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1552.png,1552.png,A tumor is visible in the brain scan.,0.0,0.0,1345,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1555.png,1555.png,A tumor is visible in the brain scan.,0.0,0.0,1731,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1559.png,1559.png,A tumor is visible in the brain scan.,0.0,0.0,1326,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,156.png,156.png,A tumor is visible in the brain scan.,0.3308557521541801,0.3770320734762727,12665,2538,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1560.png,1560.png,A tumor is visible in the brain scan.,0.0,0.0,1733,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1563.png,1563.png,A tumor is visible in the brain scan.,0.0,0.0,777,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1564.png,1564.png,A tumor is visible in the brain scan.,0.0,0.0,850,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1574.png,1574.png,A tumor is visible in the brain scan.,0.0,0.0,2069,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1575.png,1575.png,A tumor is visible in the brain scan.,0.11746426351771287,0.17343410194475184,3029,189,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1577.png,1577.png,A tumor is visible in the brain scan.,0.10963687150837989,0.16796368674664228,2707,157,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1579.png,1579.png,A tumor is visible in the brain scan.,0.0,0.0,2458,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1583.png,1583.png,A tumor is visible in the brain scan.,0.0,0.0,5245,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1585.png,1585.png,A tumor is visible in the brain scan.,0.0,0.0,5116,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1587.png,1587.png,A tumor is visible in the brain scan.,0.0,0.0,6712,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1588.png,1588.png,A tumor is visible in the brain scan.,0.0,0.0,8240,0,0,512,512,20265921,30
+BTMRI,BTMRI,underdescriptive,1590.png,1590.png,A tumor is visible in the brain scan.,0.0,0.0,1427,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1591.png,1591.png,A tumor is visible in the brain scan.,0.0,0.0,1687,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1596.png,1596.png,A tumor is visible in the brain scan.,0.0,0.0,1006,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,16.png,16.png,A tumor is visible in the brain scan.,0.0,0.0,684,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1600.png,1600.png,A tumor is visible in the brain scan.,0.0,0.0,1615,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1601.png,1601.png,A tumor is visible in the brain scan.,0.49313087490961677,0.5760887722034879,2078,688,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1619.png,1619.png,A tumor is visible in the brain scan.,0.0,0.0,2407,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1628.png,1628.png,A tumor is visible in the brain scan.,0.0,0.0,996,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1629.png,1629.png,A tumor is visible in the brain scan.,0.8555166374781086,0.9343185188455646,2460,2108,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1630.png,1630.png,A tumor is visible in the brain scan.,0.8203481494000338,0.8877026340278268,3457,2460,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1644.png,1644.png,A tumor is visible in the brain scan.,0.0,0.0,1906,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1645.png,1645.png,A tumor is visible in the brain scan.,0.0,0.0,1802,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1646.png,1646.png,A tumor is visible in the brain scan.,0.0,0.0,2212,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1647.png,1647.png,A tumor is visible in the brain scan.,0.0,0.0,2380,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1648.png,1648.png,A tumor is visible in the brain scan.,0.0,0.0,2300,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1656.png,1656.png,A tumor is visible in the brain scan.,0.0,0.0,737,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1657.png,1657.png,A tumor is visible in the brain scan.,0.0,0.0,610,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1665.png,1665.png,A tumor is visible in the brain scan.,0.0,0.0,769,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1666.png,1666.png,A tumor is visible in the brain scan.,0.0,0.0,1007,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,167.png,167.png,A tumor is visible in the brain scan.,0.8007405693126591,0.8549207165872178,5178,3464,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1678.png,1678.png,A tumor is visible in the brain scan.,0.0,0.0,1996,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1684.png,1684.png,A tumor is visible in the brain scan.,0.0,0.0,1254,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1685.png,1685.png,A tumor is visible in the brain scan.,0.0,0.0,2852,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1686.png,1686.png,A tumor is visible in the brain scan.,0.0,0.0,3894,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1689.png,1689.png,A tumor is visible in the brain scan.,0.0,0.0,2678,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,169.png,169.png,A tumor is visible in the brain scan.,0.31615214994487323,0.3848994881466547,6109,1147,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1696.png,1696.png,A tumor is visible in the brain scan.,0.0,0.0,2267,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1706.png,1706.png,A tumor is visible in the brain scan.,0.0,0.0,2188,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1715.png,1715.png,A tumor is visible in the brain scan.,0.0,0.0,1599,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1716.png,1716.png,A tumor is visible in the brain scan.,0.0,0.0,1833,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1718.png,1718.png,A tumor is visible in the brain scan.,0.0,0.0,2599,0,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1727.png,1727.png,A tumor is visible in the brain scan.,0.2757605495583906,0.3082583574180607,10496,1732,0,512,512,20266921,30
+BTMRI,BTMRI,underdescriptive,1728.png,1728.png,A tumor is visible in the brain scan.,0.0,0.0,11550,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1729.png,1729.png,A tumor is visible in the brain scan.,0.0,0.0,11684,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1730.png,1730.png,A tumor is visible in the brain scan.,0.0,0.0,10912,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1734.png,1734.png,A tumor is visible in the brain scan.,0.0,0.0,3209,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1735.png,1735.png,A tumor is visible in the brain scan.,0.0,0.0,3952,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1736.png,1736.png,A tumor is visible in the brain scan.,0.0,0.0,3791,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,174.png,174.png,A tumor is visible in the brain scan.,0.009877518767285659,0.02357730306488937,5037,25,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1740.png,1740.png,A tumor is visible in the brain scan.,0.0,0.0,1831,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1744.png,1744.png,A tumor is visible in the brain scan.,0.0,0.0,1165,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1746.png,1746.png,A tumor is visible in the brain scan.,0.0,0.0,1393,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1752.png,1752.png,A tumor is visible in the brain scan.,0.0,0.0,1050,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1769.png,1769.png,A tumor is visible in the brain scan.,0.0,0.0,3805,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1771.png,1771.png,A tumor is visible in the brain scan.,0.8042424242424242,0.891446292546192,1870,1430,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1773.png,1773.png,A tumor is visible in the brain scan.,0.0,0.0,4138,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1774.png,1774.png,A tumor is visible in the brain scan.,0.0,0.0,2900,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1776.png,1776.png,A tumor is visible in the brain scan.,0.0,0.0,4789,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1789.png,1789.png,A tumor is visible in the brain scan.,0.0,0.0,482,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1796.png,1796.png,A tumor is visible in the brain scan.,0.46224607129168266,0.5560913359141878,2006,603,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1798.png,1798.png,A tumor is visible in the brain scan.,0.0,0.0,1783,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1807.png,1807.png,A tumor is visible in the brain scan.,0.0,0.0,1836,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1816.png,1816.png,A tumor is visible in the brain scan.,0.0,0.0,1825,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1824.png,1824.png,A tumor is visible in the brain scan.,0.0,0.0,4495,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1825.png,1825.png,A tumor is visible in the brain scan.,0.0,0.0,5851,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1826.png,1826.png,A tumor is visible in the brain scan.,0.0,0.0,5971,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1827.png,1827.png,A tumor is visible in the brain scan.,0.0,0.0,6397,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1829.png,1829.png,A tumor is visible in the brain scan.,0.0,0.0,3866,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,183.png,183.png,A tumor is visible in the brain scan.,0.05136540962288687,0.08691864370136212,2997,79,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1834.png,1834.png,A tumor is visible in the brain scan.,0.0,0.0,2772,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1835.png,1835.png,A tumor is visible in the brain scan.,0.0,0.0,2216,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1843.png,1843.png,A tumor is visible in the brain scan.,0.0,0.0,1677,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1847.png,1847.png,A tumor is visible in the brain scan.,0.0,0.0,3714,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1852.png,1852.png,A tumor is visible in the brain scan.,0.0,0.0,810,0,0,512,512,20267921,30
+BTMRI,BTMRI,underdescriptive,1853.png,1853.png,A tumor is visible in the brain scan.,0.0,0.0,4631,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1858.png,1858.png,A tumor is visible in the brain scan.,0.0,0.0,13874,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1863.png,1863.png,A tumor is visible in the brain scan.,0.0,0.0,4765,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1869.png,1869.png,A tumor is visible in the brain scan.,0.0,0.0,1987,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1879.png,1879.png,A tumor is visible in the brain scan.,0.0,0.0,2843,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1880.png,1880.png,A tumor is visible in the brain scan.,0.0,0.0,1073,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1882.png,1882.png,A tumor is visible in the brain scan.,0.0,0.0,2366,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1886.png,1886.png,A tumor is visible in the brain scan.,0.0,0.0,765,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1890.png,1890.png,A tumor is visible in the brain scan.,0.0,0.0,9115,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1894.png,1894.png,A tumor is visible in the brain scan.,0.0,0.0,2931,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1900.png,1900.png,A tumor is visible in the brain scan.,0.0,0.0,4144,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1901.png,1901.png,A tumor is visible in the brain scan.,0.0,0.0,5676,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1902.png,1902.png,A tumor is visible in the brain scan.,0.0,0.0,8790,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1910.png,1910.png,A tumor is visible in the brain scan.,0.0,0.0,1901,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1911.png,1911.png,A tumor is visible in the brain scan.,0.0,0.0,942,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1917.png,1917.png,A tumor is visible in the brain scan.,0.0,0.0,6827,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1933.png,1933.png,A tumor is visible in the brain scan.,0.0,0.0,5731,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1941.png,1941.png,A tumor is visible in the brain scan.,0.0,0.0,9349,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1949.png,1949.png,A tumor is visible in the brain scan.,0.0,0.0,5589,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1950.png,1950.png,A tumor is visible in the brain scan.,0.0,0.0,1084,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1951.png,1951.png,A tumor is visible in the brain scan.,0.0,0.0,2723,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1955.png,1955.png,A tumor is visible in the brain scan.,0.0,0.0,3061,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1957.png,1957.png,A tumor is visible in the brain scan.,0.04691656590084643,0.07449794431134539,4038,97,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1978.png,1978.png,A tumor is visible in the brain scan.,0.0,0.0,6302,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,198.png,198.png,A tumor is visible in the brain scan.,0.0,0.0,2398,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1981.png,1981.png,A tumor is visible in the brain scan.,0.0,0.0,3149,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1984.png,1984.png,A tumor is visible in the brain scan.,0.0,0.0,1001,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1986.png,1986.png,A tumor is visible in the brain scan.,0.0,0.0,3061,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,1988.png,1988.png,A tumor is visible in the brain scan.,0.0,0.0,1729,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,2002.png,2002.png,A tumor is visible in the brain scan.,0.0,0.0,5931,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,2003.png,2003.png,A tumor is visible in the brain scan.,0.0,0.0,5244,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,2006.png,2006.png,A tumor is visible in the brain scan.,0.0,0.0,5863,0,0,512,512,20268921,30
+BTMRI,BTMRI,underdescriptive,2007.png,2007.png,A tumor is visible in the brain scan.,0.0,0.0,7956,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2008.png,2008.png,A tumor is visible in the brain scan.,0.0,0.0,9033,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2009.png,2009.png,A tumor is visible in the brain scan.,0.0,0.0,8715,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2014.png,2014.png,A tumor is visible in the brain scan.,0.0,0.0,7847,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2026.png,2026.png,A tumor is visible in the brain scan.,0.0,0.0,1771,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2029.png,2029.png,A tumor is visible in the brain scan.,0.0,0.0,3253,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2031.png,2031.png,A tumor is visible in the brain scan.,0.0,0.0,7269,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2039.png,2039.png,A tumor is visible in the brain scan.,0.0,0.0,4421,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2055.png,2055.png,A tumor is visible in the brain scan.,0.0,0.0,3439,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2062.png,2062.png,A tumor is visible in the brain scan.,0.0,0.0,3278,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2064.png,2064.png,A tumor is visible in the brain scan.,0.0,0.0,3652,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2065.png,2065.png,A tumor is visible in the brain scan.,0.0,0.0,2027,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2066.png,2066.png,A tumor is visible in the brain scan.,0.0,0.0,2529,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2075.png,2075.png,A tumor is visible in the brain scan.,0.0,0.0,17472,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2076.png,2076.png,A tumor is visible in the brain scan.,0.0,0.0,14542,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2082.png,2082.png,A tumor is visible in the brain scan.,0.0,0.0,1757,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2108.png,2108.png,A tumor is visible in the brain scan.,0.0,0.0,6562,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,211.png,211.png,A tumor is visible in the brain scan.,0.0,0.0,4638,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2110.png,2110.png,A tumor is visible in the brain scan.,0.0,0.0,1444,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2118.png,2118.png,A tumor is visible in the brain scan.,0.0,0.0,1289,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2127.png,2127.png,A tumor is visible in the brain scan.,0.0,0.0,7725,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2136.png,2136.png,A tumor is visible in the brain scan.,0.0,0.0,3960,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2137.png,2137.png,A tumor is visible in the brain scan.,0.0,0.0,4582,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2148.png,2148.png,A tumor is visible in the brain scan.,0.08056042031523643,0.14022220584764614,1644,69,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,217.png,217.png,A tumor is visible in the brain scan.,0.47910343217371004,0.5524808235984484,3115,1168,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2170.png,2170.png,A tumor is visible in the brain scan.,0.0,0.0,1870,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2176.png,2176.png,A tumor is visible in the brain scan.,0.0,0.0,5014,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2178.png,2178.png,A tumor is visible in the brain scan.,0.0,0.0,10161,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2182.png,2182.png,A tumor is visible in the brain scan.,0.0,0.0,5706,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2188.png,2188.png,A tumor is visible in the brain scan.,0.0,0.0,6002,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2208.png,2208.png,A tumor is visible in the brain scan.,0.0,0.0,8015,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2211.png,2211.png,A tumor is visible in the brain scan.,0.0,0.0,7088,0,0,512,512,20269921,30
+BTMRI,BTMRI,underdescriptive,2213.png,2213.png,A tumor is visible in the brain scan.,0.0,0.0,6285,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2214.png,2214.png,A tumor is visible in the brain scan.,0.0,0.0,3461,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2221.png,2221.png,A tumor is visible in the brain scan.,0.0,0.0,6582,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2226.png,2226.png,A tumor is visible in the brain scan.,0.0,0.0,5834,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2227.png,2227.png,A tumor is visible in the brain scan.,0.0,0.0,4593,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,223.png,223.png,A tumor is visible in the brain scan.,0.9544581618655693,0.9841146947396662,7402,7178,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2237.png,2237.png,A tumor is visible in the brain scan.,0.0,0.0,1584,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2241.png,2241.png,A tumor is visible in the brain scan.,0.0,0.0,7945,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2244.png,2244.png,A tumor is visible in the brain scan.,0.0,0.0,1235,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2245.png,2245.png,A tumor is visible in the brain scan.,0.0,0.0,1684,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2246.png,2246.png,A tumor is visible in the brain scan.,0.0,0.0,1781,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2248.png,2248.png,A tumor is visible in the brain scan.,0.0,0.0,3501,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2259.png,2259.png,A tumor is visible in the brain scan.,0.0,0.0,4149,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2272.png,2272.png,A tumor is visible in the brain scan.,0.0,0.0,3898,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2277.png,2277.png,A tumor is visible in the brain scan.,0.0,0.0,2706,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2278.png,2278.png,A tumor is visible in the brain scan.,0.0,0.0,1051,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,228.png,228.png,A tumor is visible in the brain scan.,0.0,0.0,2148,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2293.png,2293.png,A tumor is visible in the brain scan.,0.0,0.0,4649,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2326.png,2326.png,A tumor is visible in the brain scan.,0.0,0.0,2634,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,233.png,233.png,A tumor is visible in the brain scan.,0.9553615549332894,0.9898417564420803,6224,5918,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,234.png,234.png,A tumor is visible in the brain scan.,0.9601281024819855,0.9925617818639735,6202,6288,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2344.png,2344.png,A tumor is visible in the brain scan.,0.13408201463331632,0.1795716805096185,10966,788,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2353.png,2353.png,A tumor is visible in the brain scan.,0.0,0.0,4193,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2364.png,2364.png,A tumor is visible in the brain scan.,0.0,0.0,998,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,238.png,238.png,A tumor is visible in the brain scan.,0.0,0.0,1794,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2384.png,2384.png,A tumor is visible in the brain scan.,0.0,0.0,4382,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2386.png,2386.png,A tumor is visible in the brain scan.,0.0,0.0,8953,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2388.png,2388.png,A tumor is visible in the brain scan.,0.0,0.0,15436,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2389.png,2389.png,A tumor is visible in the brain scan.,0.0,0.0,11510,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2392.png,2392.png,A tumor is visible in the brain scan.,0.0,0.0,9000,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2395.png,2395.png,A tumor is visible in the brain scan.,0.0,0.0,6652,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2399.png,2399.png,A tumor is visible in the brain scan.,0.0,0.0,12191,0,0,512,512,20270921,30
+BTMRI,BTMRI,underdescriptive,2400.png,2400.png,A tumor is visible in the brain scan.,0.0,0.0,5542,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2401.png,2401.png,A tumor is visible in the brain scan.,0.0,0.0,6680,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2406.png,2406.png,A tumor is visible in the brain scan.,0.0,0.0,3740,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2423.png,2423.png,A tumor is visible in the brain scan.,0.0,0.0,7558,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2424.png,2424.png,A tumor is visible in the brain scan.,0.0,0.0,12233,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2430.png,2430.png,A tumor is visible in the brain scan.,0.4223960477562783,0.47548956390139974,5748,1539,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2442.png,2442.png,A tumor is visible in the brain scan.,0.0,0.0,3741,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2459.png,2459.png,A tumor is visible in the brain scan.,0.0,0.0,12348,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,246.png,246.png,A tumor is visible in the brain scan.,0.0,0.0,1292,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2472.png,2472.png,A tumor is visible in the brain scan.,0.0,0.0,4863,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2474.png,2474.png,A tumor is visible in the brain scan.,0.0,0.0,4922,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2486.png,2486.png,A tumor is visible in the brain scan.,0.0,0.0,4543,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2489.png,2489.png,A tumor is visible in the brain scan.,0.0,0.0,12310,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,25.png,25.png,A tumor is visible in the brain scan.,0.10690423162583519,0.14899666483413845,3400,192,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2503.png,2503.png,A tumor is visible in the brain scan.,0.0,0.0,5596,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2504.png,2504.png,A tumor is visible in the brain scan.,0.0,0.0,8714,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2511.png,2511.png,A tumor is visible in the brain scan.,0.9393126980258347,0.9904695802187639,2046,2057,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2520.png,2520.png,A tumor is visible in the brain scan.,0.0,0.0,10222,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2522.png,2522.png,A tumor is visible in the brain scan.,0.0,0.0,2570,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2523.png,2523.png,A tumor is visible in the brain scan.,0.4279709591134887,0.5259470736520828,2057,560,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2532.png,2532.png,A tumor is visible in the brain scan.,0.0,0.0,8242,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2533.png,2533.png,A tumor is visible in the brain scan.,0.0,0.0,8970,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2537.png,2537.png,A tumor is visible in the brain scan.,0.0,0.0,5626,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2542.png,2542.png,A tumor is visible in the brain scan.,0.0,0.0,2605,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2545.png,2545.png,A tumor is visible in the brain scan.,0.2782608695652174,0.35052634223741397,2772,448,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2555.png,2555.png,A tumor is visible in the brain scan.,0.0,0.0,2279,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2556.png,2556.png,A tumor is visible in the brain scan.,0.0,0.0,7560,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2557.png,2557.png,A tumor is visible in the brain scan.,0.0,0.0,6447,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,256.png,256.png,A tumor is visible in the brain scan.,0.8462664714494875,0.9181924153954268,3545,2602,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2565.png,2565.png,A tumor is visible in the brain scan.,0.0,0.0,13705,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2575.png,2575.png,A tumor is visible in the brain scan.,0.0,0.0,7055,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2577.png,2577.png,A tumor is visible in the brain scan.,0.0,0.0,6008,0,0,512,512,20271921,30
+BTMRI,BTMRI,underdescriptive,2581.png,2581.png,A tumor is visible in the brain scan.,0.0,0.0,3760,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2582.png,2582.png,A tumor is visible in the brain scan.,0.0,0.0,4104,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2589.png,2589.png,A tumor is visible in the brain scan.,0.0,0.0,2249,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2590.png,2590.png,A tumor is visible in the brain scan.,0.0,0.0,3303,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2591.png,2591.png,A tumor is visible in the brain scan.,0.0,0.0,3678,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2592.png,2592.png,A tumor is visible in the brain scan.,0.0,0.0,4304,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2593.png,2593.png,A tumor is visible in the brain scan.,0.0,0.0,3843,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2594.png,2594.png,A tumor is visible in the brain scan.,0.0,0.0,3024,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2602.png,2602.png,A tumor is visible in the brain scan.,0.0,0.0,8429,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2605.png,2605.png,A tumor is visible in the brain scan.,0.0,0.0,6959,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2608.png,2608.png,A tumor is visible in the brain scan.,0.0,0.0,7693,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2609.png,2609.png,A tumor is visible in the brain scan.,0.0,0.0,4132,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,262.png,262.png,A tumor is visible in the brain scan.,0.0,0.0,3468,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2623.png,2623.png,A tumor is visible in the brain scan.,0.0,0.0,7370,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,263.png,263.png,A tumor is visible in the brain scan.,0.0,0.0,2253,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2656.png,2656.png,A tumor is visible in the brain scan.,0.0,0.0,4186,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2660.png,2660.png,A tumor is visible in the brain scan.,0.0,0.0,7511,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2680.png,2680.png,A tumor is visible in the brain scan.,0.0,0.0,1539,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2685.png,2685.png,A tumor is visible in the brain scan.,0.0,0.0,1931,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2701.png,2701.png,A tumor is visible in the brain scan.,0.0,0.0,5888,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2703.png,2703.png,A tumor is visible in the brain scan.,0.0,0.0,1715,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2705.png,2705.png,A tumor is visible in the brain scan.,0.0,0.0,5315,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2706.png,2706.png,A tumor is visible in the brain scan.,0.0,0.0,4581,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2716.png,2716.png,A tumor is visible in the brain scan.,0.0,0.0,4220,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2720.png,2720.png,A tumor is visible in the brain scan.,0.0,0.0,6523,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2721.png,2721.png,A tumor is visible in the brain scan.,0.0,0.0,6316,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2723.png,2723.png,A tumor is visible in the brain scan.,0.0,0.0,6493,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2740.png,2740.png,A tumor is visible in the brain scan.,0.0,0.0,9301,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2752.png,2752.png,A tumor is visible in the brain scan.,0.0,0.0,595,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2754.png,2754.png,A tumor is visible in the brain scan.,0.0,0.0,1411,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2766.png,2766.png,A tumor is visible in the brain scan.,0.0,0.0,9449,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2768.png,2768.png,A tumor is visible in the brain scan.,0.0,0.0,15094,0,0,512,512,20272921,30
+BTMRI,BTMRI,underdescriptive,2771.png,2771.png,A tumor is visible in the brain scan.,0.0,0.0,6592,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2781.png,2781.png,A tumor is visible in the brain scan.,0.0,0.0,2479,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2782.png,2782.png,A tumor is visible in the brain scan.,0.0,0.0,3698,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2784.png,2784.png,A tumor is visible in the brain scan.,0.0,0.0,5054,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2787.png,2787.png,A tumor is visible in the brain scan.,0.0,0.0,6309,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2794.png,2794.png,A tumor is visible in the brain scan.,0.0,0.0,1825,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,28.png,28.png,A tumor is visible in the brain scan.,0.0,0.0,2117,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2801.png,2801.png,A tumor is visible in the brain scan.,0.0,0.0,5817,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2807.png,2807.png,A tumor is visible in the brain scan.,0.0,0.0,2547,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2810.png,2810.png,A tumor is visible in the brain scan.,0.0,0.0,2675,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2816.png,2816.png,A tumor is visible in the brain scan.,0.0,0.0,3396,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2825.png,2825.png,A tumor is visible in the brain scan.,0.0,0.0,1523,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2827.png,2827.png,A tumor is visible in the brain scan.,0.0,0.0,1577,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2835.png,2835.png,A tumor is visible in the brain scan.,0.0,0.0,789,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,284.png,284.png,A tumor is visible in the brain scan.,0.0,0.0,980,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2846.png,2846.png,A tumor is visible in the brain scan.,0.0,0.0,2058,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2866.png,2866.png,A tumor is visible in the brain scan.,0.0,0.0,2265,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2871.png,2871.png,A tumor is visible in the brain scan.,0.1665639580949027,0.22882328581467729,10413,946,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2875.png,2875.png,A tumor is visible in the brain scan.,0.0,0.0,1614,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2877.png,2877.png,A tumor is visible in the brain scan.,0.0,0.0,4729,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2878.png,2878.png,A tumor is visible in the brain scan.,0.0,0.0,7461,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2882.png,2882.png,A tumor is visible in the brain scan.,0.0,0.0,11020,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2883.png,2883.png,A tumor is visible in the brain scan.,0.0,0.0,1222,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2884.png,2884.png,A tumor is visible in the brain scan.,0.0,0.0,1638,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2885.png,2885.png,A tumor is visible in the brain scan.,0.0,0.0,1112,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2886.png,2886.png,A tumor is visible in the brain scan.,0.0,0.0,2992,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2891.png,2891.png,A tumor is visible in the brain scan.,0.0,0.0,3051,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2895.png,2895.png,A tumor is visible in the brain scan.,0.0,0.0,1168,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2897.png,2897.png,A tumor is visible in the brain scan.,0.029045643153526972,0.05309102087516696,4275,63,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2898.png,2898.png,A tumor is visible in the brain scan.,0.0,0.0,3320,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2910.png,2910.png,A tumor is visible in the brain scan.,0.0,0.0,3972,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2912.png,2912.png,A tumor is visible in the brain scan.,0.0,0.0,2695,0,0,512,512,20273921,30
+BTMRI,BTMRI,underdescriptive,2916.png,2916.png,A tumor is visible in the brain scan.,0.0,0.0,1605,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2920.png,2920.png,A tumor is visible in the brain scan.,0.0,0.0,9257,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2924.png,2924.png,A tumor is visible in the brain scan.,0.0,0.0,2814,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2927.png,2927.png,A tumor is visible in the brain scan.,0.0,0.0,2084,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2933.png,2933.png,A tumor is visible in the brain scan.,0.0,0.0,2080,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2940.png,2940.png,A tumor is visible in the brain scan.,0.003544528134692069,0.009682071747679403,15771,28,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2941.png,2941.png,A tumor is visible in the brain scan.,0.0,0.0,13371,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2943.png,2943.png,A tumor is visible in the brain scan.,0.0,0.0,4203,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2947.png,2947.png,A tumor is visible in the brain scan.,0.0,0.0,3592,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2951.png,2951.png,A tumor is visible in the brain scan.,0.0,0.0,9121,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2955.png,2955.png,A tumor is visible in the brain scan.,0.0,0.0,2564,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2957.png,2957.png,A tumor is visible in the brain scan.,0.0,0.0,5387,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2958.png,2958.png,A tumor is visible in the brain scan.,0.0,0.0,6010,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2959.png,2959.png,A tumor is visible in the brain scan.,0.0,0.0,5845,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,296.png,296.png,A tumor is visible in the brain scan.,0.27164605137963843,0.33157651137286703,3633,571,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2961.png,2961.png,A tumor is visible in the brain scan.,0.0,0.0,3163,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2968.png,2968.png,A tumor is visible in the brain scan.,0.0,0.0,4251,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2969.png,2969.png,A tumor is visible in the brain scan.,0.0,0.0,5243,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2977.png,2977.png,A tumor is visible in the brain scan.,0.0,0.0,1862,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2978.png,2978.png,A tumor is visible in the brain scan.,0.0,0.0,2759,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2979.png,2979.png,A tumor is visible in the brain scan.,0.0,0.0,3185,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2980.png,2980.png,A tumor is visible in the brain scan.,0.0,0.0,3163,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2981.png,2981.png,A tumor is visible in the brain scan.,0.0,0.0,2486,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2982.png,2982.png,A tumor is visible in the brain scan.,0.0,0.0,1194,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2984.png,2984.png,A tumor is visible in the brain scan.,0.0,0.0,6041,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2990.png,2990.png,A tumor is visible in the brain scan.,0.0,0.0,11110,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,2991.png,2991.png,A tumor is visible in the brain scan.,0.0,0.0,12492,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,3001.png,3001.png,A tumor is visible in the brain scan.,0.0,0.0,8209,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,3008.png,3008.png,A tumor is visible in the brain scan.,0.0,0.0,4220,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,3015.png,3015.png,A tumor is visible in the brain scan.,0.0,0.0,6083,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,3016.png,3016.png,A tumor is visible in the brain scan.,0.0,0.0,6973,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,3018.png,3018.png,A tumor is visible in the brain scan.,0.0,0.0,8686,0,0,512,512,20274921,30
+BTMRI,BTMRI,underdescriptive,3021.png,3021.png,A tumor is visible in the brain scan.,0.0,0.0,2475,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3031.png,3031.png,A tumor is visible in the brain scan.,0.0,0.0,16899,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3039.png,3039.png,A tumor is visible in the brain scan.,0.0,0.0,308,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,304.png,304.png,A tumor is visible in the brain scan.,0.0,0.0,9124,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3045.png,3045.png,A tumor is visible in the brain scan.,0.0,0.0,7876,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3046.png,3046.png,A tumor is visible in the brain scan.,0.0,0.0,4376,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3047.png,3047.png,A tumor is visible in the brain scan.,0.0,0.0,801,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3051.png,3051.png,A tumor is visible in the brain scan.,0.30222061743997114,0.3498486820302394,9404,1674,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3056.png,3056.png,A tumor is visible in the brain scan.,0.0,0.0,4052,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,3063.png,3063.png,A tumor is visible in the brain scan.,0.0,0.0,1690,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,311.png,311.png,A tumor is visible in the brain scan.,0.940555043179341,0.9814297791064236,6108,5819,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,32.png,32.png,A tumor is visible in the brain scan.,0.0,0.0,2885,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,321.png,321.png,A tumor is visible in the brain scan.,0.0,0.0,1920,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,323.png,323.png,A tumor is visible in the brain scan.,0.0,0.0,2274,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,324.png,324.png,A tumor is visible in the brain scan.,0.0,0.0,2100,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,332.png,332.png,A tumor is visible in the brain scan.,0.0,0.0,2871,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,333.png,333.png,A tumor is visible in the brain scan.,0.0,0.0,1137,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,350.png,350.png,A tumor is visible in the brain scan.,0.9299560609976738,0.9936346872551972,2000,1869,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,351.png,351.png,A tumor is visible in the brain scan.,0.8306949288972364,0.9156571215131771,2172,1555,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,354.png,354.png,A tumor is visible in the brain scan.,0.0,0.0,3992,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,404.png,404.png,A tumor is visible in the brain scan.,0.0,0.0,5102,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,41.png,41.png,A tumor is visible in the brain scan.,0.0,0.0,2422,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,415.png,415.png,A tumor is visible in the brain scan.,0.0,0.0,1505,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,429.png,429.png,A tumor is visible in the brain scan.,0.0,0.0,4410,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,442.png,442.png,A tumor is visible in the brain scan.,0.0,0.0,5744,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,443.png,443.png,A tumor is visible in the brain scan.,0.0,0.0,9450,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,445.png,445.png,A tumor is visible in the brain scan.,0.634775180554477,0.6836535791545028,8790,4087,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,452.png,452.png,A tumor is visible in the brain scan.,0.830559112249253,0.9003191269284289,2700,1986,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,457.png,457.png,A tumor is visible in the brain scan.,0.9539173171436831,0.9809215612887638,8936,8359,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,472.png,472.png,A tumor is visible in the brain scan.,0.0,0.0,2185,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,473.png,473.png,A tumor is visible in the brain scan.,0.0,0.0,1884,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,475.png,475.png,A tumor is visible in the brain scan.,0.0,0.0,1811,0,0,512,512,20275921,30
+BTMRI,BTMRI,underdescriptive,482.png,482.png,A tumor is visible in the brain scan.,0.0,0.0,4162,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,483.png,483.png,A tumor is visible in the brain scan.,0.0,0.0,3635,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,484.png,484.png,A tumor is visible in the brain scan.,0.0,0.0,1039,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,486.png,486.png,A tumor is visible in the brain scan.,0.8792221084953941,0.939441027331334,3138,2724,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,494.png,494.png,A tumor is visible in the brain scan.,0.0,0.0,1394,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,500.png,500.png,A tumor is visible in the brain scan.,0.0,0.0,3050,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,506.png,506.png,A tumor is visible in the brain scan.,0.0,0.0,5955,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,507.png,507.png,A tumor is visible in the brain scan.,0.0,0.0,7447,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,518.png,518.png,A tumor is visible in the brain scan.,0.0,0.0,1000,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,519.png,519.png,A tumor is visible in the brain scan.,0.0,0.0,728,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,543.png,543.png,A tumor is visible in the brain scan.,0.0,0.0,5591,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,55.png,55.png,A tumor is visible in the brain scan.,0.0,0.0,1294,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,550.png,550.png,A tumor is visible in the brain scan.,0.0,0.0,764,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,551.png,551.png,A tumor is visible in the brain scan.,0.0,0.0,2961,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,558.png,558.png,A tumor is visible in the brain scan.,0.0,0.0,1753,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,56.png,56.png,A tumor is visible in the brain scan.,0.0,0.0,1044,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,561.png,561.png,A tumor is visible in the brain scan.,0.0,0.0,10454,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,562.png,562.png,A tumor is visible in the brain scan.,0.0,0.0,7906,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,563.png,563.png,A tumor is visible in the brain scan.,0.0,0.0,5543,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,579.png,579.png,A tumor is visible in the brain scan.,0.0,0.0,480,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,581.png,581.png,A tumor is visible in the brain scan.,0.0,0.0,5019,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,589.png,589.png,A tumor is visible in the brain scan.,0.0,0.0,3142,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,590.png,590.png,A tumor is visible in the brain scan.,0.0,0.0,3891,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,592.png,592.png,A tumor is visible in the brain scan.,0.0,0.0,2853,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,593.png,593.png,A tumor is visible in the brain scan.,0.022650602409638555,0.04428434636759341,4103,47,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,601.png,601.png,A tumor is visible in the brain scan.,0.0,0.0,5266,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,604.png,604.png,A tumor is visible in the brain scan.,0.6763580719204285,0.7465955802818774,3429,1799,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,614.png,614.png,A tumor is visible in the brain scan.,0.0,0.0,3956,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,616.png,616.png,A tumor is visible in the brain scan.,0.0,0.0,3285,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,621.png,621.png,A tumor is visible in the brain scan.,0.0,0.0,5448,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,623.png,623.png,A tumor is visible in the brain scan.,0.0,0.0,7168,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,630.png,630.png,A tumor is visible in the brain scan.,0.0,0.0,5911,0,0,512,512,20276921,30
+BTMRI,BTMRI,underdescriptive,633.png,633.png,A tumor is visible in the brain scan.,0.3176123802505527,0.4488748942648273,2283,431,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,66.png,66.png,A tumor is visible in the brain scan.,0.0,0.0,3852,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,67.png,67.png,A tumor is visible in the brain scan.,0.0,0.0,2326,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,670.png,670.png,A tumor is visible in the brain scan.,0.8796397712060363,0.9361230943421739,4599,3618,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,675.png,675.png,A tumor is visible in the brain scan.,0.0,0.0,3130,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,681.png,681.png,A tumor is visible in the brain scan.,0.7225404098256332,0.759902072065299,9987,5727,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,687.png,687.png,A tumor is visible in the brain scan.,0.3938618925831202,0.5118171319161889,2198,539,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,694.png,694.png,A tumor is visible in the brain scan.,0.0,0.0,3462,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,695.png,695.png,A tumor is visible in the brain scan.,0.0,0.0,1990,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,7.png,7.png,A tumor is visible in the brain scan.,0.0,0.0,2360,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,70.png,70.png,A tumor is visible in the brain scan.,0.0,0.0,1404,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,712.png,712.png,A tumor is visible in the brain scan.,0.0,0.0,2671,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,713.png,713.png,A tumor is visible in the brain scan.,0.0,0.0,2935,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,714.png,714.png,A tumor is visible in the brain scan.,0.0,0.0,2701,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,723.png,723.png,A tumor is visible in the brain scan.,0.0,0.0,1990,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,727.png,727.png,A tumor is visible in the brain scan.,0.0,0.0,4159,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,729.png,729.png,A tumor is visible in the brain scan.,0.0,0.0,2684,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,761.png,761.png,A tumor is visible in the brain scan.,0.0,0.0,1505,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,762.png,762.png,A tumor is visible in the brain scan.,0.0,0.0,1874,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,764.png,764.png,A tumor is visible in the brain scan.,0.0,0.0,3682,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,769.png,769.png,A tumor is visible in the brain scan.,0.0,0.0,4873,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,776.png,776.png,A tumor is visible in the brain scan.,0.0,0.0,7223,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,780.png,780.png,A tumor is visible in the brain scan.,0.0,0.0,812,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,781.png,781.png,A tumor is visible in the brain scan.,0.0,0.0,5146,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,782.png,782.png,A tumor is visible in the brain scan.,0.0,0.0,6608,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,794.png,794.png,A tumor is visible in the brain scan.,0.0,0.0,13184,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,828.png,828.png,A tumor is visible in the brain scan.,0.0,0.0,1161,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,837.png,837.png,A tumor is visible in the brain scan.,0.0,0.0,1701,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,847.png,847.png,A tumor is visible in the brain scan.,0.0,0.0,3163,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,856.png,856.png,A tumor is visible in the brain scan.,0.0,0.0,6096,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,86.png,86.png,A tumor is visible in the brain scan.,0.0,0.0,5454,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,865.png,865.png,A tumor is visible in the brain scan.,0.0,0.0,6588,0,0,512,512,20277921,30
+BTMRI,BTMRI,underdescriptive,867.png,867.png,A tumor is visible in the brain scan.,0.0,0.0,13907,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,868.png,868.png,A tumor is visible in the brain scan.,0.0,0.0,17868,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,900.png,900.png,A tumor is visible in the brain scan.,0.0,0.0,11541,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,915.png,915.png,A tumor is visible in the brain scan.,0.0,0.0,8397,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,921.png,921.png,A tumor is visible in the brain scan.,0.0,0.0,825,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,922.png,922.png,A tumor is visible in the brain scan.,0.14274039771179514,0.19347303699922416,3409,262,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,929.png,929.png,A tumor is visible in the brain scan.,0.0,0.0,1654,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,93.png,93.png,A tumor is visible in the brain scan.,0.0,0.0,2541,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,933.png,933.png,A tumor is visible in the brain scan.,0.0,0.0,3763,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,935.png,935.png,A tumor is visible in the brain scan.,0.8394248052726183,0.9100966470402793,3874,2802,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,939.png,939.png,A tumor is visible in the brain scan.,0.0,0.0,1844,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,942.png,942.png,A tumor is visible in the brain scan.,0.0,0.0,2193,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,943.png,943.png,A tumor is visible in the brain scan.,0.0,0.0,1596,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,944.png,944.png,A tumor is visible in the brain scan.,0.0,0.0,1263,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,945.png,945.png,A tumor is visible in the brain scan.,0.0,0.0,941,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,954.png,954.png,A tumor is visible in the brain scan.,0.0,0.0,660,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,956.png,956.png,A tumor is visible in the brain scan.,0.0,0.0,492,0,0,256,256,20278921,30
+BTMRI,BTMRI,underdescriptive,958.png,958.png,A tumor is visible in the brain scan.,0.0,0.0,1793,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,960.png,960.png,A tumor is visible in the brain scan.,0.0,0.0,2069,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,963.png,963.png,A tumor is visible in the brain scan.,0.0,0.0,1533,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,982.png,982.png,A tumor is visible in the brain scan.,0.0,0.0,3601,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,99.png,99.png,A tumor is visible in the brain scan.,0.0,0.0,2400,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,992.png,992.png,A tumor is visible in the brain scan.,0.0,0.0,1238,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,994.png,994.png,A tumor is visible in the brain scan.,0.0,0.0,2585,0,0,512,512,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0000.png,Te-noTr_0000.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0001.png,Te-noTr_0001.png,Brain appears normal.,1.0,1.0,0,0,1,260,236,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0002.png,Te-noTr_0002.png,Brain appears normal.,1.0,1.0,0,0,1,258,314,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0003.png,Te-noTr_0003.png,Brain appears normal.,1.0,1.0,0,0,1,259,225,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0004.png,Te-noTr_0004.png,Brain appears normal.,1.0,1.0,0,0,1,262,224,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0005.png,Te-noTr_0005.png,Brain appears normal.,1.0,1.0,0,0,1,260,314,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0006.png,Te-noTr_0006.png,Brain appears normal.,1.0,1.0,0,0,1,253,278,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0007.png,Te-noTr_0007.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0008.png,Te-noTr_0008.png,Brain appears normal.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-noTr_0009.png,Te-noTr_0009.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0010.png,Te-no_0010.png,Brain appears normal.,1.0,1.0,0,0,1,249,205,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0011.png,Te-no_0011.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0012.png,Te-no_0012.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0013.png,Te-no_0013.png,Brain appears normal.,1.0,1.0,0,0,1,270,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0014.png,Te-no_0014.png,Brain appears normal.,1.0,1.0,0,0,1,261,235,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0015.png,Te-no_0015.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0016.png,Te-no_0016.png,Brain appears normal.,1.0,1.0,0,0,1,218,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0017.png,Te-no_0017.png,Brain appears normal.,1.0,1.0,0,0,1,236,212,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0018.png,Te-no_0018.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0019.png,Te-no_0019.png,Brain appears normal.,1.0,1.0,0,0,1,262,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0020.png,Te-no_0020.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0021.png,Te-no_0021.png,Brain appears normal.,1.0,1.0,0,0,1,231,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0022.png,Te-no_0022.png,Brain appears normal.,1.0,1.0,0,0,1,290,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0023.png,Te-no_0023.png,Brain appears normal.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0024.png,Te-no_0024.png,Brain appears normal.,1.0,1.0,0,0,1,234,209,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0025.png,Te-no_0025.png,Brain appears normal.,1.0,1.0,0,0,1,217,208,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0026.png,Te-no_0026.png,Brain appears normal.,1.0,1.0,0,0,1,228,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0027.png,Te-no_0027.png,Brain appears normal.,1.0,1.0,0,0,1,295,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0028.png,Te-no_0028.png,Brain appears normal.,1.0,1.0,0,0,1,234,234,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0029.png,Te-no_0029.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0030.png,Te-no_0030.png,Brain appears normal.,1.0,1.0,0,0,1,257,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0031.png,Te-no_0031.png,Brain appears normal.,1.0,1.0,0,0,1,260,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0032.png,Te-no_0032.png,Brain appears normal.,1.0,1.0,0,0,1,224,234,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0033.png,Te-no_0033.png,Brain appears normal.,1.0,1.0,0,0,1,213,227,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0034.png,Te-no_0034.png,Brain appears normal.,1.0,1.0,0,0,1,249,201,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0035.png,Te-no_0035.png,Brain appears normal.,1.0,1.0,0,0,1,263,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0036.png,Te-no_0036.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0037.png,Te-no_0037.png,Brain appears normal.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0038.png,Te-no_0038.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0039.png,Te-no_0039.png,Brain appears normal.,1.0,1.0,0,0,1,300,236,20279921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0040.png,Te-no_0040.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0041.png,Te-no_0041.png,Brain appears normal.,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0042.png,Te-no_0042.png,Brain appears normal.,1.0,1.0,0,0,1,225,208,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0043.png,Te-no_0043.png,Brain appears normal.,1.0,1.0,0,0,1,214,205,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0044.png,Te-no_0044.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0045.png,Te-no_0045.png,Brain appears normal.,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0046.png,Te-no_0046.png,Brain appears normal.,1.0,1.0,0,0,1,228,235,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0047.png,Te-no_0047.png,Brain appears normal.,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0048.png,Te-no_0048.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0049.png,Te-no_0049.png,Brain appears normal.,1.0,1.0,0,0,1,280,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0050.png,Te-no_0050.png,Brain appears normal.,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0051.png,Te-no_0051.png,Brain appears normal.,1.0,1.0,0,0,1,309,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0052.png,Te-no_0052.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0053.png,Te-no_0053.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0054.png,Te-no_0054.png,Brain appears normal.,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0055.png,Te-no_0055.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0056.png,Te-no_0056.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0057.png,Te-no_0057.png,Brain appears normal.,1.0,1.0,0,0,1,248,200,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0058.png,Te-no_0058.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0059.png,Te-no_0059.png,Brain appears normal.,1.0,1.0,0,0,1,225,207,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0060.png,Te-no_0060.png,Brain appears normal.,1.0,1.0,0,0,1,229,235,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0061.png,Te-no_0061.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0062.png,Te-no_0062.png,Brain appears normal.,1.0,1.0,0,0,1,262,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0063.png,Te-no_0063.png,Brain appears normal.,1.0,1.0,0,0,1,243,200,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0064.png,Te-no_0064.png,Brain appears normal.,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0065.png,Te-no_0065.png,Brain appears normal.,1.0,1.0,0,0,1,257,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0066.png,Te-no_0066.png,Brain appears normal.,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0067.png,Te-no_0067.png,Brain appears normal.,1.0,1.0,0,0,1,260,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0068.png,Te-no_0068.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0069.png,Te-no_0069.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0070.png,Te-no_0070.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0071.png,Te-no_0071.png,Brain appears normal.,1.0,1.0,0,0,1,233,235,20280921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0072.png,Te-no_0072.png,Brain appears normal.,1.0,1.0,0,0,1,231,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0073.png,Te-no_0073.png,Brain appears normal.,1.0,1.0,0,0,1,262,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0074.png,Te-no_0074.png,Brain appears normal.,1.0,1.0,0,0,1,236,211,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0075.png,Te-no_0075.png,Brain appears normal.,1.0,1.0,0,0,1,290,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0076.png,Te-no_0076.png,Brain appears normal.,1.0,1.0,0,0,1,229,235,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0077.png,Te-no_0077.png,Brain appears normal.,1.0,1.0,0,0,1,218,234,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0078.png,Te-no_0078.png,Brain appears normal.,1.0,1.0,0,0,1,226,233,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0079.png,Te-no_0079.png,Brain appears normal.,1.0,1.0,0,0,1,234,210,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0080.png,Te-no_0080.png,Brain appears normal.,1.0,1.0,0,0,1,275,220,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0081.png,Te-no_0081.png,Brain appears normal.,1.0,1.0,0,0,1,263,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0082.png,Te-no_0082.png,Brain appears normal.,1.0,1.0,0,0,1,224,234,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0083.png,Te-no_0083.png,Brain appears normal.,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0084.png,Te-no_0084.png,Brain appears normal.,1.0,1.0,0,0,1,260,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0085.png,Te-no_0085.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0086.png,Te-no_0086.png,Brain appears normal.,1.0,1.0,0,0,1,295,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0087.png,Te-no_0087.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0088.png,Te-no_0088.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0089.png,Te-no_0089.png,Brain appears normal.,1.0,1.0,0,0,1,234,218,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0090.png,Te-no_0090.png,Brain appears normal.,1.0,1.0,0,0,1,268,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0091.png,Te-no_0091.png,Brain appears normal.,1.0,1.0,0,0,1,280,212,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0092.png,Te-no_0092.png,Brain appears normal.,1.0,1.0,0,0,1,300,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0093.png,Te-no_0093.png,Brain appears normal.,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0094.png,Te-no_0094.png,Brain appears normal.,1.0,1.0,0,0,1,315,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0095.png,Te-no_0095.png,Brain appears normal.,1.0,1.0,0,0,1,252,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0096.png,Te-no_0096.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0097.png,Te-no_0097.png,Brain appears normal.,1.0,1.0,0,0,1,228,228,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0098.png,Te-no_0098.png,Brain appears normal.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0099.png,Te-no_0099.png,Brain appears normal.,1.0,1.0,0,0,1,208,233,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0100.png,Te-no_0100.png,Brain appears normal.,1.0,1.0,0,0,1,273,236,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0101.png,Te-no_0101.png,Brain appears normal.,1.0,1.0,0,0,1,351,321,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0102.png,Te-no_0102.png,Brain appears normal.,1.0,1.0,0,0,1,257,221,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0103.png,Te-no_0103.png,Brain appears normal.,1.0,1.0,0,0,1,252,222,20281921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0104.png,Te-no_0104.png,Brain appears normal.,1.0,1.0,0,0,1,251,236,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0105.png,Te-no_0105.png,Brain appears normal.,1.0,1.0,0,0,1,194,259,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0106.png,Te-no_0106.png,Brain appears normal.,1.0,1.0,0,0,1,530,380,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0107.png,Te-no_0107.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0108.png,Te-no_0108.png,Brain appears normal.,1.0,1.0,0,0,1,192,192,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0109.png,Te-no_0109.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0110.png,Te-no_0110.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0111.png,Te-no_0111.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0112.png,Te-no_0112.png,Brain appears normal.,1.0,1.0,0,0,1,183,275,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0113.png,Te-no_0113.png,Brain appears normal.,1.0,1.0,0,0,1,259,194,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0114.png,Te-no_0114.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0115.png,Te-no_0115.png,Brain appears normal.,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0116.png,Te-no_0116.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0117.png,Te-no_0117.png,Brain appears normal.,1.0,1.0,0,0,1,231,218,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0118.png,Te-no_0118.png,Brain appears normal.,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0119.png,Te-no_0119.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0120.png,Te-no_0120.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0121.png,Te-no_0121.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0122.png,Te-no_0122.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0123.png,Te-no_0123.png,Brain appears normal.,1.0,1.0,0,0,1,442,441,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0124.png,Te-no_0124.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0125.png,Te-no_0125.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0126.png,Te-no_0126.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0127.png,Te-no_0127.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0128.png,Te-no_0128.png,Brain appears normal.,1.0,1.0,0,0,1,326,276,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0129.png,Te-no_0129.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0130.png,Te-no_0130.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0131.png,Te-no_0131.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0132.png,Te-no_0132.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0133.png,Te-no_0133.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0134.png,Te-no_0134.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0135.png,Te-no_0135.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20282921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0136.png,Te-no_0136.png,Brain appears normal.,1.0,1.0,0,0,1,442,442,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0137.png,Te-no_0137.png,Brain appears normal.,1.0,1.0,0,0,1,340,339,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0138.png,Te-no_0138.png,Brain appears normal.,1.0,1.0,0,0,1,454,442,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0139.png,Te-no_0139.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0140.png,Te-no_0140.png,Brain appears normal.,1.0,1.0,0,0,1,449,359,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0141.png,Te-no_0141.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0142.png,Te-no_0142.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0143.png,Te-no_0143.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0144.png,Te-no_0144.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0145.png,Te-no_0145.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0146.png,Te-no_0146.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0147.png,Te-no_0147.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0148.png,Te-no_0148.png,Brain appears normal.,1.0,1.0,0,0,1,201,173,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0149.png,Te-no_0149.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0150.png,Te-no_0150.png,Brain appears normal.,1.0,1.0,0,0,1,282,230,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0151.png,Te-no_0151.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0152.png,Te-no_0152.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0153.png,Te-no_0153.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0154.png,Te-no_0154.png,Brain appears normal.,1.0,1.0,0,0,1,442,441,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0155.png,Te-no_0155.png,Brain appears normal.,1.0,1.0,0,0,1,680,680,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0156.png,Te-no_0156.png,Brain appears normal.,1.0,1.0,0,0,1,444,468,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0157.png,Te-no_0157.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0158.png,Te-no_0158.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0159.png,Te-no_0159.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0160.png,Te-no_0160.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0161.png,Te-no_0161.png,Brain appears normal.,1.0,1.0,0,0,1,201,173,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0162.png,Te-no_0162.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0163.png,Te-no_0163.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0164.png,Te-no_0164.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0165.png,Te-no_0165.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0166.png,Te-no_0166.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0167.png,Te-no_0167.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0168.png,Te-no_0168.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0169.png,Te-no_0169.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0170.png,Te-no_0170.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0171.png,Te-no_0171.png,Brain appears normal.,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0172.png,Te-no_0172.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0173.png,Te-no_0173.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0174.png,Te-no_0174.png,Brain appears normal.,1.0,1.0,0,0,1,400,393,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0175.png,Te-no_0175.png,Brain appears normal.,1.0,1.0,0,0,1,454,442,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0176.png,Te-no_0176.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0177.png,Te-no_0177.png,Brain appears normal.,1.0,1.0,0,0,1,326,276,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0178.png,Te-no_0178.png,Brain appears normal.,1.0,1.0,0,0,1,192,192,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0179.png,Te-no_0179.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0180.png,Te-no_0180.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0181.png,Te-no_0181.png,Brain appears normal.,1.0,1.0,0,0,1,280,420,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0182.png,Te-no_0182.png,Brain appears normal.,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0183.png,Te-no_0183.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0184.png,Te-no_0184.png,Brain appears normal.,1.0,1.0,0,0,1,183,275,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0185.png,Te-no_0185.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0186.png,Te-no_0186.png,Brain appears normal.,1.0,1.0,0,0,1,259,194,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0187.png,Te-no_0187.png,Brain appears normal.,1.0,1.0,0,0,1,243,207,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0188.png,Te-no_0188.png,Brain appears normal.,1.0,1.0,0,0,1,214,235,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0189.png,Te-no_0189.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0190.png,Te-no_0190.png,Brain appears normal.,1.0,1.0,0,0,1,234,215,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0191.png,Te-no_0191.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0192.png,Te-no_0192.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0193.png,Te-no_0193.png,Brain appears normal.,1.0,1.0,0,0,1,213,236,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0194.png,Te-no_0194.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0195.png,Te-no_0195.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0196.png,Te-no_0196.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0197.png,Te-no_0197.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0198.png,Te-no_0198.png,Brain appears normal.,1.0,1.0,0,0,1,530,380,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0199.png,Te-no_0199.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0200.png,Te-no_0200.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0201.png,Te-no_0201.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0202.png,Te-no_0202.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0203.png,Te-no_0203.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0204.png,Te-no_0204.png,Brain appears normal.,1.0,1.0,0,0,1,214,235,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0205.png,Te-no_0205.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0206.png,Te-no_0206.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0207.png,Te-no_0207.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0208.png,Te-no_0208.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0209.png,Te-no_0209.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0210.png,Te-no_0210.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0211.png,Te-no_0211.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0212.png,Te-no_0212.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0213.png,Te-no_0213.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0214.png,Te-no_0214.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0215.png,Te-no_0215.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0216.png,Te-no_0216.png,Brain appears normal.,1.0,1.0,0,0,1,326,276,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0217.png,Te-no_0217.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0218.png,Te-no_0218.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0219.png,Te-no_0219.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0220.png,Te-no_0220.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0221.png,Te-no_0221.png,Brain appears normal.,1.0,1.0,0,0,1,280,420,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0222.png,Te-no_0222.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0223.png,Te-no_0223.png,Brain appears normal.,1.0,1.0,0,0,1,442,442,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0224.png,Te-no_0224.png,Brain appears normal.,1.0,1.0,0,0,1,512,512,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0225.png,Te-no_0225.png,Brain appears normal.,1.0,1.0,0,0,1,680,680,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0226.png,Te-no_0226.png,Brain appears normal.,1.0,1.0,0,0,1,444,468,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0227.png,Te-no_0227.png,Brain appears normal.,1.0,1.0,0,0,1,449,359,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0228.png,Te-no_0228.png,Brain appears normal.,1.0,1.0,0,0,1,393,350,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0229.png,Te-no_0229.png,Brain appears normal.,1.0,1.0,0,0,1,248,208,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0230.png,Te-no_0230.png,Brain appears normal.,1.0,1.0,0,0,1,250,201,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0231.png,Te-no_0231.png,Brain appears normal.,1.0,1.0,0,0,1,257,196,20285921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0232.png,Te-no_0232.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0233.png,Te-no_0233.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0234.png,Te-no_0234.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0235.png,Te-no_0235.png,Brain appears normal.,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0236.png,Te-no_0236.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0237.png,Te-no_0237.png,Brain appears normal.,1.0,1.0,0,0,1,282,230,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0238.png,Te-no_0238.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0239.png,Te-no_0239.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0240.png,Te-no_0240.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0241.png,Te-no_0241.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0242.png,Te-no_0242.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0243.png,Te-no_0243.png,Brain appears normal.,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0244.png,Te-no_0244.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0245.png,Te-no_0245.png,Brain appears normal.,1.0,1.0,0,0,1,442,442,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0246.png,Te-no_0246.png,Brain appears normal.,1.0,1.0,0,0,1,400,393,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0247.png,Te-no_0247.png,Brain appears normal.,1.0,1.0,0,0,1,454,442,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0248.png,Te-no_0248.png,Brain appears normal.,1.0,1.0,0,0,1,449,359,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0249.png,Te-no_0249.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0250.png,Te-no_0250.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0251.png,Te-no_0251.png,Brain appears normal.,1.0,1.0,0,0,1,234,215,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0252.png,Te-no_0252.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0253.png,Te-no_0253.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0254.png,Te-no_0254.png,Brain appears normal.,1.0,1.0,0,0,1,192,192,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0255.png,Te-no_0255.png,Brain appears normal.,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0256.png,Te-no_0256.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0257.png,Te-no_0257.png,Brain appears normal.,1.0,1.0,0,0,1,231,218,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0258.png,Te-no_0258.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0259.png,Te-no_0259.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0260.png,Te-no_0260.png,Brain appears normal.,1.0,1.0,0,0,1,444,468,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0261.png,Te-no_0261.png,Brain appears normal.,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0262.png,Te-no_0262.png,Brain appears normal.,1.0,1.0,0,0,1,326,276,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0263.png,Te-no_0263.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0264.png,Te-no_0264.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0265.png,Te-no_0265.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0266.png,Te-no_0266.png,Brain appears normal.,1.0,1.0,0,0,1,442,400,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0267.png,Te-no_0267.png,Brain appears normal.,1.0,1.0,0,0,1,512,512,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0268.png,Te-no_0268.png,Brain appears normal.,1.0,1.0,0,0,1,454,442,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0269.png,Te-no_0269.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0270.png,Te-no_0270.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0271.png,Te-no_0271.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0272.png,Te-no_0272.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0273.png,Te-no_0273.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0274.png,Te-no_0274.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0275.png,Te-no_0275.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0276.png,Te-no_0276.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0277.png,Te-no_0277.png,Brain appears normal.,1.0,1.0,0,0,1,201,173,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0278.png,Te-no_0278.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0279.png,Te-no_0279.png,Brain appears normal.,1.0,1.0,0,0,1,234,215,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0280.png,Te-no_0280.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0281.png,Te-no_0281.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0282.png,Te-no_0282.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0283.png,Te-no_0283.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0284.png,Te-no_0284.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0285.png,Te-no_0285.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0286.png,Te-no_0286.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0287.png,Te-no_0287.png,Brain appears normal.,1.0,1.0,0,0,1,326,276,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0288.png,Te-no_0288.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0289.png,Te-no_0289.png,Brain appears normal.,1.0,1.0,0,0,1,236,214,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0290.png,Te-no_0290.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0291.png,Te-no_0291.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0292.png,Te-no_0292.png,Brain appears normal.,1.0,1.0,0,0,1,400,393,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0293.png,Te-no_0293.png,Brain appears normal.,1.0,1.0,0,0,1,449,359,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0294.png,Te-no_0294.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0295.png,Te-no_0295.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0296.png,Te-no_0296.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0297.png,Te-no_0297.png,Brain appears normal.,1.0,1.0,0,0,1,540,504,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0298.png,Te-no_0298.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0299.png,Te-no_0299.png,Brain appears normal.,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0300.png,Te-no_0300.png,Brain appears normal.,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0301.png,Te-no_0301.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0302.png,Te-no_0302.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0303.png,Te-no_0303.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0304.png,Te-no_0304.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0305.png,Te-no_0305.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0306.png,Te-no_0306.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0307.png,Te-no_0307.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0308.png,Te-no_0308.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0309.png,Te-no_0309.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0310.png,Te-no_0310.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0311.png,Te-no_0311.png,Brain appears normal.,1.0,1.0,0,0,1,201,173,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0312.png,Te-no_0312.png,Brain appears normal.,1.0,1.0,0,0,1,183,275,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0313.png,Te-no_0313.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0314.png,Te-no_0314.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0315.png,Te-no_0315.png,Brain appears normal.,1.0,1.0,0,0,1,243,207,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0316.png,Te-no_0316.png,Brain appears normal.,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0317.png,Te-no_0317.png,Brain appears normal.,1.0,1.0,0,0,1,234,215,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0318.png,Te-no_0318.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0319.png,Te-no_0319.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0320.png,Te-no_0320.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0321.png,Te-no_0321.png,Brain appears normal.,1.0,1.0,0,0,1,474,356,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0322.png,Te-no_0322.png,Brain appears normal.,1.0,1.0,0,0,1,530,380,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0323.png,Te-no_0323.png,Brain appears normal.,1.0,1.0,0,0,1,442,400,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0324.png,Te-no_0324.png,Brain appears normal.,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0325.png,Te-no_0325.png,Brain appears normal.,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0326.png,Te-no_0326.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0327.png,Te-no_0327.png,Brain appears normal.,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0328.png,Te-no_0328.png,Brain appears normal.,1.0,1.0,0,0,1,242,208,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0329.png,Te-no_0329.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0330.png,Te-no_0330.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0331.png,Te-no_0331.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0332.png,Te-no_0332.png,Brain appears normal.,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0333.png,Te-no_0333.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0334.png,Te-no_0334.png,Brain appears normal.,1.0,1.0,0,0,1,183,275,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0335.png,Te-no_0335.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0336.png,Te-no_0336.png,Brain appears normal.,1.0,1.0,0,0,1,243,207,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0337.png,Te-no_0337.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0338.png,Te-no_0338.png,Brain appears normal.,1.0,1.0,0,0,1,234,215,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0339.png,Te-no_0339.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0340.png,Te-no_0340.png,Brain appears normal.,1.0,1.0,0,0,1,449,359,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0341.png,Te-no_0341.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0342.png,Te-no_0342.png,Brain appears normal.,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0343.png,Te-no_0343.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0344.png,Te-no_0344.png,Brain appears normal.,1.0,1.0,0,0,1,238,212,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0345.png,Te-no_0345.png,Brain appears normal.,1.0,1.0,0,0,1,250,201,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0346.png,Te-no_0346.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0347.png,Te-no_0347.png,Brain appears normal.,1.0,1.0,0,0,1,361,642,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0348.png,Te-no_0348.png,Brain appears normal.,1.0,1.0,0,0,1,442,442,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0349.png,Te-no_0349.png,Brain appears normal.,1.0,1.0,0,0,1,400,393,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0350.png,Te-no_0350.png,Brain appears normal.,1.0,1.0,0,0,1,238,212,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0351.png,Te-no_0351.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0352.png,Te-no_0352.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0353.png,Te-no_0353.png,Brain appears normal.,1.0,1.0,0,0,1,236,214,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0354.png,Te-no_0354.png,Brain appears normal.,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0355.png,Te-no_0355.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0356.png,Te-no_0356.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0357.png,Te-no_0357.png,Brain appears normal.,1.0,1.0,0,0,1,250,201,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0358.png,Te-no_0358.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0359.png,Te-no_0359.png,Brain appears normal.,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0360.png,Te-no_0360.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0361.png,Te-no_0361.png,Brain appears normal.,1.0,1.0,0,0,1,512,512,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0362.png,Te-no_0362.png,Brain appears normal.,1.0,1.0,0,0,1,444,468,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0363.png,Te-no_0363.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0364.png,Te-no_0364.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0365.png,Te-no_0365.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0366.png,Te-no_0366.png,Brain appears normal.,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0367.png,Te-no_0367.png,Brain appears normal.,1.0,1.0,0,0,1,449,359,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0368.png,Te-no_0368.png,Brain appears normal.,1.0,1.0,0,0,1,198,150,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0369.png,Te-no_0369.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0370.png,Te-no_0370.png,Brain appears normal.,1.0,1.0,0,0,1,192,192,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0371.png,Te-no_0371.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0372.png,Te-no_0372.png,Brain appears normal.,1.0,1.0,0,0,1,221,228,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0373.png,Te-no_0373.png,Brain appears normal.,1.0,1.0,0,0,1,417,428,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0374.png,Te-no_0374.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0375.png,Te-no_0375.png,Brain appears normal.,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0376.png,Te-no_0376.png,Brain appears normal.,1.0,1.0,0,0,1,242,208,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0377.png,Te-no_0377.png,Brain appears normal.,1.0,1.0,0,0,1,262,227,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0378.png,Te-no_0378.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0379.png,Te-no_0379.png,Brain appears normal.,1.0,1.0,0,0,1,442,442,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0380.png,Te-no_0380.png,Brain appears normal.,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0381.png,Te-no_0381.png,Brain appears normal.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0382.png,Te-no_0382.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0383.png,Te-no_0383.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0384.png,Te-no_0384.png,Brain appears normal.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0385.png,Te-no_0385.png,Brain appears normal.,1.0,1.0,0,0,1,231,218,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0386.png,Te-no_0386.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0387.png,Te-no_0387.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0388.png,Te-no_0388.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0389.png,Te-no_0389.png,Brain appears normal.,1.0,1.0,0,0,1,222,227,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0390.png,Te-no_0390.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0391.png,Te-no_0391.png,Brain appears normal.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0392.png,Te-no_0392.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0393.png,Te-no_0393.png,Brain appears normal.,1.0,1.0,0,0,1,183,275,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0394.png,Te-no_0394.png,Brain appears normal.,1.0,1.0,0,0,1,259,194,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0395.png,Te-no_0395.png,Brain appears normal.,1.0,1.0,0,0,1,243,207,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0396.png,Te-no_0396.png,Brain appears normal.,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0397.png,Te-no_0397.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0398.png,Te-no_0398.png,Brain appears normal.,1.0,1.0,0,0,1,231,218,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0399.png,Te-no_0399.png,Brain appears normal.,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0400.png,Te-no_0400.png,Brain appears normal.,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0401.png,Te-no_0401.png,Brain appears normal.,1.0,1.0,0,0,1,213,236,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0402.png,Te-no_0402.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0403.png,Te-no_0403.png,Brain appears normal.,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,underdescriptive,Te-no_0404.png,Te-no_0404.png,Brain appears normal.,1.0,1.0,0,0,1,168,300,20291921,30

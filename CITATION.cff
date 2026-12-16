@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use ExtentProbe, please cite the paper (reference to be added on publication) and the upstream projects listed in README.md."
-title: "ExtentProbe: counterfactual captions for measuring extent leakage in text-guided medical image segmentation"
+message: "If you use ExtentProbe, please cite the accompanying preprint (arXiv:2611.13970) and the upstream projects listed in README.md."
+title: "ExtentProbe: counterfactual audit and evaluation protocol for benchmark prompt leakage in text-guided medical image segmentation"
 type: software
 version: 0.1.0
 license: PolyForm-Noncommercial-1.0.0

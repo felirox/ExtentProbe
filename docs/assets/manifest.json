@@ -3,113 +3,103 @@
   "figures": [
     {
       "number": 1,
-      "title": "The lesion extent in the caption changes the prediction",
-      "source": "paper/figs/fig_teaser_col.pdf",
+      "title": "Prompted target extent and predicted mask size",
+      "source": "paper/figs/fig_teaser.pdf",
       "image": "docs/assets/teaser.png",
-      "pdf_sha256": "0ee25f040cbaeec7cea514b4681d51af28a10aa472742af81859dfd8b1ca33c2",
-      "png_sha256": "194eabcf00a283394128cc567dd4c618c0faf73e31fca688e11657dad9752e7b",
-      "width": 742,
-      "height": 555
+      "pdf_sha256": "e50bf97bb69e7376fca47e1b94c77c2ba7c84c4c1fe03543bc2f12b91469be69",
+      "png_sha256": "5071fd559c8206198e644b27d84f2c757a4d7cfb4ef22397d3d4ac6eae0f93e8",
+      "width": 770,
+      "height": 667
     },
     {
       "number": 2,
-      "title": "How benchmark captions are written",
+      "title": "Mask-derived prompt construction",
       "source": "paper/figs/fig_generation.pdf",
       "image": "docs/assets/caption_generation.png",
-      "pdf_sha256": "d41f7b7b739740e0715fb3b348e3f22972c684bd2942ab535c2bf76b72c08099",
-      "png_sha256": "3602b8eae82ed19b097ac83a94b9d2757636cdefe9fd256394ec1a42273e379c",
-      "width": 1597,
-      "height": 498
+      "pdf_sha256": "fe9210b69f60e7fdf77d1846123b2a379d636e1327156a9a74003b26a2431779",
+      "png_sha256": "2c2857b49188b662b6c3d6f8d9cc37b6aa3e4e8a2fad17609d7c97db193d2d47",
+      "width": 1576,
+      "height": 533
     },
     {
       "number": 3,
-      "title": "Counterfactual caption edits",
+      "title": "Counterfactual prompt interventions",
       "source": "paper/figs/fig_protocol.pdf",
       "image": "docs/assets/captions_protocol.png",
-      "pdf_sha256": "554afa8f503c47a0f5693dc1cd897d2f5ba5699980285b4d1437d3db9e578e14",
-      "png_sha256": "425ae16d834538885e78db724e81d6d0bf978545fd0737c587f1a1f372c22d78",
-      "width": 1580,
-      "height": 440
+      "pdf_sha256": "ad7c30fe9ec0f1ed0ae45da62ee75220b0f4838d6f622a6f47da5d56f8d43274",
+      "png_sha256": "fda41bc9c560242c1bc291343ddfdc3475a94d3793ac1b901612ca8c0fd5e515",
+      "width": 1576,
+      "height": 482
     },
     {
       "number": 4,
-      "title": "ExtentSeg architecture",
+      "title": "ExtentSeg numeric area probe",
       "source": "paper/figs/fig_extentseg.pdf",
       "image": "docs/assets/extentseg.png",
-      "pdf_sha256": "d892c6902bc6989d332141342d9191e0495892b03b0c8e83d646632e1d332ac5",
-      "png_sha256": "c101380f85d9528df6e46c6cc573e6755a8fa140b49df8e0cd4601b794ee0375",
-      "width": 1485,
-      "height": 552
+      "pdf_sha256": "c67b4ea497e442e0a3453a4a00879e57997fb5fc4d4f396d86afd5f554aea9d0",
+      "png_sha256": "b1221fa1a045732d8a48c47a91eff377ea3927a38ba580b175672d43f4b261a3",
+      "width": 1493,
+      "height": 619
     },
     {
       "number": 5,
-      "title": "Dataset-level and image-specific caption benefit",
-      "source": "paper/figs/fig_decomposition.pdf",
-      "image": "docs/assets/decomposition.png",
-      "pdf_sha256": "3903d1ab51292001441f8b2e96ac175f547c9d192ea224af3930078658250fcf",
-      "png_sha256": "1d68a9825c050c41098534f6fb8f3d16e5763a7a8cbf09db6518643b66e105a1",
-      "width": 768,
-      "height": 1195
+      "title": "Grouped extent predictability from text",
+      "source": "paper/figs/fig_leak.pdf",
+      "image": "docs/assets/caption_leakage.png",
+      "pdf_sha256": "75e2f65e95abf4ae08d2719f193c943b4d1eb1200d2a03a8191561536f2ff5bf",
+      "png_sha256": "97b3dc58b3f3a473346c0cef749924e64b3de926baf2975c7b7b116fbb8ef148",
+      "width": 1576,
+      "height": 577
     },
     {
       "number": 6,
-      "title": "Sufficiency and necessity of caption attributes",
-      "source": "paper/figs/fig_attributes.pdf",
-      "image": "docs/assets/attributes.png",
-      "pdf_sha256": "18d1f108ef50d72d0b0e648530b04d64b9bf5ffb25e4cf95a2900e00356538df",
-      "png_sha256": "e6df0f9c92e58392a864896691dcbb8e9f729009bc6383119aca032feb097a44",
-      "width": 769,
-      "height": 589
+      "title": "Prior and image-specific prompt gain",
+      "source": "paper/figs/fig_decomposition.pdf",
+      "image": "docs/assets/decomposition.png",
+      "pdf_sha256": "d14f2e3a05af4be08a65788a1ba962706faf8667f989df321d62abfd7188b17d",
+      "png_sha256": "e649ac8567da619bd0b03536bd3bc34a06abbfe1ed26fae70f6b9f7df8cdb7d6",
+      "width": 770,
+      "height": 1369
     },
     {
       "number": 7,
-      "title": "Steering predictions with the size word",
-      "source": "paper/figs/fig_steering.pdf",
-      "image": "docs/assets/extent_steering.png",
-      "pdf_sha256": "3d5077c1f6897cda967969ea7e73940a58c3404888f91ee295ee7960db14789c",
-      "png_sha256": "e77ea3cd7099bd9026891928e3c837737ae8491732f7ec0a74439682b46f2650",
-      "width": 1545,
-      "height": 709
+      "title": "Single-attribute isolation and deletion",
+      "source": "paper/figs/fig_attributes.pdf",
+      "image": "docs/assets/attributes.png",
+      "pdf_sha256": "5ddaa2c81522055cee32c1ad491158120afa38da87e1bb5a98483e4db18ade62",
+      "png_sha256": "9d5a82cdad79fc706024e5d576de62c113d9f3964e382c669f94e26723433f64",
+      "width": 770,
+      "height": 1067
     },
     {
       "number": 8,
-      "title": "Predicted area under different captions",
-      "source": "paper/figs/fig_axis.pdf",
-      "image": "docs/assets/area_axis.png",
-      "pdf_sha256": "d3652a2f8404708d2cbbd8819834841a864dad74d63a0050995f9131d2c73cd5",
-      "png_sha256": "31e9a7ed56a253cc7bfb8570e6a68ba14bd4508a7908a5e278cadace4f4573dd",
-      "width": 768,
-      "height": 416
+      "title": "Spatial mechanism and extent-error dose response",
+      "source": "paper/figs/fig_mechanism_doseresponse.pdf",
+      "image": "docs/assets/mechanism_doseresponse.png",
+      "pdf_sha256": "2504d95a4cacaa9493b345526aa87cbe7e94e2f1633b79a74a6da5a00d5c8078",
+      "png_sha256": "14bc02f72c7623c68f75e153155cd2be542ebc84782a31b728cca80e8c669ba4",
+      "width": 1576,
+      "height": 1536
     },
     {
       "number": 9,
-      "title": "Retraining with counterfactual captions",
+      "title": "Counterfactual retraining across five arms",
       "source": "paper/figs/fig_retraining.pdf",
       "image": "docs/assets/retraining.png",
-      "pdf_sha256": "f69cecb22ff328e7efbde04e119e9dad33f01a64086f4ed5910cb220044ce7c6",
-      "png_sha256": "f4fbb69915a33659a5c5a15128b873df15188323d167d27d33df774406fba442",
-      "width": 1581,
-      "height": 641
-    },
-    {
-      "number": 10,
-      "title": "Caption-only leakage score",
-      "source": "paper/figs/fig_leak.pdf",
-      "image": "docs/assets/caption_leakage.png",
-      "pdf_sha256": "a5be80e9ffab394e659c6db24794b69e1f6ff3928e889f8659edbd924e9acb49",
-      "png_sha256": "88cceb029ed73e9bd8925e66436df9440a3b4b4d0ef9d61071b9c6ed028f9624",
-      "width": 1609,
-      "height": 495
+      "pdf_sha256": "2da60f4ce02d8e2a93d35aa6ec69fc4179c27e4781c38d12d15ff4d16287b7c1",
+      "png_sha256": "9d26906b6c2a42b8ff1137b56c8d85131d00daf97595c4a67b8aa0d5bcdc1692",
+      "width": 1576,
+      "height": 1342
     },
     {
       "number": null,
       "title": "Graphical abstract",
       "source": "paper/figs/graphical_abstract.pdf",
       "image": "docs/assets/graphical_abstract.png",
-      "pdf_sha256": "5062c62be913e8e31f6cea4d9d0ee23093271ccb0f53089389e37ce7c541a70c",
-      "png_sha256": "ffdba6d6dd0d05797fa47810bde4d429b080c36744f4340453dd409320114960",
-      "width": 1126,
-      "height": 434
+      "pdf_sha256": "f205dffb2d5b9027f32e054a6cefdd5d3f2770905bfcc8f99c1cabb58042db85",
+      "png_sha256": "fff6112a51aa44c98c8d491eaca1d32aba3839b0313e0389a6f6e3f7bd63caf1",
+      "width": 1352,
+      "height": 486
     }
   ]
 }

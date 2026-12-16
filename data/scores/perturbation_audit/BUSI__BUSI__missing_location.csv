@@ -1,0 +1,79 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BUSI,BUSI,missing_location,102_malignant.png,102_malignant.png,One large kidney-shaped malignant tumor in the breast ultrasound image.,0.7733736762481089,0.7889940574455788,63800,78315,0,551,916,20260921,30
+BUSI,BUSI,missing_location,103_normal.png,103_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,574,772,20260921,30
+BUSI,BUSI,missing_location,116_benign.png,116_benign.png,One medium triangular-shaped benign tumor in the breast ultrasound image.,0.0,0.0,5501,37512,0,588,766,20260921,30
+BUSI,BUSI,missing_location,116_malignant.png,116_malignant.png,One small oval-shaped malignant tumor in the breast ultrasound image.,0.20167802170073176,0.22157824683146418,13582,18122,0,434,582,20260921,30
+BUSI,BUSI,missing_location,128_malignant.png,128_malignant.png,One large oval-shaped malignant tumor in the breast ultrasound image.,0.8389586248668519,0.8537990732665821,105745,85771,0,468,625,20260921,30
+BUSI,BUSI,missing_location,129_benign.png,129_benign.png,One large kidney-shaped benign tumor in the breast ultrasound image.,0.8845988845988846,0.9332024097748676,6490,7496,0,587,775,20260921,30
+BUSI,BUSI,missing_location,129_malignant.png,129_malignant.png,One medium irregular malignant tumor in the breast ultrasound image.,0.7693723454459651,0.7860265828156561,103510,66010,0,458,569,20260921,30
+BUSI,BUSI,missing_location,12_normal.png,12_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,583,779,20260921,30
+BUSI,BUSI,missing_location,133_normal.png,133_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,471,560,20260921,30
+BUSI,BUSI,missing_location,134_benign.png,134_benign.png,One small irregular benign tumor in the breast ultrasound image.,0.8779160186625194,0.9566734345800064,1257,1315,0,345,378,20260921,30
+BUSI,BUSI,missing_location,138_benign.png,138_benign.png,One large irregular benign tumor in the breast ultrasound image.,0.7505486466715435,0.8263130326784941,2052,3416,0,600,766,20260921,30
+BUSI,BUSI,missing_location,13_malignant.png,13_malignant.png,One medium irregular malignant tumor in the breast ultrasound image.,0.8179475164011246,0.850528535348674,15446,18698,0,393,468,20260921,30
+BUSI,BUSI,missing_location,13_normal.png,13_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,574,779,20260921,30
+BUSI,BUSI,missing_location,140_malignant.png,140_malignant.png,One medium irregular malignant tumor in the breast ultrasound image.,0.7677358304026666,0.788912267793711,29390,41413,0,463,546,20260921,30
+BUSI,BUSI,missing_location,141_benign.png,141_benign.png,One large triangular-shaped benign tumor in the breast ultrasound image.,0.8929358803946686,0.9062620094804129,136993,112026,0,471,567,20260921,30
+BUSI,BUSI,missing_location,154_benign.png,154_benign.png,One small oval-shaped benign tumor in the breast ultrasound image.,0.912961210974456,0.9719943284319279,2060,2168,0,464,556,20260921,30
+BUSI,BUSI,missing_location,165_malignant.png,165_malignant.png,One large oval-shaped malignant tumor in the breast ultrasound image.,0.7060338673711943,0.7369363586520666,70769,65114,0,332,505,20260921,30
+BUSI,BUSI,missing_location,169_malignant.png,169_malignant.png,One medium circle-shaped malignant tumor in the breast ultrasound image.,0.06086487017130516,0.06819711242649575,1305,39441,0,463,557,20260921,30
+BUSI,BUSI,missing_location,186_benign.png,186_benign.png,One medium oval-shaped benign tumor in the breast ultrasound image.,0.9456251251394411,0.963738791894359,33341,36581,0,574,741,20260921,30
+BUSI,BUSI,missing_location,187_malignant.png,187_malignant.png,One medium triangular-shaped malignant tumor in the breast ultrasound image.,0.7012980867809656,0.7213045755717201,54503,72299,0,585,765,20260921,30
+BUSI,BUSI,missing_location,190_benign.png,190_benign.png,One large kidney-shaped benign tumor in the breast ultrasound image.,0.8830065264049292,0.9029825181555354,30729,37762,0,470,734,20260921,30
+BUSI,BUSI,missing_location,198_malignant.png,198_malignant.png,One small triangular-shaped malignant tumor in the breast ultrasound image.,0.4097013282453952,0.42911240260246547,33439,21069,0,677,616,20260921,30
+BUSI,BUSI,missing_location,199_malignant.png,199_malignant.png,One medium circle-shaped malignant tumor in the breast ultrasound image.,0.6678385599774996,0.6934225239330253,15851,26815,0,473,504,20260921,30
+BUSI,BUSI,missing_location,209_malignant.png,209_malignant.png,One large square-shaped malignant tumor in the breast ultrasound image.,0.42968917012270724,0.4606099475200755,5025,18364,0,471,508,20260921,30
+BUSI,BUSI,missing_location,20_benign.png,20_benign.png,One small oval-shaped benign tumor in the breast ultrasound image.,0.89060179619546,0.9321703785280924,6488,7653,0,473,319,20260921,30
+BUSI,BUSI,missing_location,210_benign.png,210_benign.png,One large square-shaped benign tumor in the breast ultrasound image.,0.3892477758176488,0.40896282648232307,21372,57421,0,471,563,20260921,30
+BUSI,BUSI,missing_location,214_benign.png,214_benign.png,One large oval-shaped benign tumor in the breast ultrasound image.,0.861112923217431,0.8915648019441363,13344,17314,0,396,602,20260921,30
+BUSI,BUSI,missing_location,219_benign.png,219_benign.png,One small circle-shaped benign tumor in the breast ultrasound image.,0.26367023194327605,0.31835655610971286,6119,10523,0,396,608,20260921,30
+BUSI,BUSI,missing_location,220_benign.png,220_benign.png,One medium square-shaped benign tumor in the breast ultrasound image.,0.5633844231264012,0.5919337807934417,7666,19541,0,396,609,20260921,30
+BUSI,BUSI,missing_location,227_benign.png,227_benign.png,One large oval-shaped benign tumor in the breast ultrasound image.,0.864140834290088,0.9115200127486972,6774,8904,0,468,567,20260921,30
+BUSI,BUSI,missing_location,239_benign.png,239_benign.png,One small circle-shaped benign tumor in the breast ultrasound image.,0.8860837915279176,0.9349837698645291,6227,6686,0,473,560,20260921,30
+BUSI,BUSI,missing_location,23_benign.png,23_benign.png,One medium square-shaped benign tumor in the breast ultrasound image.,0.9536720118582401,0.980379179350864,18935,18170,0,583,779,20260921,30
+BUSI,BUSI,missing_location,240_benign.png,240_benign.png,One medium circle-shaped benign tumor in the breast ultrasound image.,0.8676814298340371,0.8901931328268102,28187,22728,0,473,556,20261921,30
+BUSI,BUSI,missing_location,244_benign.png,244_benign.png,One small oval-shaped benign tumor in the breast ultrasound image.,0.9355409952187002,0.9778369117435761,5479,5815,0,475,561,20261921,30
+BUSI,BUSI,missing_location,24_benign.png,24_benign.png,One large irregular benign tumor in the breast ultrasound image.,0.8708487084870848,0.9144032831226644,5465,7001,0,467,556,20261921,30
+BUSI,BUSI,missing_location,264_benign.png,264_benign.png,One small oval-shaped benign tumor in the breast ultrasound image.,0.9440752351097179,0.9733764337714562,16253,15647,0,391,462,20261921,30
+BUSI,BUSI,missing_location,270_benign.png,270_benign.png,One medium oval-shaped benign tumor in the breast ultrasound image.,0.6304047042545832,0.6695289952933798,3646,7918,0,328,500,20261921,30
+BUSI,BUSI,missing_location,286_benign.png,286_benign.png,One large circle-shaped benign tumor in the breast ultrasound image.,0.947105550466199,0.9680322773025224,38246,41441,0,490,620,20261921,30
+BUSI,BUSI,missing_location,290_benign.png,290_benign.png,One medium kidney-shaped benign tumor in the breast ultrasound image.,0.9507410546334002,0.97755127304809,23937,24440,0,389,465,20261921,30
+BUSI,BUSI,missing_location,293_benign.png,293_benign.png,One large kidney-shaped benign tumor in the breast ultrasound image.,0.32392563507386596,0.3396796931005818,7486,38611,0,389,473,20261921,30
+BUSI,BUSI,missing_location,299_benign.png,299_benign.png,One medium kidney-shaped benign tumor in the breast ultrasound image.,0.19191223089009565,0.2079035752787267,10530,25747,0,392,463,20261921,30
+BUSI,BUSI,missing_location,308_benign.png,308_benign.png,One medium triangular-shaped benign tumor in the breast ultrasound image.,0.7375848990032636,0.7784758240456386,4201,7136,0,468,552,20261921,30
+BUSI,BUSI,missing_location,30_malignant.png,30_malignant.png,One small circle-shaped malignant tumor in the breast ultrasound image.,0.33865705354902004,0.3534387338228,70413,17245,0,468,573,20261921,30
+BUSI,BUSI,missing_location,333_benign.png,333_benign.png,One small kidney-shaped benign tumor in the breast ultrasound image.,0.8705893083123368,0.8912073534645253,48986,38727,0,569,777,20261921,30
+BUSI,BUSI,missing_location,337_benign.png,337_benign.png,One medium kidney-shaped benign tumor in the breast ultrasound image.,0.5625489683990598,0.5922677661090174,7091,15883,0,487,555,20261921,30
+BUSI,BUSI,missing_location,356_benign.png,356_benign.png,One large irregular benign tumor in the breast ultrasound image.,0.8620725933719096,0.8819200783300475,38618,46927,0,468,556,20261921,30
+BUSI,BUSI,missing_location,374_benign.png,374_benign.png,One large irregular benign tumor in the breast ultrasound image.,0.26878146072751447,0.30449798286885965,1415,9114,0,468,544,20261921,30
+BUSI,BUSI,missing_location,387_benign.png,387_benign.png,One large oval-shaped benign tumor in the breast ultrasound image.,0.8775847808105872,0.8994770986817942,19230,24294,0,486,549,20261921,30
+BUSI,BUSI,missing_location,38_normal.png,38_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,619,763,20261921,30
+BUSI,BUSI,missing_location,392_benign.png,392_benign.png,One large irregular benign tumor in the breast ultrasound image.,0.9345124843074348,0.9483095834730534,88348,90877,0,477,729,20261921,30
+BUSI,BUSI,missing_location,411_benign.png,411_benign.png,One large triangular-shaped benign tumor in the breast ultrasound image.,0.9409372046561151,0.959849479905359,40403,43186,0,587,602,20261921,30
+BUSI,BUSI,missing_location,41_normal.png,41_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,600,761,20261921,30
+BUSI,BUSI,missing_location,426_benign.png,426_benign.png,One small oval-shaped benign tumor in the breast ultrasound image.,0.3240431775087128,0.340724063630263,79105,15296,0,465,549,20261921,30
+BUSI,BUSI,missing_location,428_benign.png,428_benign.png,One small kidney-shaped benign tumor in the breast ultrasound image.,0.9246960730007872,0.9580472928525149,17602,16699,0,382,769,20261921,30
+BUSI,BUSI,missing_location,431_benign.png,431_benign.png,One small square-shaped benign tumor in the breast ultrasound image.,0.8711943793911007,0.9416419598527632,4066,3620,0,431,582,20261921,30
+BUSI,BUSI,missing_location,435_benign.png,435_benign.png,One large kidney-shaped benign tumor in the breast ultrasound image.,0.8998883513211761,0.9474699288470343,3850,4211,0,469,552,20261921,30
+BUSI,BUSI,missing_location,48_malignant.png,48_malignant.png,One large circle-shaped malignant tumor in the breast ultrasound image.,0.8779898354479866,0.9108577846439653,12628,15509,0,493,552,20261921,30
+BUSI,BUSI,missing_location,49_benign.png,49_benign.png,One small oval-shaped benign tumor in the breast ultrasound image.,0.9638479585043628,0.9751293783150311,143015,137882,0,576,777,20261921,30
+BUSI,BUSI,missing_location,49_normal.png,49_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,316,396,20261921,30
+BUSI,BUSI,missing_location,4_malignant.png,4_malignant.png,One large oval-shaped malignant tumor in the breast ultrasound image.,0.7113135341993209,0.7421627043360225,13990,23116,0,473,432,20261921,30
+BUSI,BUSI,missing_location,53_malignant.png,53_malignant.png,One medium oval-shaped malignant tumor in the breast ultrasound image.,0.7781054869137771,0.8175163041157762,15881,21754,0,471,569,20261921,30
+BUSI,BUSI,missing_location,53_normal.png,53_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,648,757,20261921,30
+BUSI,BUSI,missing_location,54_benign.png,54_benign.png,One medium triangular-shaped benign tumor in the breast ultrasound image.,0.9244157484735771,0.953318921053636,20750,21997,0,468,616,20261921,30
+BUSI,BUSI,missing_location,55_benign.png,55_benign.png,One small square-shaped benign tumor in the breast ultrasound image.,0.8945303484883452,0.9376486450382553,8946,8386,0,614,763,20261921,30
+BUSI,BUSI,missing_location,55_normal.png,55_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,491,557,20262921,30
+BUSI,BUSI,missing_location,59_benign.png,59_benign.png,One small circle-shaped benign tumor in the breast ultrasound image.,0.892642791843873,0.9273396446207461,13832,11327,0,468,563,20262921,30
+BUSI,BUSI,missing_location,60_normal.png,60_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,486,552,20262921,30
+BUSI,BUSI,missing_location,64_malignant.png,64_malignant.png,One medium triangular-shaped malignant tumor in the breast ultrasound image.,0.7926394027700469,0.8248043490734779,25526,35556,0,479,772,20262921,30
+BUSI,BUSI,missing_location,65_benign.png,65_benign.png,One small square-shaped benign tumor in the breast ultrasound image.,0.9586603394780069,0.9863305721043165,11242,10674,0,474,564,20262921,30
+BUSI,BUSI,missing_location,66_normal.png,66_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,468,561,20262921,30
+BUSI,BUSI,missing_location,71_malignant.png,71_malignant.png,One medium square-shaped malignant tumor in the breast ultrasound image.,0.9086902195553969,0.9290254657693588,74179,71479,0,592,528,20262921,30
+BUSI,BUSI,missing_location,71_normal.png,71_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,470,547,20262921,30
+BUSI,BUSI,missing_location,72_benign.png,72_benign.png,One large kidney-shaped benign tumor in the breast ultrasound image.,0.9341833777674742,0.9571429203221995,20685,22450,0,465,557,20262921,30
+BUSI,BUSI,missing_location,73_normal.png,73_normal.png,No tumor visible in the breast ultrasound image.,1.0,1.0,0,0,1,474,509,20262921,30
+BUSI,BUSI,missing_location,75_malignant.png,75_malignant.png,One large irregular malignant tumor in the breast ultrasound image.,0.6731941705763695,0.6940275329003391,39280,48962,0,412,441,20262921,30
+BUSI,BUSI,missing_location,80_benign.png,80_benign.png,One medium circle-shaped benign tumor in the breast ultrasound image.,0.962619437892296,0.9751254606821783,60746,64319,0,473,561,20262921,30
+BUSI,BUSI,missing_location,87_malignant.png,87_malignant.png,One small kidney-shaped malignant tumor in the breast ultrasound image.,0.8669625019889327,0.891026279654491,30544,26019,0,499,561,20262921,30
+BUSI,BUSI,missing_location,96_malignant.png,96_malignant.png,One large circle-shaped malignant tumor in the breast ultrasound image.,0.8956884561891516,0.9161566654580804,57534,51035,0,483,560,20262921,30

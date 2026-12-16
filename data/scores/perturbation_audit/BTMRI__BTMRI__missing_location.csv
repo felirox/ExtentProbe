@@ -1,0 +1,1006 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BTMRI,BTMRI,missing_location,100.png,100.png,A meningioma tumor is detected in the brain.,0.8136105860113422,0.8867987672635116,2443,2847,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1004.png,1004.png,A pituitary tumor is detected in the brain.,0.879837067209776,0.9682728253022918,1457,1489,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1007.png,1007.png,A pituitary tumor is detected in the brain.,0.8536903984323971,0.9357496105942043,1399,1663,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1008.png,1008.png,A pituitary tumor is detected in the brain.,0.8998268612416522,0.9692348225822743,2065,1978,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1011.png,1011.png,A pituitary tumor is detected in the brain.,0.8099905153335442,0.886313507123398,1337,1826,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1015.png,1015.png,A pituitary tumor is detected in the brain.,0.8283422459893048,0.91258378113994,1878,1862,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1016.png,1016.png,A pituitary tumor is detected in the brain.,0.7153945666235446,0.8136018267108218,1619,1473,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,102.png,102.png,A meningioma tumor is detected in the brain.,0.899791460871474,0.9552951501934611,4753,4358,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1023.png,1023.png,A pituitary tumor is detected in the brain.,0.9373504153174715,0.9839816195842901,3635,3468,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1027.png,1027.png,A pituitary tumor is detected in the brain.,0.7623724971666037,0.8211989256089773,2091,3203,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1029.png,1029.png,A pituitary tumor is detected in the brain.,0.6282051282051282,0.7406425322761903,455,793,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1031.png,1031.png,A pituitary tumor is detected in the brain.,0.9150214592274678,0.9638854065908001,2834,2991,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1035.png,1035.png,A pituitary tumor is detected in the brain.,0.9257748776508973,0.9714887124137354,3632,3724,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1037.png,1037.png,A pituitary tumor is detected in the brain.,0.9434526426875385,0.9835666786536476,5707,5664,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1039.png,1039.png,A pituitary tumor is detected in the brain.,0.9436814649206856,0.9825487711598433,4626,4767,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1040.png,1040.png,A pituitary tumor is detected in the brain.,0.936143361938415,0.9853903277589464,4153,3771,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1041.png,1041.png,A pituitary tumor is detected in the brain.,0.9037351958700274,0.9786283273021452,1718,1575,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1047.png,1047.png,A pituitary tumor is detected in the brain.,0.8918733726188844,0.944837640048872,4005,3292,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1053.png,1053.png,A pituitary tumor is detected in the brain.,0.40053835800807536,0.4736018803831903,3494,3936,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1054.png,1054.png,A pituitary tumor is detected in the brain.,0.8845568077977459,0.9389241125686517,3366,3200,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1057.png,1057.png,A pituitary tumor is detected in the brain.,0.9051847608135205,0.9615932386992814,3567,3415,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1060.png,1060.png,A pituitary tumor is detected in the brain.,0.7616279069767442,0.8290657556236503,3619,2229,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1061.png,1061.png,A pituitary tumor is detected in the brain.,0.7577836411609499,0.8452929626515792,1709,2081,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1069.png,1069.png,A pituitary tumor is detected in the brain.,0.7100119664938173,0.799272469262665,1614,893,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1072.png,1072.png,A pituitary tumor is detected in the brain.,0.8762214983713354,0.9636058170181638,341,273,0,256,256,20260921,30
+BTMRI,BTMRI,missing_location,1073.png,1073.png,A pituitary tumor is detected in the brain.,0.7253521126760564,0.9110187002666819,362,206,0,256,256,20260921,30
+BTMRI,BTMRI,missing_location,1074.png,1074.png,A pituitary tumor is detected in the brain.,0.7533333333333333,0.8588838335685572,1496,904,0,256,256,20260921,30
+BTMRI,BTMRI,missing_location,1078.png,1078.png,A pituitary tumor is detected in the brain.,0.7579748317237343,0.8279319944377531,3952,2882,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,108.png,108.png,A meningioma tumor is detected in the brain.,0.9500061417516276,0.9831069789096176,8352,7930,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1084.png,1084.png,A pituitary tumor is detected in the brain.,0.9166666666666666,0.9813507100378102,1331,1477,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1085.png,1085.png,A pituitary tumor is detected in the brain.,0.6737792367665162,0.7429902164080583,1851,3023,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1089.png,1089.png,A pituitary tumor is detected in the brain.,0.9102136593800173,0.9596760008474855,4128,3969,0,512,512,20260921,30
+BTMRI,BTMRI,missing_location,1092.png,1092.png,A pituitary tumor is detected in the brain.,0.9350017379214459,0.9859538501512649,2820,2934,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1093.png,1093.png,A pituitary tumor is detected in the brain.,0.8324475524475524,0.9180229631580549,2022,1553,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1096.png,1096.png,A pituitary tumor is detected in the brain.,0.8062373664452787,0.8861130174463785,1954,1509,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1103.png,1103.png,A pituitary tumor is detected in the brain.,0.5634229458538432,0.6297601161634293,3576,1706,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1107.png,1107.png,A pituitary tumor is detected in the brain.,0.7882947976878613,0.8971523032522798,1653,1115,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1111.png,1111.png,A pituitary tumor is detected in the brain.,0.8391783567134269,0.9226602663616525,2171,1821,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1113.png,1113.png,A pituitary tumor is detected in the brain.,0.7435396308360478,0.8201063242199745,1724,2881,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1114.png,1114.png,A pituitary tumor is detected in the brain.,0.8490447854682117,0.9088202765725569,2713,3673,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1118.png,1118.png,A pituitary tumor is detected in the brain.,0.7969309462915601,0.8809087310773562,1794,2116,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1120.png,1120.png,A pituitary tumor is detected in the brain.,0.7974733517568101,0.8639785052865597,2324,2742,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1123.png,1123.png,A pituitary tumor is detected in the brain.,0.817492963844988,0.8820242788031828,2131,2488,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1124.png,1124.png,A pituitary tumor is detected in the brain.,0.8204916339599256,0.8859200684294738,2360,2481,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1125.png,1125.png,A pituitary tumor is detected in the brain.,0.8822763622838014,0.946638093843347,2641,2736,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1126.png,1126.png,A pituitary tumor is detected in the brain.,0.8787494719053655,0.9452978108145614,2264,2470,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1130.png,1130.png,A pituitary tumor is detected in the brain.,0.9224782999102066,0.9651139444143094,3540,3142,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1134.png,1134.png,A pituitary tumor is detected in the brain.,0.8241631396691035,0.9115563460282798,1421,1178,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1137.png,1137.png,A pituitary tumor is detected in the brain.,0.8774849745723532,0.9491412857036962,2220,2106,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1138.png,1138.png,A pituitary tumor is detected in the brain.,0.565712956501512,0.6301299425074205,1241,3058,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,114.png,114.png,A meningioma tumor is detected in the brain.,0.8663780663780664,0.9501013058394432,1726,1739,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1140.png,1140.png,A pituitary tumor is detected in the brain.,0.8539114043355325,0.9325319600005907,1791,1392,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1144.png,1144.png,A pituitary tumor is detected in the brain.,0.8810308660473479,0.9555530886057106,1759,1578,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1146.png,1146.png,A pituitary tumor is detected in the brain.,0.9018075232046898,0.9675714302675313,2170,1924,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1148.png,1148.png,A pituitary tumor is detected in the brain.,0.7434139299891735,0.8611656889021185,1554,1217,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1149.png,1149.png,A pituitary tumor is detected in the brain.,0.7629860913993756,0.8361998654453743,1511,2012,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1150.png,1150.png,A pituitary tumor is detected in the brain.,0.641042345276873,0.7246912151424325,1052,2018,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1156.png,1156.png,A pituitary tumor is detected in the brain.,0.7653220414530867,0.8326436364636854,1880,2607,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1160.png,1160.png,A pituitary tumor is detected in the brain.,0.8859947149867875,0.9428852495840655,2548,2750,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1163.png,1163.png,A pituitary tumor is detected in the brain.,0.9372114496768237,0.9807972613051491,4380,4284,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1165.png,1165.png,A pituitary tumor is detected in the brain.,0.9529501043445266,0.9924106125475537,5292,5250,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1169.png,1169.png,A pituitary tumor is detected in the brain.,0.9503306599127621,0.9942022383863106,3637,3470,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,117.png,117.png,A meningioma tumor is detected in the brain.,0.5566138985779447,0.5931166886521524,10381,4527,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1170.png,1170.png,A pituitary tumor is detected in the brain.,0.9464692482915718,0.9882279120232622,4301,4479,0,512,512,20261921,30
+BTMRI,BTMRI,missing_location,1177.png,1177.png,A pituitary tumor is detected in the brain.,0.9322984044846917,0.991907345978623,2285,2353,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1178.png,1178.png,A pituitary tumor is detected in the brain.,0.8971379011274935,0.9398658554266012,2688,3077,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1179.png,1179.png,A pituitary tumor is detected in the brain.,0.8520599250936329,0.9125654300094758,2504,2836,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1189.png,1189.png,A pituitary tumor is detected in the brain.,0.5629820051413882,0.6253001873192632,1222,2668,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1192.png,1192.png,A pituitary tumor is detected in the brain.,0.8148936170212766,0.8819761878493809,2420,3220,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,121.png,121.png,A meningioma tumor is detected in the brain.,0.9459727608911338,0.9851286188895699,5424,5663,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1211.png,1211.png,A pituitary tumor is detected in the brain.,0.9444519529666171,0.9905001151973715,3735,3664,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,122.png,122.png,A meningioma tumor is detected in the brain.,0.9516414389620601,0.9903774590155568,5034,5140,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1223.png,1223.png,A pituitary tumor is detected in the brain.,0.8929784824462061,0.9726925484206815,1789,1743,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1225.png,1225.png,A pituitary tumor is detected in the brain.,0.737525354969574,0.8319661437833157,1226,1239,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1239.png,1239.png,A pituitary tumor is detected in the brain.,0.8878704552398411,0.9627905311549939,1517,1756,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,124.png,124.png,A meningioma tumor is detected in the brain.,0.8863319386331938,0.9404420158010283,4341,4263,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1241.png,1241.png,A pituitary tumor is detected in the brain.,0.8775388291517324,0.9478517756704874,1480,1868,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1243.png,1243.png,A pituitary tumor is detected in the brain.,0.9360742040611683,0.9857757264034371,1889,2100,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1246.png,1246.png,A pituitary tumor is detected in the brain.,0.8960817717206133,0.963454508838359,1615,1907,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1247.png,1247.png,A pituitary tumor is detected in the brain.,0.9383080901366827,0.9843234910387048,2731,2683,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1248.png,1248.png,A pituitary tumor is detected in the brain.,0.9547169811320755,0.991960940423755,3118,3242,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1249.png,1249.png,A pituitary tumor is detected in the brain.,0.9370751263726687,0.9802808214054052,2841,2896,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1250.png,1250.png,A pituitary tumor is detected in the brain.,0.9108957693216734,0.9764239660818026,2077,2154,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1251.png,1251.png,A pituitary tumor is detected in the brain.,0.9069767441860465,0.9839648006388809,1252,1242,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1252.png,1252.png,A pituitary tumor is detected in the brain.,0.8895330112721417,0.9640619645733147,1462,1643,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1253.png,1253.png,A pituitary tumor is detected in the brain.,0.9126155681479272,0.9758983050780191,1592,1761,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1254.png,1254.png,A pituitary tumor is detected in the brain.,0.8914858096828047,0.9678614607718998,1418,1577,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1267.png,1267.png,A pituitary tumor is detected in the brain.,0.822680412371134,0.9587277985623118,490,480,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1273.png,1273.png,A pituitary tumor is detected in the brain.,0.7626502655856864,0.8403035398807718,1365,2212,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1279.png,1279.png,A pituitary tumor is detected in the brain.,0.45727204220045214,0.5236432507203777,5118,1517,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,128.png,128.png,A meningioma tumor is detected in the brain.,0.7857729587645802,0.8396851919044654,6392,5782,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1280.png,1280.png,A pituitary tumor is detected in the brain.,0.3984526112185687,0.45385517903195827,6210,1545,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1281.png,1281.png,A pituitary tumor is detected in the brain.,0.4253278804117896,0.48634047457192625,5583,1508,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1282.png,1282.png,A pituitary tumor is detected in the brain.,0.6435320391685277,0.7168570113944003,3881,1940,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1283.png,1283.png,A pituitary tumor is detected in the brain.,0.9123134328358209,0.9735445193883594,1630,1586,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,1293.png,1293.png,A pituitary tumor is detected in the brain.,0.8167243005344231,0.9198721349987343,1355,1826,0,512,512,20262921,30
+BTMRI,BTMRI,missing_location,13.png,13.png,A meningioma tumor is detected in the brain.,0.9705863828179127,0.9963403461315848,8000,7877,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1309.png,1309.png,A pituitary tumor is detected in the brain.,0.8691695108077361,0.95462823409531,1244,1393,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,131.png,131.png,A meningioma tumor is detected in the brain.,0.929845422116528,0.9737365298769612,4760,4491,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1326.png,1326.png,A pituitary tumor is detected in the brain.,0.8474219572079972,0.9371480306099998,1589,1262,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1331.png,1331.png,A pituitary tumor is detected in the brain.,0.7566929133858268,0.8487114370037301,973,1567,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1333.png,1333.png,A pituitary tumor is detected in the brain.,0.7252058016464131,0.837703676785909,1626,925,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1334.png,1334.png,A pituitary tumor is detected in the brain.,0.8637981235846005,0.9365816676441702,1717,1374,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1341.png,1341.png,A pituitary tumor is detected in the brain.,0.7778594170952731,0.8596310957724158,2282,1801,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1345.png,1345.png,A pituitary tumor is detected in the brain.,0.8314768235716853,0.9341283705768707,1626,1157,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1346.png,1346.png,A pituitary tumor is detected in the brain.,0.7674418604651163,0.8678860772517716,1027,1037,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1353.png,1353.png,A pituitary tumor is detected in the brain.,0.8994227353463587,0.9489275063605778,4492,4516,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1355.png,1355.png,A pituitary tumor is detected in the brain.,0.9020746179458721,0.9472503439311506,5318,6395,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1361.png,1361.png,A pituitary tumor is detected in the brain.,0.8412806539509536,0.9164187575517411,3021,2851,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1364.png,1364.png,A pituitary tumor is detected in the brain.,0.937873357228196,0.9801695310740499,3346,3350,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1365.png,1365.png,A pituitary tumor is detected in the brain.,0.8719596145020652,0.932858463269632,3520,3017,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1367.png,1367.png,A pituitary tumor is detected in the brain.,0.9165749504732555,0.976424071915471,2098,2445,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1368.png,1368.png,A pituitary tumor is detected in the brain.,0.9154342055365946,0.9900606499275195,1316,1321,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1370.png,1370.png,A pituitary tumor is detected in the brain.,0.9070069204152249,0.9764484369620408,2349,2275,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1371.png,1371.png,A pituitary tumor is detected in the brain.,0.8609451385116784,0.9362418501780496,1901,1781,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1372.png,1372.png,A pituitary tumor is detected in the brain.,0.881159420289855,0.9717690218846171,1383,1377,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1373.png,1373.png,A pituitary tumor is detected in the brain.,0.9164627752534079,0.9803018914769935,1355,1506,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1378.png,1378.png,A pituitary tumor is detected in the brain.,0.49495875343721357,0.6632859626056139,821,270,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,138.png,138.png,A meningioma tumor is detected in the brain.,0.8838508296369312,0.9421065723332053,3122,2965,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1380.png,1380.png,A pituitary tumor is detected in the brain.,0.7196538373946709,0.8212013718806586,2729,1662,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1381.png,1381.png,A pituitary tumor is detected in the brain.,0.7833415964303421,0.88725360499409,829,1188,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1384.png,1384.png,A pituitary tumor is detected in the brain.,0.6799059315390645,0.7453803559867629,1310,2517,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1387.png,1387.png,A pituitary tumor is detected in the brain.,0.6707978311386522,0.748285398832706,1339,2534,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1388.png,1388.png,A pituitary tumor is detected in the brain.,0.8671134735382482,0.9369459263776111,2065,2262,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1397.png,1397.png,A pituitary tumor is detected in the brain.,0.9169620253164557,0.9641885020938623,4146,3754,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1398.png,1398.png,A pituitary tumor is detected in the brain.,0.9011996225906457,0.9574291198751796,4058,3361,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1399.png,1399.png,A pituitary tumor is detected in the brain.,0.8153310104529616,0.8848315394106714,3737,2577,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1401.png,1401.png,A pituitary tumor is detected in the brain.,0.9345926800472255,0.9908964637168799,2133,2102,0,512,512,20263921,30
+BTMRI,BTMRI,missing_location,1402.png,1402.png,A pituitary tumor is detected in the brain.,0.7987616099071208,0.8910185215566931,1511,1073,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1406.png,1406.png,A pituitary tumor is detected in the brain.,0.8253387037715123,0.9145992024935711,1181,1550,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1407.png,1407.png,A pituitary tumor is detected in the brain.,0.6706864564007421,0.7753864891648953,1045,1111,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1410.png,1410.png,A pituitary tumor is detected in the brain.,0.7058823529411765,0.8303350828056676,1242,832,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1411.png,1411.png,A pituitary tumor is detected in the brain.,0.8683308859520313,0.9662329652700342,1130,913,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1425.png,1425.png,A pituitary tumor is detected in the brain.,0.9364073980238156,0.9959466572185317,1919,2028,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1426.png,1426.png,A pituitary tumor is detected in the brain.,0.9050343249427918,0.9706494204543057,1731,1765,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1435.png,1435.png,A pituitary tumor is detected in the brain.,0.7825200662504778,0.8475065693955781,3071,4778,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1436.png,1436.png,A pituitary tumor is detected in the brain.,0.9118773946360154,0.9644409610823617,3940,4412,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1437.png,1437.png,A pituitary tumor is detected in the brain.,0.8852506103690938,0.9419628506254604,3192,3771,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1442.png,1442.png,A pituitary tumor is detected in the brain.,0.9417301658449126,0.9928948631625544,2231,2231,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1457.png,1457.png,A pituitary tumor is detected in the brain.,0.8400556328233658,0.9174386543362538,1684,1911,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1458.png,1458.png,A pituitary tumor is detected in the brain.,0.822401614530777,0.8988750111813486,1801,2163,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1459.png,1459.png,A pituitary tumor is detected in the brain.,0.8066528066528067,0.887068294512645,2066,2263,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1461.png,1461.png,A pituitary tumor is detected in the brain.,0.4165278934221482,0.46149006431466727,2414,7194,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1464.png,1464.png,A pituitary tumor is detected in the brain.,0.9410342511752854,0.9884779174970192,3584,3861,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1465.png,1465.png,A pituitary tumor is detected in the brain.,0.9203233256351039,0.9662817272235207,3638,3290,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1466.png,1466.png,A pituitary tumor is detected in the brain.,0.8821572404132376,0.9427358384294118,2975,2736,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1472.png,1472.png,A pituitary tumor is detected in the brain.,0.7498400511836213,0.8711927264474483,728,835,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1477.png,1477.png,A pituitary tumor is detected in the brain.,0.8293910417715148,0.9287108910282645,832,1155,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1480.png,1480.png,A pituitary tumor is detected in the brain.,0.8923829489867225,0.9730802075003228,1408,1454,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1481.png,1481.png,A pituitary tumor is detected in the brain.,0.864696734059098,0.955640325176102,1522,1693,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1482.png,1482.png,A pituitary tumor is detected in the brain.,0.81219994351878,0.9099521825403222,1800,1741,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1483.png,1483.png,A pituitary tumor is detected in the brain.,0.47837150127226463,0.5588153673369829,2059,1478,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1484.png,1484.png,A pituitary tumor is detected in the brain.,0.8677747457206648,0.9332641479682343,1947,2084,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1485.png,1485.png,A pituitary tumor is detected in the brain.,0.939704778583938,0.9916104792476015,1936,2061,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1488.png,1488.png,A pituitary tumor is detected in the brain.,0.5907738095238095,0.7135813486774972,773,571,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1490.png,1490.png,A pituitary tumor is detected in the brain.,0.8590651558073654,0.9481977671829389,1532,1292,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1491.png,1491.png,A pituitary tumor is detected in the brain.,0.8130718954248366,0.9395018739544804,790,740,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1492.png,1492.png,A pituitary tumor is detected in the brain.,0.757428417071853,0.8662723386123905,719,1132,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1493.png,1493.png,A pituitary tumor is detected in the brain.,0.6677377892030848,0.7508903713503344,2033,1079,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1495.png,1495.png,A pituitary tumor is detected in the brain.,0.871041462618348,0.9406805646845705,3364,2762,0,512,512,20264921,30
+BTMRI,BTMRI,missing_location,1496.png,1496.png,A pituitary tumor is detected in the brain.,0.8652931854199684,0.935583388504138,3480,2830,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1497.png,1497.png,A pituitary tumor is detected in the brain.,0.7335865436787846,0.8204576135529503,3332,2197,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1498.png,1498.png,A pituitary tumor is detected in the brain.,0.5409123823316437,0.6252337484655733,1916,846,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,150.png,150.png,A meningioma tumor is detected in the brain.,0.9317830499361516,0.9743229488803496,7829,7050,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1509.png,1509.png,A pituitary tumor is detected in the brain.,0.9267178064305532,0.9767291220574849,2990,3137,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1519.png,1519.png,A pituitary tumor is detected in the brain.,0.8742388138734445,0.9494397768741967,1806,1971,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,152.png,152.png,A meningioma tumor is detected in the brain.,0.93768056128766,0.9801604587717161,3616,3653,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1529.png,1529.png,A pituitary tumor is detected in the brain.,0.8864864864864865,0.9581127037670624,2032,2038,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1533.png,1533.png,A pituitary tumor is detected in the brain.,0.8236272878535774,0.9362261103514903,1123,1281,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1534.png,1534.png,A pituitary tumor is detected in the brain.,0.8972449739389426,0.9699696952809563,1262,1424,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1535.png,1535.png,A pituitary tumor is detected in the brain.,0.8435419440745673,0.9359464245982541,1604,1400,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1536.png,1536.png,A pituitary tumor is detected in the brain.,0.8775267538644471,0.9684947749169406,1307,1216,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1545.png,1545.png,A pituitary tumor is detected in the brain.,0.8196019687566873,0.8883183823497943,1991,2682,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1546.png,1546.png,A pituitary tumor is detected in the brain.,0.8693966008897,0.9199541867321142,3814,4953,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1547.png,1547.png,A pituitary tumor is detected in the brain.,0.9522188173873567,0.9909003912250931,4348,4463,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1548.png,1548.png,A pituitary tumor is detected in the brain.,0.9532204983544899,0.9869165785883698,4195,4313,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1551.png,1551.png,A pituitary tumor is detected in the brain.,0.8755112056273515,0.9339481574724299,2701,3412,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1552.png,1552.png,A pituitary tumor is detected in the brain.,0.7006737247353224,0.7910752954100774,1345,1772,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1555.png,1555.png,A pituitary tumor is detected in the brain.,0.8915862068965518,0.9627097976818999,1731,1894,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1559.png,1559.png,A pituitary tumor is detected in the brain.,0.8597437626432907,0.9316494498504769,1326,1640,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,156.png,156.png,A meningioma tumor is detected in the brain.,0.9539705824049479,0.9829348392300351,12665,12558,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1560.png,1560.png,A pituitary tumor is detected in the brain.,0.8525726472940549,0.9304618466418096,1733,2018,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1563.png,1563.png,A pituitary tumor is detected in the brain.,0.4170905391658189,0.5636250004700775,777,206,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1564.png,1564.png,A pituitary tumor is detected in the brain.,0.764367816091954,0.8731965164828271,850,542,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1574.png,1574.png,A pituitary tumor is detected in the brain.,0.701610541727672,0.7839504141443241,2069,1346,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1575.png,1575.png,A pituitary tumor is detected in the brain.,0.8837209302325582,0.9492540906818656,3029,2475,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1577.png,1577.png,A pituitary tumor is detected in the brain.,0.927381974248927,0.977396879957471,2707,3118,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1579.png,1579.png,A pituitary tumor is detected in the brain.,0.9035357417371253,0.9691793057340243,2458,2746,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1583.png,1583.png,A pituitary tumor is detected in the brain.,0.8075398950412338,0.8604241527161959,5245,4092,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1585.png,1585.png,A pituitary tumor is detected in the brain.,0.832010582010582,0.8852298027728278,5116,3956,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1587.png,1587.png,A pituitary tumor is detected in the brain.,0.8007554296506137,0.8484717140991707,6712,4937,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1588.png,1588.png,A pituitary tumor is detected in the brain.,0.7205962270010092,0.7709226168064321,8240,4641,0,512,512,20265921,30
+BTMRI,BTMRI,missing_location,1590.png,1590.png,A pituitary tumor is detected in the brain.,0.7765894236482471,0.8633891362418763,1427,1939,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1591.png,1591.png,A pituitary tumor is detected in the brain.,0.8793006204173717,0.9546570574685489,1687,1859,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1596.png,1596.png,A pituitary tumor is detected in the brain.,0.83354403708386,0.9116574343877027,1006,1367,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,16.png,16.png,A meningioma tumor is detected in the brain.,0.7623436471362739,0.8787830375913783,684,835,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1600.png,1600.png,A pituitary tumor is detected in the brain.,0.9069364161849711,0.9820806039406058,1615,1845,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1601.png,1601.png,A pituitary tumor is detected in the brain.,0.9307339449541284,0.9848246514283607,2078,2282,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1619.png,1619.png,A pituitary tumor is detected in the brain.,0.8735729386892177,0.9443794409030501,2407,2323,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1628.png,1628.png,A pituitary tumor is detected in the brain.,0.677555958862674,0.8321539673993011,996,657,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1629.png,1629.png,A pituitary tumor is detected in the brain.,0.8885116015846066,0.9503556185926232,2460,2841,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1630.png,1630.png,A pituitary tumor is detected in the brain.,0.9242834735491231,0.9753914723242813,3457,3556,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1644.png,1644.png,A pituitary tumor is detected in the brain.,0.8905879251252307,0.959939623448717,1906,1887,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1645.png,1645.png,A pituitary tumor is detected in the brain.,0.8424553976413668,0.9347948171456293,1802,1505,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1646.png,1646.png,A pituitary tumor is detected in the brain.,0.8443432042520881,0.9225236529375173,2212,1739,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1647.png,1647.png,A pituitary tumor is detected in the brain.,0.8748866727107888,0.9401308987728733,2380,2032,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1648.png,1648.png,A pituitary tumor is detected in the brain.,0.8981900452488688,0.969731141643124,2300,2120,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1656.png,1656.png,A pituitary tumor is detected in the brain.,0.6776180698151951,0.798917267815157,737,724,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1657.png,1657.png,A pituitary tumor is detected in the brain.,0.7301360057265569,0.8473075776238248,610,787,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1665.png,1665.png,A pituitary tumor is detected in the brain.,0.8367473618870267,0.9405513154535391,769,842,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1666.png,1666.png,A pituitary tumor is detected in the brain.,0.875,0.9547314052350071,1007,1121,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,167.png,167.png,A meningioma tumor is detected in the brain.,0.9482346186967754,0.9891301794228663,5178,5273,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1678.png,1678.png,A pituitary tumor is detected in the brain.,0.9005208333333333,0.9777537521773548,1996,1844,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1684.png,1684.png,A pituitary tumor is detected in the brain.,0.7158030254264564,0.8077380979331841,1254,1853,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1685.png,1685.png,A pituitary tumor is detected in the brain.,0.6688185926404132,0.722849080287373,2852,4893,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1686.png,1686.png,A pituitary tumor is detected in the brain.,0.7573419325118047,0.8091418560832124,3894,4789,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1689.png,1689.png,A pituitary tumor is detected in the brain.,0.768841679312089,0.8328988971594676,2678,3253,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,169.png,169.png,A meningioma tumor is detected in the brain.,0.9462140149987904,0.9812793415235193,6109,6292,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1696.png,1696.png,A pituitary tumor is detected in the brain.,0.866232827187274,0.938358264975327,2267,1882,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1706.png,1706.png,A pituitary tumor is detected in the brain.,0.8990785432207108,0.9679447890189422,2188,2370,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1715.png,1715.png,A pituitary tumor is detected in the brain.,0.8916239316239316,0.9518471638101651,1599,1326,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1716.png,1716.png,A pituitary tumor is detected in the brain.,0.8165079365079365,0.8787178648944536,1833,1317,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1718.png,1718.png,A pituitary tumor is detected in the brain.,0.8494554772581678,0.9209550457106844,2599,2084,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1727.png,1727.png,A pituitary tumor is detected in the brain.,0.9421639091216053,0.9790414597632697,10496,10235,0,512,512,20266921,30
+BTMRI,BTMRI,missing_location,1728.png,1728.png,A pituitary tumor is detected in the brain.,0.8602119460500963,0.8922125929044707,11550,9210,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1729.png,1729.png,A pituitary tumor is detected in the brain.,0.8748170184634273,0.9110786427168571,11684,9493,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1730.png,1730.png,A pituitary tumor is detected in the brain.,0.9580838323353293,0.9904605447334124,10912,10631,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1734.png,1734.png,A pituitary tumor is detected in the brain.,0.7948353776630084,0.8394610419571863,3209,4536,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1735.png,1735.png,A pituitary tumor is detected in the brain.,0.90802714720337,0.9516549613775286,3952,4594,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1736.png,1736.png,A pituitary tumor is detected in the brain.,0.898170438131921,0.9495256677716466,3791,4517,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,174.png,174.png,A meningioma tumor is detected in the brain.,0.9279816034284519,0.9648623331889593,5037,4530,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1740.png,1740.png,A pituitary tumor is detected in the brain.,0.783650759683287,0.8512300754043407,1831,2842,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1744.png,1744.png,A pituitary tumor is detected in the brain.,0.7704047777040478,0.8579547406776186,1165,1849,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1746.png,1746.png,A pituitary tumor is detected in the brain.,0.8312707515846665,0.908710822884061,1393,1920,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1752.png,1752.png,A pituitary tumor is detected in the brain.,0.8896484375,0.9815479802996718,1050,998,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1769.png,1769.png,A pituitary tumor is detected in the brain.,0.9365773646801531,0.9789739885400759,3805,3511,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1771.png,1771.png,A pituitary tumor is detected in the brain.,0.9059251559251559,0.9740473860956342,1870,1978,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1773.png,1773.png,A pituitary tumor is detected in the brain.,0.7,0.7648172659805769,4138,2242,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1774.png,1774.png,A pituitary tumor is detected in the brain.,0.9216757741347905,0.9730926573329537,2900,2590,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1776.png,1776.png,A pituitary tumor is detected in the brain.,0.8821021090238562,0.9330644351185942,4789,3888,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1789.png,1789.png,A pituitary tumor is detected in the brain.,0.8406466512702079,0.9765318148947093,482,384,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1796.png,1796.png,A pituitary tumor is detected in the brain.,0.9398001462344626,0.9884185473004767,2006,2097,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1798.png,1798.png,A pituitary tumor is detected in the brain.,0.9115353589674644,0.9821605635550578,1783,1936,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1807.png,1807.png,A pituitary tumor is detected in the brain.,0.8888247184522091,0.9530848211842705,1836,1627,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1816.png,1816.png,A pituitary tumor is detected in the brain.,0.8951048951048951,0.9676391862756264,1825,1750,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1824.png,1824.png,A pituitary tumor is detected in the brain.,0.8900238338440586,0.9525223268666072,4495,4316,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1825.png,1825.png,A pituitary tumor is detected in the brain.,0.9278969957081545,0.9759933912851763,5851,5799,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1826.png,1826.png,A pituitary tumor is detected in the brain.,0.9168562926658498,0.9716156748038924,5971,5455,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1827.png,1827.png,A pituitary tumor is detected in the brain.,0.8954446125399227,0.9468230901714024,6397,5501,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1829.png,1829.png,A pituitary tumor is detected in the brain.,0.6572316189161201,0.730389205655858,3866,1928,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,183.png,183.png,A meningioma tumor is detected in the brain.,0.9249581239530988,0.9829792522538795,2997,2973,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1834.png,1834.png,A pituitary tumor is detected in the brain.,0.8970614112264649,0.9592896337466875,2772,2911,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1835.png,1835.png,A pituitary tumor is detected in the brain.,0.8470376210858301,0.92300217619259,2216,2223,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1843.png,1843.png,A glioma tumor is detected in the brain.,0.6270841805612037,0.7261339561220709,1677,782,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1847.png,1847.png,A glioma tumor is detected in the brain.,0.8107771375175207,0.8703080263731368,3714,2707,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1852.png,1852.png,A glioma tumor is detected in the brain.,0.48972188633615477,0.5651822291771277,810,2498,0,512,512,20267921,30
+BTMRI,BTMRI,missing_location,1853.png,1853.png,A glioma tumor is detected in the brain.,0.0,0.0,4631,781,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1858.png,1858.png,A glioma tumor is detected in the brain.,0.8441595326003165,0.8805338324814433,13874,10773,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1863.png,1863.png,A glioma tumor is detected in the brain.,0.6391546480079966,0.7239489349915607,4765,2238,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1869.png,1869.png,A glioma tumor is detected in the brain.,0.5827128520556815,0.6773127150499844,1987,1102,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1879.png,1879.png,A glioma tumor is detected in the brain.,0.6748513332054479,0.732768202766329,2843,2370,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1880.png,1880.png,A glioma tumor is detected in the brain.,0.73224043715847,0.8216149611378777,1073,1672,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1882.png,1882.png,A glioma tumor is detected in the brain.,0.7267741935483871,0.7837042793508865,2366,3834,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1886.png,1886.png,A glioma tumor is detected in the brain.,0.4658952496954933,0.5468547204398737,765,2519,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1890.png,1890.png,A glioma tumor is detected in the brain.,0.8286805443494164,0.8728276729143767,9115,9476,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1894.png,1894.png,A glioma tumor is detected in the brain.,0.780386999812136,0.8535741388972834,2931,2392,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1900.png,1900.png,A glioma tumor is detected in the brain.,0.1482796286182414,0.18870163364606563,4144,3180,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1901.png,1901.png,A glioma tumor is detected in the brain.,0.8747084616102249,0.9216368780367673,5676,5043,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1902.png,1902.png,A glioma tumor is detected in the brain.,0.859584236704502,0.9060371999813175,8790,6892,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1910.png,1910.png,A glioma tumor is detected in the brain.,0.9327377824487652,0.994013693903342,1901,1905,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1911.png,1911.png,A glioma tumor is detected in the brain.,0.4023957409050577,0.4526905686695153,942,3566,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1917.png,1917.png,A glioma tumor is detected in the brain.,0.7917287408378524,0.8313512651322578,6827,9954,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1933.png,1933.png,A glioma tumor is detected in the brain.,0.6015837104072398,0.6497737518246052,5731,3109,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1941.png,1941.png,A glioma tumor is detected in the brain.,0.904420249862024,0.9370260671377324,9349,10582,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1949.png,1949.png,A glioma tumor is detected in the brain.,0.29498704860582053,0.3362087125656452,5589,974,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1950.png,1950.png,A glioma tumor is detected in the brain.,0.7603709126403123,0.8706054244615873,1084,965,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1951.png,1951.png,A glioma tumor is detected in the brain.,0.8860885425302604,0.9441757379235355,2723,3308,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1955.png,1955.png,A glioma tumor is detected in the brain.,0.0,0.0,3061,29,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1957.png,1957.png,A glioma tumor is detected in the brain.,0.890501814541359,0.9415294428684944,4038,3953,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1978.png,1978.png,A glioma tumor is detected in the brain.,0.6837111877772302,0.7181048995383993,6302,9930,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,198.png,198.png,A meningioma tumor is detected in the brain.,0.8910614525139665,0.9524107583648117,2398,2614,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1981.png,1981.png,A glioma tumor is detected in the brain.,0.8236149483786535,0.8838330922836369,3149,3728,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1984.png,1984.png,A glioma tumor is detected in the brain.,0.7886488775942397,0.8779749642677256,1001,1360,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1986.png,1986.png,A glioma tumor is detected in the brain.,0.026777637054459923,0.05249163469954651,3061,2466,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,1988.png,1988.png,A glioma tumor is detected in the brain.,0.0,0.0,1729,392,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,2002.png,2002.png,A glioma tumor is detected in the brain.,0.8953090549684483,0.9369391472484064,5931,7222,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,2003.png,2003.png,A glioma tumor is detected in the brain.,0.7667977432039665,0.8423275258806149,5244,6454,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,2006.png,2006.png,A glioma tumor is detected in the brain.,0.8796901476640039,0.9265741339765197,5863,6530,0,512,512,20268921,30
+BTMRI,BTMRI,missing_location,2007.png,2007.png,A glioma tumor is detected in the brain.,0.8156807026608112,0.8568611320154252,7956,7528,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2008.png,2008.png,A glioma tumor is detected in the brain.,0.8495780241601854,0.8831334795106885,9033,9096,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2009.png,2009.png,A glioma tumor is detected in the brain.,0.9018378511279119,0.9408723725263084,8715,7554,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2014.png,2014.png,A glioma tumor is detected in the brain.,0.8050403877221325,0.8478812372586942,7847,7628,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2026.png,2026.png,A glioma tumor is detected in the brain.,0.3702726473175022,0.453145385650227,1771,503,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2029.png,2029.png,A glioma tumor is detected in the brain.,0.7625665286812537,0.8201445950264746,3253,3511,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2031.png,2031.png,A glioma tumor is detected in the brain.,0.931239092495637,0.9711076964336992,7269,7056,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2039.png,2039.png,A glioma tumor is detected in the brain.,0.8740044925464571,0.923077769694765,4421,5373,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2055.png,2055.png,A glioma tumor is detected in the brain.,0.8227315882273158,0.8764871020898403,3439,3934,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2062.png,2062.png,A glioma tumor is detected in the brain.,0.9004618569835962,0.9557711597079099,3278,3001,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2064.png,2064.png,A glioma tumor is detected in the brain.,0.8949152542372881,0.949439674384596,3652,3133,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2065.png,2065.png,A glioma tumor is detected in the brain.,0.820919175911252,0.8922848963045191,2027,2390,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2066.png,2066.png,A glioma tumor is detected in the brain.,0.848411741053478,0.9117314797200814,2529,2445,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2075.png,2075.png,A glioma tumor is detected in the brain.,0.6497167520906393,0.6828946715172782,17472,12184,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2076.png,2076.png,A glioma tumor is detected in the brain.,0.49584179665044265,0.5334890442630166,14542,11551,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2082.png,2082.png,A glioma tumor is detected in the brain.,0.5617007672634271,0.6223602456555996,1757,4499,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2108.png,2108.png,A glioma tumor is detected in the brain.,0.8825463239689181,0.9258112992727018,6562,6822,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,211.png,211.png,A meningioma tumor is detected in the brain.,0.8424994149309618,0.9034461484268694,4638,3908,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2110.png,2110.png,A glioma tumor is detected in the brain.,0.7572936064556176,0.8451524899202744,1444,1778,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2118.png,2118.png,A glioma tumor is detected in the brain.,0.8010302640051513,0.8800488012217192,1289,1817,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2127.png,2127.png,A glioma tumor is detected in the brain.,0.6731649432107136,0.7310170571070286,7725,4073,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2136.png,2136.png,A glioma tumor is detected in the brain.,0.5585879350676969,0.6069813889772548,3960,10147,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2137.png,2137.png,A glioma tumor is detected in the brain.,0.5606070691606204,0.6053950048309132,4582,10441,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2148.png,2148.png,A glioma tumor is detected in the brain.,0.926039119804401,0.9855788068066655,1644,1628,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,217.png,217.png,A meningioma tumor is detected in the brain.,0.7258774688640081,0.7871960367364041,3115,4834,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2170.png,2170.png,A glioma tumor is detected in the brain.,0.30869462212745796,0.34958726777570226,1870,6572,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2176.png,2176.png,A glioma tumor is detected in the brain.,0.23674042852125043,0.3251837020339594,5014,680,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2178.png,2178.png,A glioma tumor is detected in the brain.,0.0,0.0,10161,1065,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2182.png,2182.png,A glioma tumor is detected in the brain.,0.7403978300180832,0.7815204078174587,5706,8119,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2188.png,2188.png,A glioma tumor is detected in the brain.,0.9236784230675247,0.9637576367834229,6002,6275,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2208.png,2208.png,A glioma tumor is detected in the brain.,0.8421973879089808,0.8856734070757138,8015,6839,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2211.png,2211.png,A glioma tumor is detected in the brain.,0.6564959271020295,0.7058536499360587,7088,7398,0,512,512,20269921,30
+BTMRI,BTMRI,missing_location,2213.png,2213.png,A glioma tumor is detected in the brain.,0.6450422751729439,0.7133689008129651,6285,6725,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2214.png,2214.png,A glioma tumor is detected in the brain.,0.8269880934881669,0.8935440799424063,3461,3342,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2221.png,2221.png,A glioma tumor is detected in the brain.,0.773014440433213,0.8266377612342882,6582,6714,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2226.png,2226.png,A glioma tumor is detected in the brain.,0.8764955252001884,0.9218429620464843,5834,4781,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2227.png,2227.png,A glioma tumor is detected in the brain.,0.859602801056136,0.9085704591818362,4593,4118,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,223.png,223.png,A meningioma tumor is detected in the brain.,0.9554995801847187,0.9908336003924944,7402,8081,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2237.png,2237.png,A glioma tumor is detected in the brain.,0.8599629858112277,0.9314942706713397,1584,1658,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2241.png,2241.png,A glioma tumor is detected in the brain.,0.9221578566256337,0.9597542979781222,7945,8627,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2244.png,2244.png,A glioma tumor is detected in the brain.,0.4064694615875718,0.46332438210805665,1235,3464,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2245.png,2245.png,A glioma tumor is detected in the brain.,0.7162759089364594,0.8129658354113497,1684,1259,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2246.png,2246.png,A glioma tumor is detected in the brain.,0.7635736857224935,0.8386937025181942,1781,1700,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2248.png,2248.png,A glioma tumor is detected in the brain.,0.8845262440354464,0.9364588462058021,3501,3834,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2259.png,2259.png,A glioma tumor is detected in the brain.,0.7379861202042687,0.8002180842399056,4149,3488,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2272.png,2272.png,A glioma tumor is detected in the brain.,0.5336862003780718,0.5708225467071577,3898,9327,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2277.png,2277.png,A glioma tumor is detected in the brain.,0.5156335710367526,0.6032882805516963,2706,940,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2278.png,2278.png,A glioma tumor is detected in the brain.,0.5453287197231834,0.6879884563862374,1051,394,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,228.png,228.png,A meningioma tumor is detected in the brain.,0.831266846361186,0.9007282798292602,2148,1562,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2293.png,2293.png,A glioma tumor is detected in the brain.,0.2751069289991446,0.34539099277432056,4649,1196,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2326.png,2326.png,A glioma tumor is detected in the brain.,0.8600465805632014,0.9284571408888957,2634,2089,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,233.png,233.png,A meningioma tumor is detected in the brain.,0.9663711159038262,0.9959883735343005,6224,6295,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,234.png,234.png,A meningioma tumor is detected in the brain.,0.9541503867315206,0.9907497704823804,6202,6339,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2344.png,2344.png,A glioma tumor is detected in the brain.,0.9691956900791344,0.9943807967503905,10966,11401,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2353.png,2353.png,A glioma tumor is detected in the brain.,0.7808383233532934,0.8429348916579608,4193,3322,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2364.png,2364.png,A glioma tumor is detected in the brain.,0.6780464675201517,0.7792019621217994,998,1111,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,238.png,238.png,A meningioma tumor is detected in the brain.,0.8252397154345809,0.9114236605991415,1794,1439,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2384.png,2384.png,A glioma tumor is detected in the brain.,0.0,0.0,4382,0,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2386.png,2386.png,A glioma tumor is detected in the brain.,0.9272564789991063,0.9668091830317257,8953,7832,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2388.png,2388.png,A glioma tumor is detected in the brain.,0.6669832908769051,0.7012156513474818,15436,7725,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2389.png,2389.png,A glioma tumor is detected in the brain.,0.8849054846820001,0.9214577411355946,11510,9968,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2392.png,2392.png,A glioma tumor is detected in the brain.,0.8306168288890169,0.8692885675850226,9000,8363,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2395.png,2395.png,A glioma tumor is detected in the brain.,0.7203738317757009,0.7823338544527485,6652,4048,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2399.png,2399.png,A glioma tumor is detected in the brain.,0.6779808057257496,0.7179236240394702,12191,6252,0,512,512,20270921,30
+BTMRI,BTMRI,missing_location,2400.png,2400.png,A glioma tumor is detected in the brain.,0.7470411588058646,0.7921534600526434,5542,5780,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2401.png,2401.png,A glioma tumor is detected in the brain.,0.7535909554258178,0.8008828626897527,6680,4111,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2406.png,2406.png,A glioma tumor is detected in the brain.,0.923469387755102,0.9722306042507423,3740,4100,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2423.png,2423.png,A glioma tumor is detected in the brain.,0.8042744656917885,0.8385462107972566,7558,8444,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2424.png,2424.png,A glioma tumor is detected in the brain.,0.8842161298908704,0.9194473661325779,12233,10309,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2430.png,2430.png,A glioma tumor is detected in the brain.,0.8052409129332206,0.8503401786494814,5748,6082,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2442.png,2442.png,A glioma tumor is detected in the brain.,0.9192351598173516,0.9776656947819127,3741,3267,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2459.png,2459.png,A glioma tumor is detected in the brain.,0.8414107151154686,0.8833222855953187,12348,9173,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,246.png,246.png,A meningioma tumor is detected in the brain.,0.8225746956842493,0.9206092774802307,1292,1419,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2472.png,2472.png,A glioma tumor is detected in the brain.,0.6645126548196015,0.7193671809906155,4863,2565,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2474.png,2474.png,A glioma tumor is detected in the brain.,0.6566593886462883,0.7140507854804578,4922,2406,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2486.png,2486.png,A glioma tumor is detected in the brain.,0.8923603680719024,0.9535188947971508,4543,4803,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2489.png,2489.png,A glioma tumor is detected in the brain.,0.9310802139037433,0.9615096441232156,12310,11065,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,25.png,25.png,A meningioma tumor is detected in the brain.,0.7496459926366469,0.8010488835258446,3400,3662,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2503.png,2503.png,A glioma tumor is detected in the brain.,0.8759623609923011,0.9354963468051111,5596,6094,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2504.png,2504.png,A glioma tumor is detected in the brain.,0.8482695252679939,0.8995898600372142,8714,7611,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2511.png,2511.png,A glioma tumor is detected in the brain.,0.842061855670103,0.9114269245507719,2046,2804,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2520.png,2520.png,A glioma tumor is detected in the brain.,0.6989945271732213,0.750804516035674,10222,5492,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2522.png,2522.png,A glioma tumor is detected in the brain.,0.6965236454744754,0.7599538056010726,2570,3816,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2523.png,2523.png,A glioma tumor is detected in the brain.,0.7815333882934872,0.8533924739050934,2057,2795,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2532.png,2532.png,A glioma tumor is detected in the brain.,0.7777013804411065,0.8257583293095515,8242,10665,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2533.png,2533.png,A glioma tumor is detected in the brain.,0.8564402426362097,0.9048729028774735,8970,9329,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2537.png,2537.png,A glioma tumor is detected in the brain.,0.8094117647058824,0.8965962180954632,5626,4574,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2542.png,2542.png,A glioma tumor is detected in the brain.,0.8785601265822784,0.9302884631146929,2605,2451,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2545.png,2545.png,A glioma tumor is detected in the brain.,0.8764444444444445,0.9433611549327673,2772,2853,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2555.png,2555.png,A glioma tumor is detected in the brain.,0.0,0.0,2279,350,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2556.png,2556.png,A glioma tumor is detected in the brain.,0.9443435391800726,0.9768418089870229,7560,7856,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2557.png,2557.png,A glioma tumor is detected in the brain.,0.8418449197860962,0.8700634756629988,6447,8513,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,256.png,256.png,A meningioma tumor is detected in the brain.,0.9442985487214928,0.9899603103944175,3545,3690,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2565.png,2565.png,A glioma tumor is detected in the brain.,0.9324028986618611,0.967470678564364,13705,12376,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2575.png,2575.png,A glioma tumor is detected in the brain.,0.8854061826024443,0.9231249709338728,7055,6855,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2577.png,2577.png,A glioma tumor is detected in the brain.,0.8833595250567488,0.9305487896112223,6008,5446,0,512,512,20271921,30
+BTMRI,BTMRI,missing_location,2581.png,2581.png,A glioma tumor is detected in the brain.,0.8698735374069259,0.9280353416828822,3760,4701,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2582.png,2582.png,A glioma tumor is detected in the brain.,0.8593333333333333,0.9165413708010147,4104,4896,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2589.png,2589.png,A glioma tumor is detected in the brain.,0.8119065948165255,0.8840026507606378,2249,1648,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2590.png,2590.png,A glioma tumor is detected in the brain.,0.8963513077171457,0.9546191536647775,3303,2891,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2591.png,2591.png,A glioma tumor is detected in the brain.,0.8695781342840166,0.9303366402920252,3678,3054,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2592.png,2592.png,A glioma tumor is detected in the brain.,0.7935828877005348,0.8476515306638858,4304,3176,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2593.png,2593.png,A glioma tumor is detected in the brain.,0.746158574062692,0.8013286534866462,3843,2665,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2594.png,2594.png,A glioma tumor is detected in the brain.,0.7702768334142788,0.8422190371039482,3024,3153,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2602.png,2602.png,A glioma tumor is detected in the brain.,0.715538698589546,0.7578097824967795,8429,8445,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2605.png,2605.png,A glioma tumor is detected in the brain.,0.7336979385780396,0.7784922261351951,6959,7303,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2608.png,2608.png,A glioma tumor is detected in the brain.,0.0,0.0,7693,0,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2609.png,2609.png,A glioma tumor is detected in the brain.,0.0,0.0,4132,0,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,262.png,262.png,A meningioma tumor is detected in the brain.,0.8629010145324925,0.9256395340382441,3468,3826,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2623.png,2623.png,A glioma tumor is detected in the brain.,0.8724796721094731,0.912166339510366,7370,7757,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,263.png,263.png,A meningioma tumor is detected in the brain.,0.9145860709592641,0.9712832092024093,2253,2313,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2656.png,2656.png,A glioma tumor is detected in the brain.,0.8775858391981233,0.92779968836531,4186,5192,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2660.png,2660.png,A glioma tumor is detected in the brain.,0.8850316520318562,0.9324496664778741,7511,7180,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2680.png,2680.png,A glioma tumor is detected in the brain.,0.7145200984413453,0.8291582632553927,1539,899,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2685.png,2685.png,A glioma tumor is detected in the brain.,0.8697872340425532,0.9367631450971732,1931,1594,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2701.png,2701.png,A glioma tumor is detected in the brain.,0.9384400427385551,0.9764825696724068,5888,6279,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2703.png,2703.png,A glioma tumor is detected in the brain.,0.9099171344560278,0.9741122262178832,1715,2026,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2705.png,2705.png,A glioma tumor is detected in the brain.,0.8164925783397471,0.8732254624328988,5315,3780,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2706.png,2706.png,A glioma tumor is detected in the brain.,0.8007121661721068,0.8613840990190151,4581,3844,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2716.png,2716.png,A glioma tumor is detected in the brain.,0.7632687447346251,0.8175188662053522,4220,5276,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2720.png,2720.png,A glioma tumor is detected in the brain.,0.827352862612412,0.8839143175632558,6523,4708,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2721.png,2721.png,A glioma tumor is detected in the brain.,0.8360385383213262,0.895386345902639,6316,5205,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2723.png,2723.png,A glioma tumor is detected in the brain.,0.8129735251553588,0.8617818520431246,6493,5254,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2740.png,2740.png,A glioma tumor is detected in the brain.,0.9479144833368267,0.9780182479078277,9301,9783,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2752.png,2752.png,A glioma tumor is detected in the brain.,0.658254468980021,0.8079282138333966,595,356,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2754.png,2754.png,A glioma tumor is detected in the brain.,0.8782026014978321,0.9593182828476673,1411,1126,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2766.png,2766.png,A glioma tumor is detected in the brain.,0.876222020407073,0.9225612537972552,9449,9270,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2768.png,2768.png,A glioma tumor is detected in the brain.,0.20632415687649774,0.23714851775322354,15094,2015,0,512,512,20272921,30
+BTMRI,BTMRI,missing_location,2771.png,2771.png,A glioma tumor is detected in the brain.,0.8270459385457865,0.8748311594892335,6592,6556,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2781.png,2781.png,A glioma tumor is detected in the brain.,0.818464920315076,0.8904514450110611,2479,2980,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2782.png,2782.png,A glioma tumor is detected in the brain.,0.7648630594522378,0.8179483017059014,3698,5284,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2784.png,2784.png,A glioma tumor is detected in the brain.,0.7248908296943232,0.7814881982678057,5054,3190,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2787.png,2787.png,A glioma tumor is detected in the brain.,0.7971478463329453,0.8486426620115575,6309,7435,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2794.png,2794.png,A glioma tumor is detected in the brain.,0.6773997569866342,0.762500958475729,1825,1467,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,28.png,28.png,A meningioma tumor is detected in the brain.,0.84346035015448,0.9289881665068852,2117,1767,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2801.png,2801.png,A glioma tumor is detected in the brain.,0.8019352437662821,0.8612624851532883,5817,7618,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2807.png,2807.png,A glioma tumor is detected in the brain.,0.8843078016705171,0.9438920475815186,2547,3080,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2810.png,2810.png,A glioma tumor is detected in the brain.,0.6865216789028952,0.7420214864325352,2675,4544,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2816.png,2816.png,A glioma tumor is detected in the brain.,0.5994822485207101,0.6328705274320358,3396,7420,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2825.png,2825.png,A glioma tumor is detected in the brain.,0.9094608341810784,0.9695610629869993,1523,1426,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2827.png,2827.png,A glioma tumor is detected in the brain.,0.8668503213957759,0.949605136851067,1577,1690,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2835.png,2835.png,A glioma tumor is detected in the brain.,0.4657615112160567,0.5425232402676096,789,2599,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,284.png,284.png,A meningioma tumor is detected in the brain.,0.6187141947803947,0.7332448356534005,980,591,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2846.png,2846.png,A glioma tumor is detected in the brain.,0.5343618513323983,0.6105932197380711,2058,794,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2866.png,2866.png,A glioma tumor is detected in the brain.,0.016358157554885924,0.039354727706620365,2265,58,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2871.png,2871.png,A glioma tumor is detected in the brain.,0.9016148325358851,0.9457698884784937,10413,9651,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2875.png,2875.png,A glioma tumor is detected in the brain.,0.6867371847030106,0.7995674432147152,1614,844,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2877.png,2877.png,A glioma tumor is detected in the brain.,0.7648472365259184,0.8108942174059135,4729,6923,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2878.png,2878.png,A glioma tumor is detected in the brain.,0.8722012125577766,0.9071655748743089,7461,9198,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2882.png,2882.png,A glioma tumor is detected in the brain.,0.5924037726229926,0.6390107943999878,11020,4672,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2883.png,2883.png,A glioma tumor is detected in the brain.,0.725434439178515,0.823889530994124,1222,1943,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2884.png,2884.png,A glioma tumor is detected in the brain.,0.8627450980392157,0.9356265375006361,1638,1881,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2885.png,2885.png,A glioma tumor is detected in the brain.,0.5937149270482603,0.6768350978665185,1112,2452,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2886.png,2886.png,A glioma tumor is detected in the brain.,0.6659950749944034,0.7186518846366747,2992,5942,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2891.png,2891.png,A glioma tumor is detected in the brain.,0.8961101328637746,0.9498968485148446,3051,3196,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2895.png,2895.png,A glioma tumor is detected in the brain.,0.46741476046611996,0.5204195433813058,1168,3466,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2897.png,2897.png,A glioma tumor is detected in the brain.,0.8783302639656231,0.9342322973397238,4275,3870,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2898.png,2898.png,A glioma tumor is detected in the brain.,0.9134495641344956,0.9658280848933003,3320,3104,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2910.png,2910.png,A glioma tumor is detected in the brain.,0.630449362843729,0.707277090965527,3972,3483,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2912.png,2912.png,A glioma tumor is detected in the brain.,0.36649214659685864,0.44464349086861893,2695,2080,0,512,512,20273921,30
+BTMRI,BTMRI,missing_location,2916.png,2916.png,A glioma tumor is detected in the brain.,0.7354056103108415,0.8248598052832882,1605,2352,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2920.png,2920.png,A glioma tumor is detected in the brain.,0.9243064276743921,0.9581268203206768,9257,8261,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2924.png,2924.png,A glioma tumor is detected in the brain.,0.8610190881842562,0.9268567679282675,2814,3525,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2927.png,2927.png,A glioma tumor is detected in the brain.,0.7349310094408134,0.8001021832623887,2084,3424,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2933.png,2933.png,A glioma tumor is detected in the brain.,0.7944193680755026,0.8717679321941011,2080,2794,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2940.png,2940.png,A glioma tumor is detected in the brain.,0.8592873036431868,0.8863869630073826,15771,14340,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2941.png,2941.png,A glioma tumor is detected in the brain.,0.9278775161265252,0.9625741756824062,13371,12363,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2943.png,2943.png,A glioma tumor is detected in the brain.,0.8637865311308768,0.9251558525310012,4203,3667,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2947.png,2947.png,A glioma tumor is detected in the brain.,0.8932265112891479,0.9482928208736634,3592,3273,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2951.png,2951.png,A glioma tumor is detected in the brain.,0.9515546693969931,0.983232021260989,9121,9436,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2955.png,2955.png,A glioma tumor is detected in the brain.,0.09516943042537851,0.14653159357810422,2564,210,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2957.png,2957.png,A glioma tumor is detected in the brain.,0.8237368838726744,0.8714297261691367,5387,5954,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2958.png,2958.png,A glioma tumor is detected in the brain.,0.8498290922901633,0.9038866490392955,6010,7155,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2959.png,2959.png,A glioma tumor is detected in the brain.,0.8804715127701376,0.9303134378902662,5845,6880,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,296.png,296.png,A meningioma tumor is detected in the brain.,0.9314950452391211,0.9835314201617739,3633,3330,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2961.png,2961.png,A glioma tumor is detected in the brain.,0.8966753585397653,0.9532286900310363,3163,2973,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2968.png,2968.png,A glioma tumor is detected in the brain.,0.8669718770438195,0.9195861838906575,4251,3394,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2969.png,2969.png,A glioma tumor is detected in the brain.,0.4077552256891851,0.4534016978569221,5243,1359,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2977.png,2977.png,A glioma tumor is detected in the brain.,0.8297126839523475,0.8920803691013373,1862,2419,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2978.png,2978.png,A glioma tumor is detected in the brain.,0.8835045551463462,0.9465356959524719,2759,2400,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2979.png,2979.png,A glioma tumor is detected in the brain.,0.890882871334722,0.9481609811298068,3185,3056,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2980.png,2980.png,A glioma tumor is detected in the brain.,0.9191121704156116,0.9717153673516858,3163,3550,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2981.png,2981.png,A glioma tumor is detected in the brain.,0.8950858034321373,0.9534532941413505,2486,2642,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2982.png,2982.png,A glioma tumor is detected in the brain.,0.7797743418303384,0.8608938661333752,1194,1199,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2984.png,2984.png,A glioma tumor is detected in the brain.,0.8637520240573676,0.9146107286721512,6041,6928,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2990.png,2990.png,A glioma tumor is detected in the brain.,0.6309532998842146,0.6557802016798542,11110,14800,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,2991.png,2991.png,A glioma tumor is detected in the brain.,0.805387830933581,0.8489185209352165,12492,9038,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,3001.png,3001.png,A glioma tumor is detected in the brain.,0.5307209761966143,0.598286487150111,8209,3428,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,3008.png,3008.png,A glioma tumor is detected in the brain.,0.06052269601100413,0.10496510030517801,4220,142,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,3015.png,3015.png,A glioma tumor is detected in the brain.,0.9112948542987879,0.9572725999426573,6083,6374,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,3016.png,3016.png,A glioma tumor is detected in the brain.,0.9440424159919754,0.9753410504007811,6973,6984,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,3018.png,3018.png,A glioma tumor is detected in the brain.,0.8507874015748031,0.8993224907805845,8686,6554,0,512,512,20274921,30
+BTMRI,BTMRI,missing_location,3021.png,3021.png,A glioma tumor is detected in the brain.,0.7579418344519016,0.8347840344541269,2475,1995,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3031.png,3031.png,A glioma tumor is detected in the brain.,0.9526915808083887,0.9810791208318562,16899,15907,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3039.png,3039.png,A glioma tumor is detected in the brain.,0.17210682492581603,0.3674036568774641,308,29,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,304.png,304.png,A meningioma tumor is detected in the brain.,0.9492657583629327,0.9805723587958701,9124,9739,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3045.png,3045.png,A glioma tumor is detected in the brain.,0.7984553690776771,0.8358419413714226,7876,5590,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3046.png,3046.png,A glioma tumor is detected in the brain.,0.6950858496151568,0.767764805578677,4376,2380,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3047.png,3047.png,A glioma tumor is detected in the brain.,0.7109783420463032,0.8426742835182043,801,538,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3051.png,3051.png,A glioma tumor is detected in the brain.,0.9125487824987633,0.9488717728137546,9404,8789,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3056.png,3056.png,A glioma tumor is detected in the brain.,0.748498813014942,0.8203655790761398,4052,3109,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,3063.png,3063.png,A meningioma tumor is detected in the brain.,0.832552693208431,0.9238948004507695,1690,1726,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,311.png,311.png,A meningioma tumor is detected in the brain.,0.9621965129542122,0.9916371444303792,6108,6166,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,32.png,32.png,A meningioma tumor is detected in the brain.,0.7484008528784648,0.801038739460088,2885,1805,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,321.png,321.png,A meningioma tumor is detected in the brain.,0.8758601706578585,0.9640503521902074,1920,1713,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,323.png,323.png,A meningioma tumor is detected in the brain.,0.7780289330922242,0.8561472064896553,2274,2150,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,324.png,324.png,A meningioma tumor is detected in the brain.,0.763553357428191,0.8213667395809776,2100,3157,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,332.png,332.png,A meningioma tumor is detected in the brain.,0.7672103367930523,0.8330418048889155,2871,1850,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,333.png,333.png,A meningioma tumor is detected in the brain.,0.6217706821480407,0.6848583472845672,1137,2308,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,350.png,350.png,A meningioma tumor is detected in the brain.,0.9270038167938931,0.9817027209164064,2000,2192,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,351.png,351.png,A meningioma tumor is detected in the brain.,0.9393600358021928,0.9841045584332953,2172,2297,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,354.png,354.png,A meningioma tumor is detected in the brain.,0.8592305057654983,0.907047777841917,3992,4767,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,404.png,404.png,A meningioma tumor is detected in the brain.,0.8930951746201014,0.9368751351097067,5102,6151,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,41.png,41.png,A meningioma tumor is detected in the brain.,0.9198934644540053,0.9856218581923943,2422,2459,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,415.png,415.png,A meningioma tumor is detected in the brain.,0.9333764553686934,0.9861364755344436,1505,1587,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,429.png,429.png,A meningioma tumor is detected in the brain.,0.9116891816456403,0.964931736202166,4410,4547,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,442.png,442.png,A meningioma tumor is detected in the brain.,0.8353347343140198,0.8816583228799361,5744,7580,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,443.png,443.png,A meningioma tumor is detected in the brain.,0.8840212128199216,0.9286422592490767,9450,7898,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,445.png,445.png,A meningioma tumor is detected in the brain.,0.9067089147523003,0.948997674809595,8790,7621,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,452.png,452.png,A meningioma tumor is detected in the brain.,0.8838965452142722,0.9558260713366358,2700,2597,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,457.png,457.png,A meningioma tumor is detected in the brain.,0.9752524692043059,0.9976356942545692,8936,9086,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,472.png,472.png,A meningioma tumor is detected in the brain.,0.8596795149415332,0.934870561149388,2185,2433,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,473.png,473.png,A meningioma tumor is detected in the brain.,0.8557544757033249,0.9350870947200935,1884,2026,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,475.png,475.png,A meningioma tumor is detected in the brain.,0.7965284474445516,0.8670686171215052,1811,2337,0,512,512,20275921,30
+BTMRI,BTMRI,missing_location,482.png,482.png,A meningioma tumor is detected in the brain.,0.8990280160091481,0.9513254959351667,4162,4583,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,483.png,483.png,A meningioma tumor is detected in the brain.,0.9153401887589802,0.9650870554373259,3635,3464,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,484.png,484.png,A meningioma tumor is detected in the brain.,0.681833850396415,0.7643680558119438,1039,1862,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,486.png,486.png,A meningioma tumor is detected in the brain.,0.9194440292930802,0.9694302875265536,3138,3553,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,494.png,494.png,A meningioma tumor is detected in the brain.,0.7889432767060178,0.8488501049585079,1394,2079,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,500.png,500.png,A meningioma tumor is detected in the brain.,0.8729607775078098,0.9375729305322679,3050,2712,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,506.png,506.png,A meningioma tumor is detected in the brain.,0.9204713962381956,0.9548335874607098,5955,6858,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,507.png,507.png,A meningioma tumor is detected in the brain.,0.9640522875816994,0.9936195851348905,7447,7853,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,518.png,518.png,A meningioma tumor is detected in the brain.,0.7995378393991912,0.9038498006536649,1000,731,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,519.png,519.png,A meningioma tumor is detected in the brain.,0.8387553041018387,0.956238913724238,728,686,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,543.png,543.png,A meningioma tumor is detected in the brain.,0.9292474087426769,0.9746783330927995,5591,5504,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,55.png,55.png,A meningioma tumor is detected in the brain.,0.7967176426706453,0.8898953263671414,1294,1387,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,550.png,550.png,A meningioma tumor is detected in the brain.,0.7256916996047431,0.8345770426305272,764,501,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,551.png,551.png,A meningioma tumor is detected in the brain.,0.946987951807229,0.9899589538606531,2961,2849,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,558.png,558.png,A meningioma tumor is detected in the brain.,0.8976564817561554,0.9762832293443874,1753,1618,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,56.png,56.png,A meningioma tumor is detected in the brain.,0.7965646806226516,0.8994173148289776,1044,819,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,561.png,561.png,A meningioma tumor is detected in the brain.,0.9332407499256026,0.969093179873569,10454,9708,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,562.png,562.png,A meningioma tumor is detected in the brain.,0.9294549908144519,0.9654130115159784,7906,8424,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,563.png,563.png,A meningioma tumor is detected in the brain.,0.872831850453851,0.9190213891764754,5543,5584,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,579.png,579.png,A meningioma tumor is detected in the brain.,0.8067978533094812,0.9291197390285187,480,638,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,581.png,581.png,A meningioma tumor is detected in the brain.,0.9449024733561231,0.986987759832222,5019,4927,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,589.png,589.png,A meningioma tumor is detected in the brain.,0.7540594059405941,0.8270389605366926,3142,1908,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,590.png,590.png,A meningioma tumor is detected in the brain.,0.9169084674228436,0.9656676338742841,3891,3691,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,592.png,592.png,A meningioma tumor is detected in the brain.,0.8850574712643678,0.9384267112988461,2853,2889,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,593.png,593.png,A meningioma tumor is detected in the brain.,0.9344141488577745,0.9775271063574369,4103,4039,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,601.png,601.png,A meningioma tumor is detected in the brain.,0.9468412942989214,0.987494091381174,5266,5118,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,604.png,604.png,A meningioma tumor is detected in the brain.,0.9302460202604921,0.9813147296451127,3429,3481,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,614.png,614.png,A meningioma tumor is detected in the brain.,0.8865096359743041,0.9487032099711763,3956,3983,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,616.png,616.png,A meningioma tumor is detected in the brain.,0.8501574921253937,0.9122770046736325,3285,3382,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,621.png,621.png,A meningioma tumor is detected in the brain.,0.9313443252202739,0.9755834008450758,5448,6015,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,623.png,623.png,A meningioma tumor is detected in the brain.,0.9060708510951051,0.9444757793731958,7168,6438,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,630.png,630.png,A meningioma tumor is detected in the brain.,0.8288219009535528,0.8721096380262368,5911,7093,0,512,512,20276921,30
+BTMRI,BTMRI,missing_location,633.png,633.png,A meningioma tumor is detected in the brain.,0.9144654088050315,0.9762032636106727,2283,2487,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,66.png,66.png,A meningioma tumor is detected in the brain.,0.9021972132904609,0.9614722957451817,3852,3612,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,67.png,67.png,A meningioma tumor is detected in the brain.,0.8200041330853483,0.8871228620829346,2326,2513,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,670.png,670.png,A meningioma tumor is detected in the brain.,0.9687432168439332,0.9977991264335313,4599,4615,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,675.png,675.png,A meningioma tumor is detected in the brain.,0.8568313953488372,0.9205093105278976,3130,2374,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,681.png,681.png,A meningioma tumor is detected in the brain.,0.954983603299215,0.9864617236987459,9987,10139,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,687.png,687.png,A meningioma tumor is detected in the brain.,0.9391575663026521,0.9908456290311676,2198,2289,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,694.png,694.png,A meningioma tumor is detected in the brain.,0.9339427897375405,0.9820586820599231,3462,3320,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,695.png,695.png,A meningioma tumor is detected in the brain.,0.759751950390078,0.8206675618344411,1990,3009,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,7.png,7.png,A meningioma tumor is detected in the brain.,0.8385231316725978,0.9092082460486799,2360,2136,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,70.png,70.png,A meningioma tumor is detected in the brain.,0.7700237906423474,0.8756567241756487,1404,1118,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,712.png,712.png,A pituitary tumor is detected in the brain.,0.9016683022571148,0.9671091073415793,2671,2424,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,713.png,713.png,A pituitary tumor is detected in the brain.,0.935764744537539,0.9817587107303845,2935,3152,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,714.png,714.png,A pituitary tumor is detected in the brain.,0.9379454197809838,0.9883557449201444,2701,3052,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,723.png,723.png,A glioma tumor is detected in the brain.,0.9146056929538031,0.9695222635607519,1990,2296,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,727.png,727.png,A glioma tumor is detected in the brain.,0.7910144927536232,0.8617526142096351,4159,2741,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,729.png,729.png,A glioma tumor is detected in the brain.,0.7992565055762082,0.8700716058990551,2684,2696,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,761.png,761.png,A glioma tumor is detected in the brain.,0.8643598615916955,0.959180901801779,1505,1385,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,762.png,762.png,A glioma tumor is detected in the brain.,0.8968799576943416,0.9669681644257746,1874,1908,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,764.png,764.png,A glioma tumor is detected in the brain.,0.7199861207494795,0.7883865231627617,3682,2082,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,769.png,769.png,A glioma tumor is detected in the brain.,0.8651427522262003,0.9178729430243007,4873,6020,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,776.png,776.png,A glioma tumor is detected in the brain.,0.7318058116056536,0.7853423915411404,7223,4168,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,780.png,780.png,A glioma tumor is detected in the brain.,0.413469068128426,0.46732630151362076,812,3019,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,781.png,781.png,A glioma tumor is detected in the brain.,0.7392898494789657,0.8001985309331915,5146,5218,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,782.png,782.png,A glioma tumor is detected in the brain.,0.8175889195185907,0.8579555524965323,6608,8265,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,794.png,794.png,A glioma tumor is detected in the brain.,0.9116861930891295,0.9452403552208329,13184,13788,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,828.png,828.png,A glioma tumor is detected in the brain.,0.8307086614173228,0.906536321595997,1161,871,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,837.png,837.png,A glioma tumor is detected in the brain.,0.0,0.0,1701,0,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,847.png,847.png,A glioma tumor is detected in the brain.,0.7847157502329916,0.8517451013410678,3163,2202,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,856.png,856.png,A glioma tumor is detected in the brain.,0.7551734479656104,0.8063226292599087,6096,3907,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,86.png,86.png,A meningioma tumor is detected in the brain.,0.8839938765096105,0.9297302332973544,5454,6304,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,865.png,865.png,A glioma tumor is detected in the brain.,0.5160491046288996,0.5694725942522921,6588,2291,0,512,512,20277921,30
+BTMRI,BTMRI,missing_location,867.png,867.png,A glioma tumor is detected in the brain.,0.8831396481204961,0.9119437450643921,13907,16899,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,868.png,868.png,A glioma tumor is detected in the brain.,0.9172777777777777,0.9497319778612169,17868,18132,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,900.png,900.png,A glioma tumor is detected in the brain.,0.40769867549668876,0.450322817997398,11541,2955,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,915.png,915.png,A glioma tumor is detected in the brain.,0.7765469554787272,0.8199933247147225,8397,5776,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,921.png,921.png,A pituitary tumor is detected in the brain.,0.5860869565217391,0.6598350646352398,825,1475,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,922.png,922.png,A pituitary tumor is detected in the brain.,0.9477124183006536,0.9852660779157131,3409,3629,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,929.png,929.png,A pituitary tumor is detected in the brain.,0.8833054159687326,0.954426382135786,1654,1928,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,93.png,93.png,A meningioma tumor is detected in the brain.,0.7169425012796451,0.7868928121449538,2541,3320,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,933.png,933.png,A pituitary tumor is detected in the brain.,0.9011391907817206,0.9560654231290415,3763,3874,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,935.png,935.png,A pituitary tumor is detected in the brain.,0.9429186860527733,0.9863668440178848,3874,3554,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,939.png,939.png,A pituitary tumor is detected in the brain.,0.8614232209737828,0.9271864689487718,1844,2428,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,942.png,942.png,A pituitary tumor is detected in the brain.,0.8238993710691824,0.8932035607586792,2193,2895,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,943.png,943.png,A pituitary tumor is detected in the brain.,0.9054232804232805,0.9730940077045903,1596,1428,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,944.png,944.png,A pituitary tumor is detected in the brain.,0.9034810126582279,0.9795072092212206,1263,1265,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,945.png,945.png,A pituitary tumor is detected in the brain.,0.8941041785918717,0.9827512771901384,941,806,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,954.png,954.png,A pituitary tumor is detected in the brain.,0.8224422442244225,0.9295654414910052,660,855,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,956.png,956.png,A pituitary tumor is detected in the brain.,0.8313641245972073,0.9519063887762385,492,439,0,256,256,20278921,30
+BTMRI,BTMRI,missing_location,958.png,958.png,A pituitary tumor is detected in the brain.,0.8614916286149162,0.9328787542395782,1793,2149,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,960.png,960.png,A pituitary tumor is detected in the brain.,0.8053435114503816,0.8847982923531079,2069,1599,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,963.png,963.png,A pituitary tumor is detected in the brain.,0.8709480122324159,0.945535586138755,1533,1737,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,982.png,982.png,A pituitary tumor is detected in the brain.,0.8574882877436905,0.9143626012896295,3601,3016,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,99.png,99.png,A meningioma tumor is detected in the brain.,0.8542642924086223,0.9333901740895103,2400,1868,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,992.png,992.png,A pituitary tumor is detected in the brain.,0.9149959903769046,0.9904177568771118,1238,1256,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,994.png,994.png,A pituitary tumor is detected in the brain.,0.9205205205205205,0.9801330018229857,2585,2410,0,512,512,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0000.png,Te-noTr_0000.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0001.png,Te-noTr_0001.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,260,236,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0002.png,Te-noTr_0002.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,258,314,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0003.png,Te-noTr_0003.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,259,225,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0004.png,Te-noTr_0004.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,262,224,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0005.png,Te-noTr_0005.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,260,314,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0006.png,Te-noTr_0006.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,253,278,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0007.png,Te-noTr_0007.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0008.png,Te-noTr_0008.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,missing_location,Te-noTr_0009.png,Te-noTr_0009.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0010.png,Te-no_0010.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,249,205,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0011.png,Te-no_0011.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0012.png,Te-no_0012.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0013.png,Te-no_0013.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,270,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0014.png,Te-no_0014.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,261,235,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0015.png,Te-no_0015.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0016.png,Te-no_0016.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,218,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0017.png,Te-no_0017.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,236,212,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0018.png,Te-no_0018.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0019.png,Te-no_0019.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,262,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0020.png,Te-no_0020.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0021.png,Te-no_0021.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,231,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0022.png,Te-no_0022.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,290,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0023.png,Te-no_0023.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0024.png,Te-no_0024.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,234,209,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0025.png,Te-no_0025.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,217,208,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0026.png,Te-no_0026.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,228,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0027.png,Te-no_0027.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,295,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0028.png,Te-no_0028.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,234,234,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0029.png,Te-no_0029.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0030.png,Te-no_0030.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,257,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0031.png,Te-no_0031.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,260,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0032.png,Te-no_0032.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,224,234,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0033.png,Te-no_0033.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,213,227,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0034.png,Te-no_0034.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,249,201,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0035.png,Te-no_0035.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,263,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0036.png,Te-no_0036.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0037.png,Te-no_0037.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0038.png,Te-no_0038.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0039.png,Te-no_0039.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,300,236,20279921,30
+BTMRI,BTMRI,missing_location,Te-no_0040.png,Te-no_0040.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0041.png,Te-no_0041.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0042.png,Te-no_0042.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,208,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0043.png,Te-no_0043.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,214,205,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0044.png,Te-no_0044.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0045.png,Te-no_0045.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0046.png,Te-no_0046.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,228,235,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0047.png,Te-no_0047.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0048.png,Te-no_0048.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0049.png,Te-no_0049.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,280,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0050.png,Te-no_0050.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0051.png,Te-no_0051.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,309,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0052.png,Te-no_0052.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0053.png,Te-no_0053.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0054.png,Te-no_0054.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0055.png,Te-no_0055.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0056.png,Te-no_0056.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0057.png,Te-no_0057.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,248,200,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0058.png,Te-no_0058.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0059.png,Te-no_0059.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,207,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0060.png,Te-no_0060.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,229,235,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0061.png,Te-no_0061.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0062.png,Te-no_0062.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,262,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0063.png,Te-no_0063.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,243,200,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0064.png,Te-no_0064.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0065.png,Te-no_0065.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,257,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0066.png,Te-no_0066.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0067.png,Te-no_0067.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,260,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0068.png,Te-no_0068.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0069.png,Te-no_0069.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0070.png,Te-no_0070.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0071.png,Te-no_0071.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,233,235,20280921,30
+BTMRI,BTMRI,missing_location,Te-no_0072.png,Te-no_0072.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,231,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0073.png,Te-no_0073.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,262,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0074.png,Te-no_0074.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,211,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0075.png,Te-no_0075.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,290,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0076.png,Te-no_0076.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,229,235,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0077.png,Te-no_0077.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,218,234,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0078.png,Te-no_0078.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,226,233,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0079.png,Te-no_0079.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,234,210,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0080.png,Te-no_0080.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,275,220,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0081.png,Te-no_0081.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,263,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0082.png,Te-no_0082.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,224,234,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0083.png,Te-no_0083.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0084.png,Te-no_0084.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,260,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0085.png,Te-no_0085.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0086.png,Te-no_0086.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,295,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0087.png,Te-no_0087.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0088.png,Te-no_0088.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0089.png,Te-no_0089.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,234,218,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0090.png,Te-no_0090.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,268,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0091.png,Te-no_0091.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,280,212,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0092.png,Te-no_0092.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,300,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0093.png,Te-no_0093.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0094.png,Te-no_0094.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,315,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0095.png,Te-no_0095.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,252,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0096.png,Te-no_0096.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0097.png,Te-no_0097.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,228,228,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0098.png,Te-no_0098.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0099.png,Te-no_0099.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,208,233,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0100.png,Te-no_0100.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,273,236,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0101.png,Te-no_0101.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,351,321,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0102.png,Te-no_0102.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,257,221,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0103.png,Te-no_0103.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,252,222,20281921,30
+BTMRI,BTMRI,missing_location,Te-no_0104.png,Te-no_0104.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,251,236,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0105.png,Te-no_0105.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,194,259,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0106.png,Te-no_0106.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,530,380,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0107.png,Te-no_0107.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0108.png,Te-no_0108.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,192,192,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0109.png,Te-no_0109.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0110.png,Te-no_0110.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,252,200,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0111.png,Te-no_0111.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,168,300,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0112.png,Te-no_0112.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,183,275,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0113.png,Te-no_0113.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,259,194,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0114.png,Te-no_0114.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0115.png,Te-no_0115.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0116.png,Te-no_0116.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0117.png,Te-no_0117.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,231,218,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0118.png,Te-no_0118.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0119.png,Te-no_0119.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0120.png,Te-no_0120.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0121.png,Te-no_0121.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0122.png,Te-no_0122.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0123.png,Te-no_0123.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,442,441,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0124.png,Te-no_0124.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0125.png,Te-no_0125.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,222,227,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0126.png,Te-no_0126.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0127.png,Te-no_0127.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,262,227,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0128.png,Te-no_0128.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,326,276,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0129.png,Te-no_0129.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0130.png,Te-no_0130.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0131.png,Te-no_0131.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0132.png,Te-no_0132.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,630,630,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0133.png,Te-no_0133.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,361,642,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0134.png,Te-no_0134.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0135.png,Te-no_0135.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,244,206,20282921,30
+BTMRI,BTMRI,missing_location,Te-no_0136.png,Te-no_0136.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,442,442,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0137.png,Te-no_0137.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,340,339,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0138.png,Te-no_0138.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,454,442,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0139.png,Te-no_0139.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0140.png,Te-no_0140.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,449,359,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0141.png,Te-no_0141.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0142.png,Te-no_0142.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0143.png,Te-no_0143.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0144.png,Te-no_0144.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0145.png,Te-no_0145.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0146.png,Te-no_0146.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0147.png,Te-no_0147.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0148.png,Te-no_0148.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,201,173,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0149.png,Te-no_0149.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0150.png,Te-no_0150.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,282,230,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0151.png,Te-no_0151.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0152.png,Te-no_0152.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0153.png,Te-no_0153.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0154.png,Te-no_0154.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,442,441,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0155.png,Te-no_0155.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,680,680,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0156.png,Te-no_0156.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,444,468,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0157.png,Te-no_0157.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0158.png,Te-no_0158.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,221,228,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0159.png,Te-no_0159.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0160.png,Te-no_0160.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0161.png,Te-no_0161.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,201,173,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0162.png,Te-no_0162.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0163.png,Te-no_0163.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0164.png,Te-no_0164.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0165.png,Te-no_0165.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0166.png,Te-no_0166.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,262,227,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0167.png,Te-no_0167.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,missing_location,Te-no_0168.png,Te-no_0168.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0169.png,Te-no_0169.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0170.png,Te-no_0170.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,361,642,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0171.png,Te-no_0171.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0172.png,Te-no_0172.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0173.png,Te-no_0173.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0174.png,Te-no_0174.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,400,393,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0175.png,Te-no_0175.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,454,442,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0176.png,Te-no_0176.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,262,227,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0177.png,Te-no_0177.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,326,276,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0178.png,Te-no_0178.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,192,192,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0179.png,Te-no_0179.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0180.png,Te-no_0180.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0181.png,Te-no_0181.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,280,420,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0182.png,Te-no_0182.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0183.png,Te-no_0183.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,168,300,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0184.png,Te-no_0184.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,183,275,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0185.png,Te-no_0185.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,221,228,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0186.png,Te-no_0186.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,259,194,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0187.png,Te-no_0187.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,243,207,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0188.png,Te-no_0188.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,214,235,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0189.png,Te-no_0189.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0190.png,Te-no_0190.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,234,215,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0191.png,Te-no_0191.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0192.png,Te-no_0192.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0193.png,Te-no_0193.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,213,236,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0194.png,Te-no_0194.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0195.png,Te-no_0195.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0196.png,Te-no_0196.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0197.png,Te-no_0197.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0198.png,Te-no_0198.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,530,380,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0199.png,Te-no_0199.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,missing_location,Te-no_0200.png,Te-no_0200.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0201.png,Te-no_0201.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,168,300,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0202.png,Te-no_0202.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0203.png,Te-no_0203.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0204.png,Te-no_0204.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,214,235,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0205.png,Te-no_0205.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0206.png,Te-no_0206.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0207.png,Te-no_0207.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0208.png,Te-no_0208.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,252,200,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0209.png,Te-no_0209.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,198,150,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0210.png,Te-no_0210.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0211.png,Te-no_0211.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0212.png,Te-no_0212.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,417,428,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0213.png,Te-no_0213.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0214.png,Te-no_0214.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0215.png,Te-no_0215.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0216.png,Te-no_0216.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,326,276,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0217.png,Te-no_0217.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0218.png,Te-no_0218.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0219.png,Te-no_0219.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0220.png,Te-no_0220.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,361,642,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0221.png,Te-no_0221.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,280,420,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0222.png,Te-no_0222.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,244,206,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0223.png,Te-no_0223.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,442,442,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0224.png,Te-no_0224.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,512,512,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0225.png,Te-no_0225.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,680,680,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0226.png,Te-no_0226.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,444,468,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0227.png,Te-no_0227.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,449,359,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0228.png,Te-no_0228.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,393,350,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0229.png,Te-no_0229.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,248,208,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0230.png,Te-no_0230.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,250,201,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0231.png,Te-no_0231.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,257,196,20285921,30
+BTMRI,BTMRI,missing_location,Te-no_0232.png,Te-no_0232.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0233.png,Te-no_0233.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0234.png,Te-no_0234.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,361,642,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0235.png,Te-no_0235.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0236.png,Te-no_0236.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,244,206,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0237.png,Te-no_0237.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,282,230,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0238.png,Te-no_0238.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,262,227,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0239.png,Te-no_0239.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0240.png,Te-no_0240.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0241.png,Te-no_0241.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,417,428,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0242.png,Te-no_0242.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,361,642,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0243.png,Te-no_0243.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0244.png,Te-no_0244.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0245.png,Te-no_0245.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,442,442,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0246.png,Te-no_0246.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,400,393,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0247.png,Te-no_0247.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,454,442,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0248.png,Te-no_0248.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,449,359,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0249.png,Te-no_0249.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,221,228,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0250.png,Te-no_0250.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,252,200,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0251.png,Te-no_0251.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,234,215,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0252.png,Te-no_0252.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,198,150,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0253.png,Te-no_0253.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0254.png,Te-no_0254.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,192,192,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0255.png,Te-no_0255.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0256.png,Te-no_0256.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,630,630,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0257.png,Te-no_0257.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,231,218,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0258.png,Te-no_0258.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0259.png,Te-no_0259.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0260.png,Te-no_0260.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,444,468,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0261.png,Te-no_0261.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0262.png,Te-no_0262.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,326,276,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0263.png,Te-no_0263.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,missing_location,Te-no_0264.png,Te-no_0264.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0265.png,Te-no_0265.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0266.png,Te-no_0266.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,442,400,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0267.png,Te-no_0267.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,512,512,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0268.png,Te-no_0268.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,454,442,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0269.png,Te-no_0269.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,630,630,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0270.png,Te-no_0270.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0271.png,Te-no_0271.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0272.png,Te-no_0272.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0273.png,Te-no_0273.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0274.png,Te-no_0274.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0275.png,Te-no_0275.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0276.png,Te-no_0276.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,417,428,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0277.png,Te-no_0277.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,201,173,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0278.png,Te-no_0278.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0279.png,Te-no_0279.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,234,215,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0280.png,Te-no_0280.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0281.png,Te-no_0281.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0282.png,Te-no_0282.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0283.png,Te-no_0283.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0284.png,Te-no_0284.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0285.png,Te-no_0285.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0286.png,Te-no_0286.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0287.png,Te-no_0287.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,326,276,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0288.png,Te-no_0288.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,217,232,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0289.png,Te-no_0289.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,236,214,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0290.png,Te-no_0290.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,361,642,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0291.png,Te-no_0291.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0292.png,Te-no_0292.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,400,393,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0293.png,Te-no_0293.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,449,359,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0294.png,Te-no_0294.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0295.png,Te-no_0295.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,missing_location,Te-no_0296.png,Te-no_0296.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0297.png,Te-no_0297.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,540,504,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0298.png,Te-no_0298.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,244,206,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0299.png,Te-no_0299.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0300.png,Te-no_0300.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0301.png,Te-no_0301.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0302.png,Te-no_0302.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0303.png,Te-no_0303.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0304.png,Te-no_0304.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0305.png,Te-no_0305.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0306.png,Te-no_0306.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,198,150,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0307.png,Te-no_0307.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0308.png,Te-no_0308.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,168,300,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0309.png,Te-no_0309.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0310.png,Te-no_0310.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,222,227,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0311.png,Te-no_0311.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,201,173,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0312.png,Te-no_0312.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,183,275,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0313.png,Te-no_0313.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,630,630,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0314.png,Te-no_0314.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0315.png,Te-no_0315.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,243,207,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0316.png,Te-no_0316.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0317.png,Te-no_0317.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,234,215,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0318.png,Te-no_0318.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0319.png,Te-no_0319.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,221,228,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0320.png,Te-no_0320.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0321.png,Te-no_0321.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,474,356,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0322.png,Te-no_0322.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,530,380,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0323.png,Te-no_0323.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,442,400,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0324.png,Te-no_0324.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0325.png,Te-no_0325.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0326.png,Te-no_0326.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0327.png,Te-no_0327.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,missing_location,Te-no_0328.png,Te-no_0328.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,242,208,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0329.png,Te-no_0329.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0330.png,Te-no_0330.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,221,228,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0331.png,Te-no_0331.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,168,300,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0332.png,Te-no_0332.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0333.png,Te-no_0333.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,417,428,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0334.png,Te-no_0334.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,183,275,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0335.png,Te-no_0335.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,221,228,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0336.png,Te-no_0336.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,243,207,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0337.png,Te-no_0337.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,252,200,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0338.png,Te-no_0338.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,234,215,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0339.png,Te-no_0339.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0340.png,Te-no_0340.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,449,359,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0341.png,Te-no_0341.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0342.png,Te-no_0342.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0343.png,Te-no_0343.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,222,227,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0344.png,Te-no_0344.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,238,212,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0345.png,Te-no_0345.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,250,201,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0346.png,Te-no_0346.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,217,232,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0347.png,Te-no_0347.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,361,642,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0348.png,Te-no_0348.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,442,442,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0349.png,Te-no_0349.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,400,393,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0350.png,Te-no_0350.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,238,212,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0351.png,Te-no_0351.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,244,206,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0352.png,Te-no_0352.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0353.png,Te-no_0353.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,236,214,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0354.png,Te-no_0354.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0355.png,Te-no_0355.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0356.png,Te-no_0356.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,262,227,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0357.png,Te-no_0357.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,250,201,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0358.png,Te-no_0358.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0359.png,Te-no_0359.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,missing_location,Te-no_0360.png,Te-no_0360.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0361.png,Te-no_0361.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,512,512,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0362.png,Te-no_0362.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,444,468,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0363.png,Te-no_0363.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0364.png,Te-no_0364.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0365.png,Te-no_0365.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0366.png,Te-no_0366.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0367.png,Te-no_0367.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,449,359,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0368.png,Te-no_0368.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,198,150,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0369.png,Te-no_0369.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0370.png,Te-no_0370.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,192,192,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0371.png,Te-no_0371.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0372.png,Te-no_0372.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,221,228,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0373.png,Te-no_0373.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,417,428,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0374.png,Te-no_0374.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0375.png,Te-no_0375.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0376.png,Te-no_0376.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,242,208,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0377.png,Te-no_0377.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,262,227,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0378.png,Te-no_0378.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0379.png,Te-no_0379.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,442,442,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0380.png,Te-no_0380.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0381.png,Te-no_0381.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0382.png,Te-no_0382.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0383.png,Te-no_0383.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0384.png,Te-no_0384.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0385.png,Te-no_0385.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,231,218,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0386.png,Te-no_0386.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0387.png,Te-no_0387.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0388.png,Te-no_0388.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0389.png,Te-no_0389.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,222,227,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0390.png,Te-no_0390.png,No visible abnormalities detected in the  scan.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0391.png,Te-no_0391.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,missing_location,Te-no_0392.png,Te-no_0392.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,168,300,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0393.png,Te-no_0393.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,183,275,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0394.png,Te-no_0394.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,259,194,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0395.png,Te-no_0395.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,243,207,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0396.png,Te-no_0396.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0397.png,Te-no_0397.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0398.png,Te-no_0398.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,231,218,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0399.png,Te-no_0399.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0400.png,Te-no_0400.png,Imaging reveals normal  structure without any lesions.,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0401.png,Te-no_0401.png,No evidence of abnormal growth or lesions in  tissue.,1.0,1.0,0,0,1,213,236,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0402.png,Te-no_0402.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0403.png,Te-no_0403.png,The  appears normal with no signs of tumors.,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,missing_location,Te-no_0404.png,Te-no_0404.png,Healthy  tissue with no suspicious findings.,1.0,1.0,0,0,1,168,300,20291921,30

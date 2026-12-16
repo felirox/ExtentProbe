@@ -8,7 +8,7 @@ ExtentProbe calls two research codebases and uses captions and datasets released
 | [RecLMIS](https://github.com/ShawnHuang497/RecLMIS) | Second audited model (QaTa-COV19) | Pinned checkout (commit `d3265c8`) plus `reclmis/reclmis.patch` | [MIT License](https://github.com/ShawnHuang497/RecLMIS/blob/main/LICENSE); the patch keeps these terms |
 | [MedVLSM](https://github.com/naamiinepal/medvlsm) | Source of the colonoscopy and BUSI captions released with MedCLIPSeg | Captions edited by the caption interventions | MIT License |
 | [LViT](https://github.com/HUANGLIZI/LViT) | Source of the QaTa-COV19 captions | Captions edited by the caption interventions | MIT License |
-| UniMedCLIP, OpenAI CLIP | Backbones loaded by MedCLIPSeg and RecLMIS | Downloaded by those projects | Upstream terms |
+| UniMedCLIP, CLIP | Backbones loaded by MedCLIPSeg and RecLMIS | Downloaded by those projects | Upstream terms |
 
 `scripts/setup_medclipseg.sh` and `scripts/setup_reclmis.sh` create the checkouts and apply the patches. The released checkpoints are downloaded by `scripts/get_checkpoints.sh` and remain under their authors' terms.
 

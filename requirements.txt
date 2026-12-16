@@ -13,3 +13,5 @@ pillow==12.3.0
 openpyxl==3.1.5
 tabulate==0.10.0
 opencv-python-headless==4.10.0.84
+PyMuPDF==1.27.2.3
+fonttools==4.65.0

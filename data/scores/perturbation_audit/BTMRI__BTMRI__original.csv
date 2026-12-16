@@ -1,0 +1,1006 @@
+set,source,file,image,mask,caption,dsc,nsd,n_gt,n_pred,gt_empty,h,w,mc_seed,num_samples
+BTMRI,BTMRI,original,100.png,100.png,contrast-enhanced MRI reveals a meningioma tumor in the center region,0.8001497005988024,0.8722087263718612,2443,2901,0,512,512,20260921,30
+BTMRI,BTMRI,original,1004.png,1004.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.8823529411764706,0.966745595478687,1457,1501,0,512,512,20260921,30
+BTMRI,BTMRI,original,1007.png,1007.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8557599225556631,0.9370040925563038,1399,1700,0,512,512,20260921,30
+BTMRI,BTMRI,original,1008.png,1008.png,an abnormality consistent with a pituitary tumor seen in the center region,0.8937423312883436,0.9683964187696316,2065,2010,0,512,512,20260921,30
+BTMRI,BTMRI,original,1011.png,1011.png,tumor identified as pituitary in the center region on MRI scan,0.7897623400365631,0.8657448856335981,1337,1945,0,512,512,20260921,30
+BTMRI,BTMRI,original,1015.png,1015.png,MRI shows a pituitary tumor growing in the center region,0.8327991452991453,0.9167373179316499,1878,1866,0,512,512,20260921,30
+BTMRI,BTMRI,original,1016.png,1016.png,MRI scan reveals presence of a pituitary tumor in the center region,0.7167192429022082,0.8129782988816117,1619,1551,0,512,512,20260921,30
+BTMRI,BTMRI,original,102.png,102.png,MRI slice shows a meningioma mass located in the center region,0.8947485536270583,0.9494980127954268,4753,4235,0,512,512,20260921,30
+BTMRI,BTMRI,original,1023.png,1023.png,abnormal tissue indicating a pituitary is present in the center region,0.9305221451818311,0.9797021674476273,3635,3432,0,512,512,20260921,30
+BTMRI,BTMRI,original,1027.png,1027.png,MRI section shows a pituitary mass in the center region,0.7438752783964365,0.803274080788521,2091,3297,0,512,512,20260921,30
+BTMRI,BTMRI,original,1029.png,1029.png,a pituitary tumor can be seen on the MRI in the center region,0.5927125506072874,0.7194083662616751,455,780,0,512,512,20260921,30
+BTMRI,BTMRI,original,1031.png,1031.png,scan confirms the presence of a pituitary brain tumor in the center region,0.9120974760661444,0.9680398456062199,2834,2911,0,512,512,20260921,30
+BTMRI,BTMRI,original,1035.png,1035.png,a visible pituitary brain tumor in the center region of the MRI,0.9259108763375322,0.9718512120090873,3632,3751,0,512,512,20260921,30
+BTMRI,BTMRI,original,1037.png,1037.png,an MRI scan showing a pituitary brain tumor in the center region,0.9385209906903215,0.9809796401427227,5707,5679,0,512,512,20260921,30
+BTMRI,BTMRI,original,1039.png,1039.png,tumor identified as pituitary in the center region on MRI scan,0.948420716792513,0.984998883537003,4626,4777,0,512,512,20260921,30
+BTMRI,BTMRI,original,1040.png,1040.png,a visible pituitary brain tumor in the center region of the MRI,0.9314061113224293,0.9808506641945522,4153,3734,0,512,512,20260921,30
+BTMRI,BTMRI,original,1041.png,1041.png,MRI image displays a pituitary brain tumor in the center region,0.9001526717557252,0.9756547428153404,1718,1557,0,512,512,20260921,30
+BTMRI,BTMRI,original,1047.png,1047.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8941144488242491,0.9474677796469132,4005,3352,0,512,512,20260921,30
+BTMRI,BTMRI,original,1053.png,1053.png,MRI findings suggest a pituitary tumor in the center region,0.5038352846184901,0.5752284603195745,3494,3937,0,512,512,20260921,30
+BTMRI,BTMRI,original,1054.png,1054.png,MRI findings suggest a pituitary tumor in the center region,0.8819298771351514,0.9402703497419641,3366,3308,0,512,512,20260921,30
+BTMRI,BTMRI,original,1057.png,1057.png,a pituitary tumor can be seen on the MRI in the center region,0.8955052963068996,0.9550425979012326,3567,3419,0,512,512,20260921,30
+BTMRI,BTMRI,original,1060.png,1060.png,MRI findings suggest a pituitary tumor in the center region,0.7644853442399455,0.8321408857927797,3619,2249,0,512,512,20260921,30
+BTMRI,BTMRI,original,1061.png,1061.png,a brain MRI image with a pituitary tumor located in the center region,0.7673620279904938,0.8577789182117448,1709,2078,0,512,512,20260921,30
+BTMRI,BTMRI,original,1069.png,1069.png,MRI-based detection of a pituitary in the center region,0.7716878402903812,0.8561423627093798,1614,1141,0,512,512,20260921,30
+BTMRI,BTMRI,original,1072.png,1072.png,a visible pituitary brain tumor in the center region of the MRI,0.8768,0.9657542304035222,341,284,0,256,256,20260921,30
+BTMRI,BTMRI,original,1073.png,1073.png,MRI slice shows a pituitary mass located in the center region,0.712280701754386,0.9057508022060509,362,208,0,256,256,20260921,30
+BTMRI,BTMRI,original,1074.png,1074.png,MRI-based detection of a pituitary in the center region,0.7666941467436109,0.8649557928194087,1496,930,0,256,256,20260921,30
+BTMRI,BTMRI,original,1078.png,1078.png,an MRI scan showing a pituitary brain tumor in the center region,0.764378478664193,0.8340774184193768,3952,3055,0,512,512,20260921,30
+BTMRI,BTMRI,original,108.png,108.png,high signal intensity indicates a meningioma tumor in the center left region,0.9497728110033158,0.9833166492907149,8352,7934,0,512,512,20260921,30
+BTMRI,BTMRI,original,1084.png,1084.png,a pituitary tumor is visible in the center region part of the brain,0.9172610556348074,0.9832076604066289,1331,1473,0,512,512,20260921,30
+BTMRI,BTMRI,original,1085.png,1085.png,a visible pituitary brain tumor in the center region of the MRI,0.6765784114052953,0.747680794667194,1851,3059,0,512,512,20260921,30
+BTMRI,BTMRI,original,1089.png,1089.png,a pituitary brain tumor visible on MRI in the center region,0.9102689486552568,0.9609601820715988,4128,4052,0,512,512,20260921,30
+BTMRI,BTMRI,original,1092.png,1092.png,high signal intensity indicates a pituitary tumor in the center region,0.9323806204252353,0.9851437651905106,2820,2918,0,512,512,20261921,30
+BTMRI,BTMRI,original,1093.png,1093.png,a pituitary tumor can be seen on the MRI in the center region,0.8208286674132139,0.9066669387784009,2022,1550,0,512,512,20261921,30
+BTMRI,BTMRI,original,1096.png,1096.png,the MRI scan reveals a pituitary tumor in the center region,0.7934218118869013,0.8746534716746067,1954,1512,0,512,512,20261921,30
+BTMRI,BTMRI,original,1103.png,1103.png,MRI section shows a pituitary mass in the center region,0.541955350269438,0.6131477964387673,3576,1620,0,512,512,20261921,30
+BTMRI,BTMRI,original,1107.png,1107.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.851150202976996,0.941965936726497,1653,1303,0,512,512,20261921,30
+BTMRI,BTMRI,original,1111.png,1111.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.8341279799247177,0.9163102576746175,2171,1814,0,512,512,20261921,30
+BTMRI,BTMRI,original,1113.png,1113.png,the MRI scan reveals a pituitary tumor in the center region,0.7680505415162455,0.8433745183606878,1724,2708,0,512,512,20261921,30
+BTMRI,BTMRI,original,1114.png,1114.png,a visible pituitary brain tumor in the center region of the MRI,0.8538158929976396,0.9145776875337858,2713,3642,0,512,512,20261921,30
+BTMRI,BTMRI,original,1118.png,1118.png,MRI findings suggest a pituitary tumor in the center region,0.8066298342541437,0.8878357370783583,1794,2188,0,512,512,20261921,30
+BTMRI,BTMRI,original,1120.png,1120.png,the MRI scan reveals a pituitary tumor in the center region,0.8167518678725915,0.8869550140710022,2324,2762,0,512,512,20261921,30
+BTMRI,BTMRI,original,1123.png,1123.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.833982138768033,0.9072964159892014,2131,2236,0,512,512,20261921,30
+BTMRI,BTMRI,original,1124.png,1124.png,MRI shows a pituitary tumor growing in the center region,0.8155026241421074,0.881566108985232,2360,2594,0,512,512,20261921,30
+BTMRI,BTMRI,original,1125.png,1125.png,image highlights a pituitary tumor centered in the center region,0.8859861914536294,0.9511847198558554,2641,2718,0,512,512,20261921,30
+BTMRI,BTMRI,original,1126.png,1126.png,high signal intensity indicates a pituitary tumor in the center region,0.8773031825795645,0.9423863493289854,2264,2512,0,512,512,20261921,30
+BTMRI,BTMRI,original,1130.png,1130.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.9119296649992421,0.9595651506989392,3540,3057,0,512,512,20261921,30
+BTMRI,BTMRI,original,1134.png,1134.png,MRI findings suggest a pituitary tumor in the center region,0.8201771274547555,0.9092370189103381,1421,1176,0,512,512,20261921,30
+BTMRI,BTMRI,original,1137.png,1137.png,MRI section shows a pituitary mass in the center region,0.879468377635197,0.9491638086660068,2220,2144,0,512,512,20261921,30
+BTMRI,BTMRI,original,1138.png,1138.png,MRI displaying a pituitary tumor in the center region,0.5705039297272307,0.637365940374926,1241,3085,0,512,512,20261921,30
+BTMRI,BTMRI,original,114.png,114.png,a clear meningioma tumor appears in the top center region on MRI,0.8630176657978569,0.9461748174143934,1726,1727,0,512,512,20261921,30
+BTMRI,BTMRI,original,1140.png,1140.png,MRI image displays a pituitary brain tumor in the center region,0.8481411468178954,0.9213121383677555,1791,1383,0,512,512,20261921,30
+BTMRI,BTMRI,original,1144.png,1144.png,pituitary brain tumor seen in the center region on this MRI scan,0.8691447567240859,0.9483231124538698,1759,1550,0,512,512,20261921,30
+BTMRI,BTMRI,original,1146.png,1146.png,a pituitary tumor is visible in the center region part of the brain,0.9024390243902439,0.9676179365405858,2170,1930,0,512,512,20261921,30
+BTMRI,BTMRI,original,1148.png,1148.png,a visible pituitary brain tumor in the center region of the MRI,0.7393939393939394,0.8608843676823538,1554,1251,0,512,512,20261921,30
+BTMRI,BTMRI,original,1149.png,1149.png,scan confirms the presence of a pituitary brain tumor in the center region,0.7777139574956922,0.851235869540926,1511,1971,0,512,512,20261921,30
+BTMRI,BTMRI,original,1150.png,1150.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.6359269932756965,0.7151852732965153,1052,2071,0,512,512,20261921,30
+BTMRI,BTMRI,original,1156.png,1156.png,the MRI scan reveals a pituitary tumor in the center region,0.755624860770773,0.8252361965309699,1880,2609,0,512,512,20261921,30
+BTMRI,BTMRI,original,1160.png,1160.png,the MRI scan reveals a pituitary tumor in the center region,0.8823308270676692,0.9390544512434457,2548,2772,0,512,512,20261921,30
+BTMRI,BTMRI,original,1163.png,1163.png,high signal intensity indicates a pituitary tumor in the center region,0.940336328035015,0.9838773425065706,4380,4302,0,512,512,20261921,30
+BTMRI,BTMRI,original,1165.png,1165.png,a visible pituitary brain tumor in the center region of the MRI,0.953490574973951,0.9927089572983521,5292,5265,0,512,512,20261921,30
+BTMRI,BTMRI,original,1169.png,1169.png,a pituitary tumor can be seen on the MRI in the center region,0.9418637788543744,0.9876377959104594,3637,3381,0,512,512,20261921,30
+BTMRI,BTMRI,original,117.png,117.png,high signal intensity indicates a meningioma tumor in the center region,0.5579046593051441,0.5947460252422895,10381,4471,0,512,512,20261921,30
+BTMRI,BTMRI,original,1170.png,1170.png,pituitary brain tumor seen in the center region on this MRI scan,0.9426002766251729,0.9881319495427183,4301,4375,0,512,512,20261921,30
+BTMRI,BTMRI,original,1177.png,1177.png,tumor identified as pituitary in the center region on MRI scan,0.9302925989672978,0.9909206484715419,2285,2363,0,512,512,20262921,30
+BTMRI,BTMRI,original,1178.png,1178.png,a pituitary tumor can be seen on the MRI in the center region,0.9009606986899563,0.9437338504419774,2688,3037,0,512,512,20262921,30
+BTMRI,BTMRI,original,1179.png,1179.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8401473296500921,0.8987269750720885,2504,2926,0,512,512,20262921,30
+BTMRI,BTMRI,original,1189.png,1189.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.683998761993191,0.7611207210040122,1222,2009,0,512,512,20262921,30
+BTMRI,BTMRI,original,1192.png,1192.png,image highlights a pituitary tumor centered in the center region,0.7884911799965748,0.8524521974876641,2420,3419,0,512,512,20262921,30
+BTMRI,BTMRI,original,121.png,121.png,a visible meningioma brain tumor in the center region of the MRI,0.9464075915047447,0.9856196803368386,5424,5641,0,512,512,20262921,30
+BTMRI,BTMRI,original,1211.png,1211.png,MRI section shows a pituitary mass in the center region,0.9511278195488722,0.9938099775264426,3735,3713,0,512,512,20262921,30
+BTMRI,BTMRI,original,122.png,122.png,high signal intensity indicates a meningioma tumor in the center region,0.9529064039408867,0.9905824417558167,5034,5116,0,512,512,20262921,30
+BTMRI,BTMRI,original,1223.png,1223.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.9048423423423423,0.9809722284845203,1789,1763,0,512,512,20262921,30
+BTMRI,BTMRI,original,1225.png,1225.png,an abnormality consistent with a pituitary tumor seen in the center region,0.7495021903624054,0.8411872565572418,1226,1285,0,512,512,20262921,30
+BTMRI,BTMRI,original,1239.png,1239.png,the MRI scan reveals a pituitary tumor in the center region,0.8914180252230083,0.9677498143233351,1517,1734,0,512,512,20262921,30
+BTMRI,BTMRI,original,124.png,124.png,MRI slice shows a meningioma mass located in the center region,0.8904990066612131,0.9409896740901272,4341,4216,0,512,512,20262921,30
+BTMRI,BTMRI,original,1241.png,1241.png,an abnormality consistent with a pituitary tumor seen in the center region,0.8707765263781861,0.9409154095316522,1480,1894,0,512,512,20262921,30
+BTMRI,BTMRI,original,1243.png,1243.png,tumor identified as pituitary in the center region on MRI scan,0.9245803056877976,0.9831402755847928,1889,2102,0,512,512,20262921,30
+BTMRI,BTMRI,original,1246.png,1246.png,an MRI scan showing a pituitary brain tumor in the center region,0.892176386913229,0.962195327804226,1615,1900,0,512,512,20262921,30
+BTMRI,BTMRI,original,1247.png,1247.png,abnormal tissue indicating a pituitary is present in the center region,0.9314092953523239,0.9837795346615962,2731,2605,0,512,512,20262921,30
+BTMRI,BTMRI,original,1248.png,1248.png,tumor identified as pituitary in the center region on MRI scan,0.9508249239147846,0.9919246788739445,3118,3125,0,512,512,20262921,30
+BTMRI,BTMRI,original,1249.png,1249.png,the MRI scan reveals a pituitary tumor in the center region,0.9366555536058958,0.9803353569066049,2841,2858,0,512,512,20262921,30
+BTMRI,BTMRI,original,1250.png,1250.png,the center region of the brain shows a pituitary tumor on MRI,0.9096112568566659,0.9771742133776244,2077,2116,0,512,512,20262921,30
+BTMRI,BTMRI,original,1251.png,1251.png,a visible pituitary brain tumor in the center region of the MRI,0.89930697105585,0.9790849718954263,1252,1201,0,512,512,20262921,30
+BTMRI,BTMRI,original,1252.png,1252.png,MRI shows a pituitary tumor growing in the center region,0.8967762943666558,0.968658528117473,1462,1609,0,512,512,20262921,30
+BTMRI,BTMRI,original,1253.png,1253.png,a brain MRI image with a pituitary tumor located in the center region,0.9154887218045112,0.9786587423584515,1592,1733,0,512,512,20262921,30
+BTMRI,BTMRI,original,1254.png,1254.png,a visible pituitary brain tumor in the center region of the MRI,0.9007736293306424,0.9729645147344335,1418,1555,0,512,512,20262921,30
+BTMRI,BTMRI,original,1267.png,1267.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.8110236220472441,0.9493689653625009,490,526,0,512,512,20262921,30
+BTMRI,BTMRI,original,1273.png,1273.png,an MRI scan showing a pituitary brain tumor in the center region,0.7754405912450256,0.8520436710015584,1365,2153,0,512,512,20262921,30
+BTMRI,BTMRI,original,1279.png,1279.png,high signal intensity indicates a pituitary tumor in the center region,0.4653673163418291,0.5328464077780399,5118,1552,0,512,512,20262921,30
+BTMRI,BTMRI,original,128.png,128.png,the MRI scan reveals a meningioma tumor in the top right region,0.7894823606989779,0.8436224997308329,6392,5740,0,512,512,20262921,30
+BTMRI,BTMRI,original,1280.png,1280.png,MRI findings suggest a pituitary tumor in the center region,0.4449730812570427,0.5076139617870085,6210,1777,0,512,512,20262921,30
+BTMRI,BTMRI,original,1281.png,1281.png,pituitary brain tumor seen in the center region on this MRI scan,0.43306202638226216,0.49408302385565467,5583,1543,0,512,512,20262921,30
+BTMRI,BTMRI,original,1282.png,1282.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.7667241109196302,0.8510328144756771,3881,2502,0,512,512,20262921,30
+BTMRI,BTMRI,original,1283.png,1283.png,a brain MRI image with a pituitary tumor located in the center region,0.9114713216957606,0.9722593290680257,1630,1578,0,512,512,20262921,30
+BTMRI,BTMRI,original,1293.png,1293.png,a visible pituitary brain tumor in the center region of the MRI,0.8111246943765281,0.9127054639043073,1355,1917,0,512,512,20262921,30
+BTMRI,BTMRI,original,13.png,13.png,MRI suggests early-stage meningioma tumor in the center region,0.9700447751781548,0.9962781024719183,8000,7857,0,512,512,20263921,30
+BTMRI,BTMRI,original,1309.png,1309.png,MRI section shows a pituitary mass in the center region,0.8574652124858969,0.9431916555358811,1244,1415,0,512,512,20263921,30
+BTMRI,BTMRI,original,131.png,131.png,diagnostic MRI confirms a meningioma brain tumor in the top right region,0.9301267468313292,0.9723797094695339,4760,4471,0,512,512,20263921,30
+BTMRI,BTMRI,original,1326.png,1326.png,MRI suggests early-stage pituitary tumor in the center region,0.8424778761061947,0.9311861882786611,1589,1236,0,512,512,20263921,30
+BTMRI,BTMRI,original,1331.png,1331.png,MRI scan reveals presence of a pituitary tumor in the center region,0.7394502516453736,0.8320150706151781,973,1610,0,512,512,20263921,30
+BTMRI,BTMRI,original,1333.png,1333.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.759252193819153,0.8598459586900083,1626,995,0,512,512,20263921,30
+BTMRI,BTMRI,original,1334.png,1334.png,the center region of the brain shows a pituitary tumor on MRI,0.8644122383252818,0.938752479142372,1717,1388,0,512,512,20263921,30
+BTMRI,BTMRI,original,1341.png,1341.png,MRI-based detection of a pituitary in the center region,0.7730479202140599,0.8562677533542509,2282,1829,0,512,512,20263921,30
+BTMRI,BTMRI,original,1345.png,1345.png,an abnormality consistent with a pituitary tumor seen in the center region,0.8323159784560143,0.9314693166973765,1626,1159,0,512,512,20263921,30
+BTMRI,BTMRI,original,1346.png,1346.png,a pituitary tumor can be seen on the MRI in the center region,0.7478912839737581,0.8534920143406826,1027,1107,0,512,512,20263921,30
+BTMRI,BTMRI,original,1353.png,1353.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.9086322255127783,0.9540332497965138,4492,4625,0,512,512,20263921,30
+BTMRI,BTMRI,original,1355.png,1355.png,structural distortion from a pituitary tumor seen in the center region,0.891549777625727,0.9392002705274971,5318,6374,0,512,512,20263921,30
+BTMRI,BTMRI,original,1361.png,1361.png,the center region of the brain shows a pituitary tumor on MRI,0.8495335029686175,0.9224754648181779,3021,2874,0,512,512,20263921,30
+BTMRI,BTMRI,original,1364.png,1364.png,MRI image displays a pituitary brain tumor in the center region,0.939664297595645,0.9807847341016491,3346,3267,0,512,512,20263921,30
+BTMRI,BTMRI,original,1365.png,1365.png,image highlights a pituitary tumor centered in the center region,0.8705701078582434,0.9297467846548627,3520,2970,0,512,512,20263921,30
+BTMRI,BTMRI,original,1367.png,1367.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.9287491517756163,0.9839795228310158,2098,2323,0,512,512,20263921,30
+BTMRI,BTMRI,original,1368.png,1368.png,the center region of the brain shows a pituitary tumor on MRI,0.922782874617737,0.9887039023254026,1316,1300,0,512,512,20263921,30
+BTMRI,BTMRI,original,1370.png,1370.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.893969083387764,0.9652678336812562,2349,2244,0,512,512,20263921,30
+BTMRI,BTMRI,original,1371.png,1371.png,a visible pituitary brain tumor in the center region of the MRI,0.8658078368223295,0.9401227754062649,1901,1825,0,512,512,20263921,30
+BTMRI,BTMRI,original,1372.png,1372.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8825235678027556,0.9741503688591798,1383,1375,0,512,512,20263921,30
+BTMRI,BTMRI,original,1373.png,1373.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.9182169182169182,0.9807316149869315,1355,1494,0,512,512,20263921,30
+BTMRI,BTMRI,original,1378.png,1378.png,MRI findings suggest a pituitary tumor in the center region,0.7171875,0.8617013680554096,821,459,0,512,512,20263921,30
+BTMRI,BTMRI,original,138.png,138.png,MRI displaying a meningioma tumor in the top center region,0.8869165023011177,0.9430941193815368,3122,2962,0,512,512,20263921,30
+BTMRI,BTMRI,original,1380.png,1380.png,a clear pituitary tumor appears in the center region on MRI,0.7141874856749942,0.8130179313550672,2729,1634,0,512,512,20263921,30
+BTMRI,BTMRI,original,1381.png,1381.png,MRI scan reveals presence of a pituitary tumor in the center region,0.8080808080808081,0.9057987073236496,829,1151,0,512,512,20263921,30
+BTMRI,BTMRI,original,1384.png,1384.png,scan confirms the presence of a pituitary brain tumor in the center region,0.6715063520871143,0.7370126679700526,1310,2547,0,512,512,20263921,30
+BTMRI,BTMRI,original,1387.png,1387.png,a pituitary tumor is visible in the center region part of the brain,0.6707978311386522,0.748285398832706,1339,2534,0,512,512,20263921,30
+BTMRI,BTMRI,original,1388.png,1388.png,MRI displaying a pituitary tumor in the center region,0.8434474616292799,0.9193820453174686,2065,2170,0,512,512,20263921,30
+BTMRI,BTMRI,original,1397.png,1397.png,the center region of the brain shows a pituitary tumor on MRI,0.9157204138279081,0.9644473051416655,4146,3780,0,512,512,20263921,30
+BTMRI,BTMRI,original,1398.png,1398.png,MRI findings suggest a pituitary tumor in the center region,0.8981418689814187,0.9551553692661621,4058,3315,0,512,512,20263921,30
+BTMRI,BTMRI,original,1399.png,1399.png,an MRI scan showing a pituitary brain tumor in the center region,0.7715036112934996,0.8413735562333743,3737,2355,0,512,512,20263921,30
+BTMRI,BTMRI,original,1401.png,1401.png,MRI section shows a pituitary mass in the center region,0.9312941176470588,0.9876163770773023,2133,2117,0,512,512,20263921,30
+BTMRI,BTMRI,original,1402.png,1402.png,pituitary brain tumor seen in the center region on this MRI scan,0.7858267716535433,0.8748675582794434,1511,1029,0,512,512,20264921,30
+BTMRI,BTMRI,original,1406.png,1406.png,a visible pituitary brain tumor in the center region of the MRI,0.8189435336976321,0.9125192810814049,1181,1564,0,512,512,20264921,30
+BTMRI,BTMRI,original,1407.png,1407.png,an MRI scan showing a pituitary brain tumor in the center region,0.6789077212806026,0.7843355638987949,1045,1079,0,512,512,20264921,30
+BTMRI,BTMRI,original,1410.png,1410.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.7225682798275036,0.8456465302794889,1242,845,0,512,512,20264921,30
+BTMRI,BTMRI,original,1411.png,1411.png,abnormal tissue indicating a pituitary is present in the center region,0.8786570743405275,0.9804006025352636,1130,955,0,512,512,20264921,30
+BTMRI,BTMRI,original,1425.png,1425.png,a pituitary tumor can be seen on the MRI in the center region,0.9308497065577953,0.9925477484425244,1919,2000,0,512,512,20264921,30
+BTMRI,BTMRI,original,1426.png,1426.png,MRI slice shows a pituitary mass located in the center region,0.9061692969870875,0.9724171922289584,1731,1754,0,512,512,20264921,30
+BTMRI,BTMRI,original,1435.png,1435.png,structural distortion from a pituitary tumor seen in the center region,0.7893586942552371,0.8465003463630109,3071,4710,0,512,512,20264921,30
+BTMRI,BTMRI,original,1436.png,1436.png,MRI findings suggest a pituitary tumor in the center region,0.9074206633261751,0.9600485020233138,3940,4442,0,512,512,20264921,30
+BTMRI,BTMRI,original,1437.png,1437.png,MRI slice shows a pituitary mass located in the center region,0.881601857225769,0.9426380438289869,3192,3700,0,512,512,20264921,30
+BTMRI,BTMRI,original,1442.png,1442.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.9369248035914702,0.9904616715558393,2231,2224,0,512,512,20264921,30
+BTMRI,BTMRI,original,1457.png,1457.png,structural distortion from a pituitary tumor seen in the center region,0.8335664335664336,0.9132504427705788,1684,1891,0,512,512,20264921,30
+BTMRI,BTMRI,original,1458.png,1458.png,structural distortion from a pituitary tumor seen in the center region,0.8334628334628335,0.9067985282353394,1801,2060,0,512,512,20264921,30
+BTMRI,BTMRI,original,1459.png,1459.png,image highlights a pituitary tumor centered in the center region,0.8030442804428044,0.8849301335806714,2066,2270,0,512,512,20264921,30
+BTMRI,BTMRI,original,1461.png,1461.png,MRI displaying a pituitary tumor in the center region,0.42159437033925007,0.46688092297105294,2414,7107,0,512,512,20264921,30
+BTMRI,BTMRI,original,1464.png,1464.png,MRI suggests early-stage pituitary tumor in the center region,0.9239145229345311,0.9775549142434067,3584,3763,0,512,512,20264921,30
+BTMRI,BTMRI,original,1465.png,1465.png,a pituitary tumor is visible in the center region part of the brain,0.9168955051307992,0.9630875959861257,3638,3281,0,512,512,20264921,30
+BTMRI,BTMRI,original,1466.png,1466.png,MRI suggests early-stage pituitary tumor in the center region,0.8731947868967946,0.9373517601911943,2975,2703,0,512,512,20264921,30
+BTMRI,BTMRI,original,1472.png,1472.png,MRI findings suggest a pituitary tumor in the center region,0.7403531720078482,0.8717330714742859,728,801,0,512,512,20264921,30
+BTMRI,BTMRI,original,1477.png,1477.png,abnormal tissue indicating a pituitary is present in the center region,0.827,0.9236300568161435,832,1168,0,512,512,20264921,30
+BTMRI,BTMRI,original,1480.png,1480.png,MRI image displays a pituitary brain tumor in the center region,0.8958821560093739,0.972795373761142,1408,1579,0,512,512,20264921,30
+BTMRI,BTMRI,original,1481.png,1481.png,abnormal tissue indicating a pituitary is present in the center region,0.8606635071090047,0.958742255806805,1522,1643,0,512,512,20264921,30
+BTMRI,BTMRI,original,1482.png,1482.png,a pituitary brain tumor visible on MRI in the center region,0.8137339055793992,0.905039131600571,1800,1695,0,512,512,20264921,30
+BTMRI,BTMRI,original,1483.png,1483.png,a pituitary tumor is visible in the center region part of the brain,0.47750281214848145,0.5556579961650272,2059,1497,0,512,512,20264921,30
+BTMRI,BTMRI,original,1484.png,1484.png,structural distortion from a pituitary tumor seen in the center region,0.8967418546365915,0.9576050235341814,1947,2043,0,512,512,20264921,30
+BTMRI,BTMRI,original,1485.png,1485.png,structural distortion from a pituitary tumor seen in the center region,0.9486780715396579,0.9954016201416261,1936,1922,0,512,512,20264921,30
+BTMRI,BTMRI,original,1488.png,1488.png,a clear pituitary tumor appears in the center region on MRI,0.6005961251862891,0.7178717426845475,773,569,0,512,512,20264921,30
+BTMRI,BTMRI,original,1490.png,1490.png,MRI section shows a pituitary mass in the center region,0.8503118503118503,0.9375826255585324,1532,1354,0,512,512,20264921,30
+BTMRI,BTMRI,original,1491.png,1491.png,an MRI scan showing a pituitary brain tumor in the center region,0.7992351816443595,0.9238937778248953,790,779,0,512,512,20264921,30
+BTMRI,BTMRI,original,1492.png,1492.png,pituitary brain tumor seen in the center region on this MRI scan,0.7443805541035023,0.8543497833300383,719,1194,0,512,512,20264921,30
+BTMRI,BTMRI,original,1493.png,1493.png,MRI scan reveals presence of a pituitary tumor in the center region,0.6833915528739283,0.7661610188814864,2033,1116,0,512,512,20264921,30
+BTMRI,BTMRI,original,1495.png,1495.png,abnormal tissue indicating a pituitary is present in the center region,0.8714611129189717,0.9421245139032318,3364,2782,0,512,512,20264921,30
+BTMRI,BTMRI,original,1496.png,1496.png,MRI slice shows a pituitary mass located in the center region,0.8577791918549157,0.9295167705247486,3480,2806,0,512,512,20265921,30
+BTMRI,BTMRI,original,1497.png,1497.png,tumor identified as pituitary in the center region on MRI scan,0.7669305189094108,0.8409404144101063,3332,2353,0,512,512,20265921,30
+BTMRI,BTMRI,original,1498.png,1498.png,a brain MRI image with a pituitary tumor located in the center region,0.5584045584045584,0.6430025627909387,1916,892,0,512,512,20265921,30
+BTMRI,BTMRI,original,150.png,150.png,contrast-enhanced MRI reveals a meningioma tumor in the center right region,0.9302200390283292,0.9731732262447619,7829,7032,0,512,512,20265921,30
+BTMRI,BTMRI,original,1509.png,1509.png,MRI slice shows a pituitary mass located in the center region,0.9210613598673301,0.9772136763854145,2990,3040,0,512,512,20265921,30
+BTMRI,BTMRI,original,1519.png,1519.png,MRI shows a pituitary tumor growing in the center region,0.8742323097463285,0.9501204487320394,1806,1939,0,512,512,20265921,30
+BTMRI,BTMRI,original,152.png,152.png,MRI scan reveals presence of a meningioma tumor in the bottom left region,0.93874194874606,0.9799720074765969,3616,3681,0,512,512,20265921,30
+BTMRI,BTMRI,original,1529.png,1529.png,pituitary brain tumor seen in the center region on this MRI scan,0.8870292887029289,0.960001409836261,2032,2031,0,512,512,20265921,30
+BTMRI,BTMRI,original,1533.png,1533.png,MRI section shows a pituitary mass in the center region,0.8338241480858225,0.9441106008677795,1123,1254,0,512,512,20265921,30
+BTMRI,BTMRI,original,1534.png,1534.png,MRI suggests early-stage pituitary tumor in the center region,0.8971684053651267,0.9733307393719215,1262,1422,0,512,512,20265921,30
+BTMRI,BTMRI,original,1535.png,1535.png,high signal intensity indicates a pituitary tumor in the center region,0.8430193720774883,0.934663823297931,1604,1390,0,512,512,20265921,30
+BTMRI,BTMRI,original,1536.png,1536.png,a pituitary brain tumor visible on MRI in the center region,0.8730350665054414,0.9679124835898038,1307,1174,0,512,512,20265921,30
+BTMRI,BTMRI,original,1545.png,1545.png,high signal intensity indicates a pituitary tumor in the center region,0.8264248704663213,0.8953231886210035,1991,2641,0,512,512,20265921,30
+BTMRI,BTMRI,original,1546.png,1546.png,a pituitary brain tumor visible on MRI in the center region,0.871185278317522,0.921721932436763,3814,4935,0,512,512,20265921,30
+BTMRI,BTMRI,original,1547.png,1547.png,structural distortion from a pituitary tumor seen in the center region,0.9491216062057951,0.9906994679122998,4348,4418,0,512,512,20265921,30
+BTMRI,BTMRI,original,1548.png,1548.png,pituitary brain tumor seen in the center region on this MRI scan,0.9503346248679112,0.9869073589647536,4195,4322,0,512,512,20265921,30
+BTMRI,BTMRI,original,1551.png,1551.png,a pituitary brain tumor visible on MRI in the center region,0.8775209050664043,0.9360809036385422,2701,3398,0,512,512,20265921,30
+BTMRI,BTMRI,original,1552.png,1552.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.727508931471257,0.8161601822129635,1345,1734,0,512,512,20265921,30
+BTMRI,BTMRI,original,1555.png,1555.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.8952225841476655,0.9649583849363557,1731,1953,0,512,512,20265921,30
+BTMRI,BTMRI,original,1559.png,1559.png,an MRI scan showing a pituitary brain tumor in the center region,0.8540540540540541,0.9288578841930193,1326,1634,0,512,512,20265921,30
+BTMRI,BTMRI,original,156.png,156.png,scan confirms the presence of a meningioma brain tumor in the center region,0.954554443697346,0.9836658775727812,12665,12618,0,512,512,20265921,30
+BTMRI,BTMRI,original,1560.png,1560.png,MRI image displays a pituitary brain tumor in the center region,0.8502024291497976,0.9313641329457854,1733,1972,0,512,512,20265921,30
+BTMRI,BTMRI,original,1563.png,1563.png,an MRI scan showing a pituitary brain tumor in the center region,0.49078564500484967,0.6367363875606241,777,254,0,512,512,20265921,30
+BTMRI,BTMRI,original,1564.png,1564.png,an MRI scan showing a pituitary brain tumor in the center region,0.7615606936416185,0.8724878747266002,850,534,0,512,512,20265921,30
+BTMRI,BTMRI,original,1574.png,1574.png,MRI suggests early-stage pituitary tumor in the center region,0.6924202516827627,0.7734720904764819,2069,1348,0,512,512,20265921,30
+BTMRI,BTMRI,original,1575.png,1575.png,abnormal tissue indicating a pituitary is present in the center region,0.8734828981243105,0.9397154939768931,3029,2409,0,512,512,20265921,30
+BTMRI,BTMRI,original,1577.png,1577.png,image highlights a pituitary tumor centered in the center region,0.9242450388265746,0.9737995853642908,2707,3088,0,512,512,20265921,30
+BTMRI,BTMRI,original,1579.png,1579.png,MRI suggests early-stage pituitary tumor in the center region,0.901546290859268,0.9736942495435835,2458,2651,0,512,512,20265921,30
+BTMRI,BTMRI,original,1583.png,1583.png,the MRI scan reveals a pituitary tumor in the center region,0.8009739572305737,0.854236012180158,5245,4201,0,512,512,20265921,30
+BTMRI,BTMRI,original,1585.png,1585.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8336075463419985,0.8876205358091592,5116,4001,0,512,512,20265921,30
+BTMRI,BTMRI,original,1587.png,1587.png,a pituitary tumor can be seen on the MRI in the center region,0.7864187832765994,0.8347711297873168,6712,4745,0,512,512,20265921,30
+BTMRI,BTMRI,original,1588.png,1588.png,a clear pituitary tumor appears in the center region on MRI,0.731917513080948,0.7808457648318848,8240,4756,0,512,512,20265921,30
+BTMRI,BTMRI,original,1590.png,1590.png,MRI-based detection of a pituitary in the center region,0.775851763299462,0.8704653451151845,1427,1919,0,512,512,20266921,30
+BTMRI,BTMRI,original,1591.png,1591.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8735123166343759,0.9451101514804572,1687,1926,0,512,512,20266921,30
+BTMRI,BTMRI,original,1596.png,1596.png,MRI image displays a pituitary brain tumor in the center region,0.8209139563606422,0.8981943947538139,1006,1423,0,512,512,20266921,30
+BTMRI,BTMRI,original,16.png,16.png,MRI section shows a meningioma mass in the center region,0.7797878976918278,0.890718335162111,684,919,0,512,512,20266921,30
+BTMRI,BTMRI,original,1600.png,1600.png,abnormal tissue indicating a pituitary is present in the center region,0.909821941412981,0.9828051972478962,1615,1867,0,512,512,20266921,30
+BTMRI,BTMRI,original,1601.png,1601.png,a pituitary tumor can be seen on the MRI in the center region,0.9259849692552949,0.9836717699315729,2078,2313,0,512,512,20266921,30
+BTMRI,BTMRI,original,1619.png,1619.png,an abnormality consistent with a pituitary tumor seen in the center region,0.87202192705039,0.9445583012565191,2407,2336,0,512,512,20266921,30
+BTMRI,BTMRI,original,1628.png,1628.png,tumor identified as pituitary in the center region on MRI scan,0.6755447941888619,0.8190647153728663,996,656,0,512,512,20266921,30
+BTMRI,BTMRI,original,1629.png,1629.png,the MRI scan reveals a pituitary tumor in the center region,0.8918255616386634,0.9558638450964241,2460,2837,0,512,512,20266921,30
+BTMRI,BTMRI,original,1630.png,1630.png,an abnormality consistent with a pituitary tumor seen in the center region,0.924531003866533,0.9747471406272609,3457,3526,0,512,512,20266921,30
+BTMRI,BTMRI,original,1644.png,1644.png,pituitary brain tumor seen in the center region on this MRI scan,0.8837209302325582,0.9581988454598953,1906,1921,0,512,512,20266921,30
+BTMRI,BTMRI,original,1645.png,1645.png,MRI-based detection of a pituitary in the center region,0.8361204013377926,0.9309740812133773,1802,1487,0,512,512,20266921,30
+BTMRI,BTMRI,original,1646.png,1646.png,an MRI scan showing a pituitary brain tumor in the center region,0.8370200864480041,0.9170211187522717,2212,1721,0,512,512,20266921,30
+BTMRI,BTMRI,original,1647.png,1647.png,a visible pituitary brain tumor in the center region of the MRI,0.8759355863007484,0.9445543437040452,2380,2029,0,512,512,20266921,30
+BTMRI,BTMRI,original,1648.png,1648.png,MRI-based detection of a pituitary in the center region,0.8979868807961999,0.9676250064309888,2300,2121,0,512,512,20266921,30
+BTMRI,BTMRI,original,1656.png,1656.png,a pituitary brain tumor visible on MRI in the center region,0.6748466257668712,0.7957517120661789,737,730,0,512,512,20266921,30
+BTMRI,BTMRI,original,1657.png,1657.png,abnormal tissue indicating a pituitary is present in the center region,0.7068607068607069,0.8209397775924631,610,833,0,512,512,20266921,30
+BTMRI,BTMRI,original,1665.png,1665.png,pituitary brain tumor seen in the center region on this MRI scan,0.8605230386052304,0.9512000137760201,769,837,0,512,512,20266921,30
+BTMRI,BTMRI,original,1666.png,1666.png,a clear pituitary tumor appears in the center region on MRI,0.8790909090909091,0.9607934353678353,1007,1193,0,512,512,20266921,30
+BTMRI,BTMRI,original,167.png,167.png,high signal intensity indicates a meningioma tumor in the center region,0.9474290099769762,0.9888853688625531,5178,5246,0,512,512,20266921,30
+BTMRI,BTMRI,original,1678.png,1678.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.9035087719298246,0.9764142778396511,1996,1880,0,512,512,20266921,30
+BTMRI,BTMRI,original,1684.png,1684.png,image highlights a pituitary tumor centered in the center region,0.6712328767123288,0.7591975158323325,1254,2104,0,512,512,20266921,30
+BTMRI,BTMRI,original,1685.png,1685.png,MRI suggests early-stage pituitary tumor in the center region,0.6863546473302571,0.7362079598525239,2852,4733,0,512,512,20266921,30
+BTMRI,BTMRI,original,1686.png,1686.png,MRI slice shows a pituitary mass located in the center region,0.7962120280408314,0.8516734710732516,3894,4237,0,512,512,20266921,30
+BTMRI,BTMRI,original,1689.png,1689.png,high signal intensity indicates a pituitary tumor in the center region,0.7420829252366961,0.8060104230583284,2678,3448,0,512,512,20266921,30
+BTMRI,BTMRI,original,169.png,169.png,the tumor in the center right region is identified as a meningioma,0.9439599483204134,0.980360321043604,6109,6275,0,512,512,20266921,30
+BTMRI,BTMRI,original,1696.png,1696.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.8593636142822444,0.9307931171782927,2267,1850,0,512,512,20266921,30
+BTMRI,BTMRI,original,1706.png,1706.png,a pituitary tumor can be seen on the MRI in the center region,0.9021929824561403,0.9688131190054722,2188,2372,0,512,512,20266921,30
+BTMRI,BTMRI,original,1715.png,1715.png,pituitary brain tumor seen in the center region on this MRI scan,0.8901023890784983,0.950521929310026,1599,1331,0,512,512,20266921,30
+BTMRI,BTMRI,original,1716.png,1716.png,a brain MRI image with a pituitary tumor located in the center region,0.8150031786395423,0.8785690219728994,1833,1313,0,512,512,20266921,30
+BTMRI,BTMRI,original,1718.png,1718.png,abnormal tissue indicating a pituitary is present in the center region,0.823810558331523,0.8971430527698245,2599,2004,0,512,512,20266921,30
+BTMRI,BTMRI,original,1727.png,1727.png,MRI shows a pituitary tumor growing in the center region,0.942428640541848,0.9778957312454482,10496,10174,0,512,512,20266921,30
+BTMRI,BTMRI,original,1728.png,1728.png,a brain MRI image with a pituitary tumor located in the center region,0.8497879186777827,0.8816129394330517,11550,8961,0,512,512,20267921,30
+BTMRI,BTMRI,original,1729.png,1729.png,MRI-based detection of a pituitary in the center region,0.8769150992316033,0.9137924562894534,11684,9529,0,512,512,20267921,30
+BTMRI,BTMRI,original,1730.png,1730.png,MRI displaying a pituitary tumor in the center region,0.9588506067791882,0.99026056970249,10912,10595,0,512,512,20267921,30
+BTMRI,BTMRI,original,1734.png,1734.png,MRI shows a pituitary tumor growing in the center region,0.8053638849108189,0.8508703249276741,3209,4472,0,512,512,20267921,30
+BTMRI,BTMRI,original,1735.png,1735.png,the MRI scan reveals a pituitary tumor in the center region,0.9118062088428974,0.956281085814285,3952,4552,0,512,512,20267921,30
+BTMRI,BTMRI,original,1736.png,1736.png,a brain MRI image with a pituitary tumor located in the center region,0.8892167711791467,0.9456683618071089,3791,4342,0,512,512,20267921,30
+BTMRI,BTMRI,original,174.png,174.png,a visible meningioma brain tumor in the top right region of the MRI,0.925813539813749,0.9638758864923122,5037,4520,0,512,512,20267921,30
+BTMRI,BTMRI,original,1740.png,1740.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.7774001699235344,0.8432753112382626,1831,2877,0,512,512,20267921,30
+BTMRI,BTMRI,original,1744.png,1744.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.7514563106796116,0.8373764582090188,1165,1925,0,512,512,20267921,30
+BTMRI,BTMRI,original,1746.png,1746.png,MRI section shows a pituitary mass in the center region,0.8460361187633915,0.9226248434448545,1393,1874,0,512,512,20267921,30
+BTMRI,BTMRI,original,1752.png,1752.png,MRI-based detection of a pituitary in the center region,0.8780727630285152,0.9782286124556533,1050,984,0,512,512,20267921,30
+BTMRI,BTMRI,original,1769.png,1769.png,MRI slice shows a pituitary mass located in the center region,0.9364557655436867,0.9768961439383342,3805,3497,0,512,512,20267921,30
+BTMRI,BTMRI,original,1771.png,1771.png,a pituitary brain tumor visible on MRI in the center region,0.9041167274622199,0.9739810956563576,1870,1968,0,512,512,20267921,30
+BTMRI,BTMRI,original,1773.png,1773.png,the tumor in the center region is identified as a pituitary,0.7044673539518901,0.7705613195682978,4138,2264,0,512,512,20267921,30
+BTMRI,BTMRI,original,1774.png,1774.png,MRI findings suggest a pituitary tumor in the center region,0.9155442300691664,0.969514963113797,2900,2594,0,512,512,20267921,30
+BTMRI,BTMRI,original,1776.png,1776.png,MRI displaying a pituitary tumor in the center region,0.8835174953959485,0.9324928322030667,4789,3899,0,512,512,20267921,30
+BTMRI,BTMRI,original,1789.png,1789.png,a pituitary tumor can be seen on the MRI in the center region,0.8539325842696629,0.9795004243553084,482,408,0,512,512,20267921,30
+BTMRI,BTMRI,original,1796.png,1796.png,the MRI scan reveals a pituitary tumor in the center region,0.9435897435897436,0.9893616870044817,2006,2089,0,512,512,20267921,30
+BTMRI,BTMRI,original,1798.png,1798.png,an abnormality consistent with a pituitary tumor seen in the center region,0.9115682607534064,0.9806398462394706,1783,1960,0,512,512,20267921,30
+BTMRI,BTMRI,original,1807.png,1807.png,a clear pituitary tumor appears in the center region on MRI,0.8846041484078294,0.9521693089771015,1836,1587,0,512,512,20267921,30
+BTMRI,BTMRI,original,1816.png,1816.png,a visible pituitary brain tumor in the center region of the MRI,0.8986882500697739,0.9704545929994811,1825,1758,0,512,512,20267921,30
+BTMRI,BTMRI,original,1824.png,1824.png,scan confirms the presence of a pituitary brain tumor in the center region,0.8962285204195493,0.9562483412206105,4495,4467,0,512,512,20267921,30
+BTMRI,BTMRI,original,1825.png,1825.png,diagnostic MRI confirms a pituitary brain tumor in the center region,0.9323516673884799,0.9772706419865853,5851,5694,0,512,512,20267921,30
+BTMRI,BTMRI,original,1826.png,1826.png,high signal intensity indicates a pituitary tumor in the center region,0.9233452515915235,0.9755968858147221,5971,5496,0,512,512,20267921,30
+BTMRI,BTMRI,original,1827.png,1827.png,MRI indicates abnormal mass consistent with a pituitary in the center region,0.895484738922055,0.9466793468692722,6397,5496,0,512,512,20267921,30
+BTMRI,BTMRI,original,1829.png,1829.png,a pituitary tumor is visible in the center region part of the brain,0.6539989635515633,0.7267378411372849,3866,1923,0,512,512,20267921,30
+BTMRI,BTMRI,original,183.png,183.png,MRI displaying a meningioma tumor in the bottom center region,0.9296059279218593,0.9861732245002431,2997,2941,0,512,512,20267921,30
+BTMRI,BTMRI,original,1834.png,1834.png,MRI shows a pituitary tumor growing in the center region,0.9009971509971509,0.9614800341920058,2772,2844,0,512,512,20267921,30
+BTMRI,BTMRI,original,1835.png,1835.png,a brain MRI image with a pituitary tumor located in the center region,0.8383398303141482,0.919983811257117,2216,2145,0,512,512,20267921,30
+BTMRI,BTMRI,original,1843.png,1843.png,an MRI scan showing a glioma brain tumor in the center left region,0.7266641874302715,0.8229200625612638,1677,1012,0,512,512,20267921,30
+BTMRI,BTMRI,original,1847.png,1847.png,the tumor in the center left region is identified as a glioma,0.8177203507152746,0.8752387008080591,3714,2787,0,512,512,20267921,30
+BTMRI,BTMRI,original,1852.png,1852.png,image highlights a glioma tumor centered in the bottom left region,0.4863404383068148,0.561482922308269,810,2521,0,512,512,20267921,30
+BTMRI,BTMRI,original,1853.png,1853.png,an abnormality consistent with a glioma tumor seen in the center left region,0.0,0.0,4631,6,0,512,512,20268921,30
+BTMRI,BTMRI,original,1858.png,1858.png,MRI section shows a glioma mass in the center right region,0.8534965175731712,0.8884799982123107,13874,10965,0,512,512,20268921,30
+BTMRI,BTMRI,original,1863.png,1863.png,abnormal tissue indicating a glioma is present in the center region,0.6397373679703111,0.7274583501075084,4765,2241,0,512,512,20268921,30
+BTMRI,BTMRI,original,1869.png,1869.png,tumor identified as glioma in the center region on MRI scan,0.5614258434118395,0.657742016009558,1987,1155,0,512,512,20268921,30
+BTMRI,BTMRI,original,1879.png,1879.png,MRI-based detection of a glioma in the center region,0.6658905704307334,0.7249035116951954,2843,2311,0,512,512,20268921,30
+BTMRI,BTMRI,original,1880.png,1880.png,glioma brain tumor seen in the center region on this MRI scan,0.683291770573566,0.7692027983873656,1073,1734,0,512,512,20268921,30
+BTMRI,BTMRI,original,1882.png,1882.png,high signal intensity indicates a glioma tumor in the top center region,0.7327151455994794,0.7905848033170495,2366,3781,0,512,512,20268921,30
+BTMRI,BTMRI,original,1886.png,1886.png,image highlights a glioma tumor centered in the center region,0.45959747671973566,0.5393672763438975,765,2564,0,512,512,20268921,30
+BTMRI,BTMRI,original,1890.png,1890.png,structural distortion from a glioma tumor seen in the top center region,0.8327383723938124,0.8765040914369444,9115,10214,0,512,512,20268921,30
+BTMRI,BTMRI,original,1894.png,1894.png,an abnormality consistent with a glioma tumor seen in the center region,0.7380376093837274,0.815989187319393,2931,2440,0,512,512,20268921,30
+BTMRI,BTMRI,original,1900.png,1900.png,a glioma tumor is visible in the center left region part of the brain,0.17935349322210636,0.21931838714872168,4144,3528,0,512,512,20268921,30
+BTMRI,BTMRI,original,1901.png,1901.png,the MRI scan reveals a glioma tumor in the center left region,0.8879481174563142,0.9359385375669721,5676,5426,0,512,512,20268921,30
+BTMRI,BTMRI,original,1902.png,1902.png,MRI-based detection of a glioma in the center left region,0.8578365599642196,0.9048641346063871,8790,6861,0,512,512,20268921,30
+BTMRI,BTMRI,original,1910.png,1910.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.9237668161434978,0.9844247296223653,1901,1890,0,512,512,20268921,30
+BTMRI,BTMRI,original,1911.png,1911.png,MRI shows a glioma tumor growing in the center region,0.5223488168273445,0.5837858516494459,942,2481,0,512,512,20268921,30
+BTMRI,BTMRI,original,1917.png,1917.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.797792573930778,0.8374047083675028,6827,9844,0,512,512,20268921,30
+BTMRI,BTMRI,original,1933.png,1933.png,MRI slice shows a glioma mass located in the center right region,0.648739850258357,0.6965960366139656,5731,3752,0,512,512,20268921,30
+BTMRI,BTMRI,original,1941.png,1941.png,abnormal tissue indicating a glioma is present in the center right region,0.9059219448490632,0.9368348586383143,9349,10560,0,512,512,20268921,30
+BTMRI,BTMRI,original,1949.png,1949.png,MRI image displays a glioma brain tumor in the center right region,0.3287995269071555,0.3753935262686496,5589,1175,0,512,512,20268921,30
+BTMRI,BTMRI,original,1950.png,1950.png,MRI indicates abnormal mass consistent with a glioma in the center region,0.7506006727534839,0.8554314091560893,1084,997,0,512,512,20268921,30
+BTMRI,BTMRI,original,1951.png,1951.png,scan confirms the presence of a glioma brain tumor in the center region,0.8756544502617801,0.934420398140463,2723,3389,0,512,512,20268921,30
+BTMRI,BTMRI,original,1955.png,1955.png,MRI displaying a glioma tumor in the center left region,0.0024132730015082957,0.009365408798613717,3061,254,0,512,512,20268921,30
+BTMRI,BTMRI,original,1957.png,1957.png,MRI slice shows a glioma mass located in the center region,0.8853824791719263,0.9369140220267113,4038,3884,0,512,512,20268921,30
+BTMRI,BTMRI,original,1978.png,1978.png,MRI indicates abnormal mass consistent with a glioma in the bottom center region,0.6730367273813078,0.7067170685052891,6302,10443,0,512,512,20268921,30
+BTMRI,BTMRI,original,198.png,198.png,image highlights a meningioma tumor centered in the center right region,0.8793103448275862,0.9469164952887837,2398,2590,0,512,512,20268921,30
+BTMRI,BTMRI,original,1981.png,1981.png,an abnormality consistent with a glioma tumor seen in the bottom center region,0.8394764555438544,0.902079139031614,3149,3498,0,512,512,20268921,30
+BTMRI,BTMRI,original,1984.png,1984.png,a brain MRI image with a glioma tumor located in the center region,0.7780979827089337,0.8647304102173917,1001,1428,0,512,512,20268921,30
+BTMRI,BTMRI,original,1986.png,1986.png,diagnostic MRI confirms a glioma brain tumor in the top center region,0.042751526840244296,0.06838419377779408,3061,3161,0,512,512,20268921,30
+BTMRI,BTMRI,original,1988.png,1988.png,a glioma tumor can be seen on the MRI in the top center region,0.0,0.0,1729,443,0,512,512,20268921,30
+BTMRI,BTMRI,original,2002.png,2002.png,glioma brain tumor seen in the top right region on this MRI scan,0.8897275266057816,0.9290554341931475,5931,7318,0,512,512,20268921,30
+BTMRI,BTMRI,original,2003.png,2003.png,a glioma brain tumor visible on MRI in the top center region,0.7606888869848342,0.8421110784793382,5244,6427,0,512,512,20268921,30
+BTMRI,BTMRI,original,2006.png,2006.png,a glioma tumor is visible in the top center region part of the brain,0.8864361049791514,0.9304893752634995,5863,6368,0,512,512,20268921,30
+BTMRI,BTMRI,original,2007.png,2007.png,MRI image displays a glioma brain tumor in the top center region,0.818840115347645,0.8599750055072926,7956,7649,0,512,512,20269921,30
+BTMRI,BTMRI,original,2008.png,2008.png,a brain MRI image with a glioma tumor located in the top center region,0.8533246059019255,0.8896481334293289,9033,9300,0,512,512,20269921,30
+BTMRI,BTMRI,original,2009.png,2009.png,a brain MRI image with a glioma tumor located in the top center region,0.924373795761079,0.9618044637155349,8715,7893,0,512,512,20269921,30
+BTMRI,BTMRI,original,2014.png,2014.png,abnormal tissue indicating a glioma is present in the top center region,0.8206477479170582,0.8640360700579616,7847,8116,0,512,512,20269921,30
+BTMRI,BTMRI,original,2026.png,2026.png,image highlights a glioma tumor centered in the center right region,0.41106382978723405,0.49288227221588365,1771,579,0,512,512,20269921,30
+BTMRI,BTMRI,original,2029.png,2029.png,a visible glioma brain tumor in the center region of the MRI,0.7881744271988175,0.84493590584744,3253,3512,0,512,512,20269921,30
+BTMRI,BTMRI,original,2031.png,2031.png,abnormal tissue indicating a glioma is present in the center region,0.9310736065806269,0.9712650782574941,7269,6833,0,512,512,20269921,30
+BTMRI,BTMRI,original,2039.png,2039.png,scan confirms the presence of a glioma brain tumor in the top center region,0.8696811237567927,0.9207944307340387,4421,5332,0,512,512,20269921,30
+BTMRI,BTMRI,original,2055.png,2055.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.700484725510089,0.7500990141558376,3439,5432,0,512,512,20269921,30
+BTMRI,BTMRI,original,2062.png,2062.png,MRI image displays a glioma brain tumor in the center region,0.9061366146079823,0.9590183964415353,3278,3061,0,512,512,20269921,30
+BTMRI,BTMRI,original,2064.png,2064.png,MRI-based detection of a glioma in the center region,0.90402655505845,0.9556108538780359,3652,3277,0,512,512,20269921,30
+BTMRI,BTMRI,original,2065.png,2065.png,MRI findings suggest a glioma tumor in the center region,0.781829814459373,0.8547764304786915,2027,2662,0,512,512,20269921,30
+BTMRI,BTMRI,original,2066.png,2066.png,image highlights a glioma tumor centered in the center region,0.8481215027977618,0.9106285233322562,2529,2475,0,512,512,20269921,30
+BTMRI,BTMRI,original,2075.png,2075.png,an MRI scan showing a glioma brain tumor in the top center region,0.7029261034881799,0.7376247928191485,17472,12773,0,512,512,20269921,30
+BTMRI,BTMRI,original,2076.png,2076.png,a glioma tumor can be seen on the MRI in the top center region,0.569005677682341,0.6053634933578625,14542,12934,0,512,512,20269921,30
+BTMRI,BTMRI,original,2082.png,2082.png,MRI-based detection of a glioma in the bottom center region,0.5192847642973253,0.5753620608251697,1757,5010,0,512,512,20269921,30
+BTMRI,BTMRI,original,2108.png,2108.png,glioma brain tumor seen in the center left region on this MRI scan,0.8762357838400356,0.9195855176124621,6562,6891,0,512,512,20269921,30
+BTMRI,BTMRI,original,211.png,211.png,the tumor in the center region is identified as a meningioma,0.8518390407010261,0.9129831361660906,4638,4035,0,512,512,20269921,30
+BTMRI,BTMRI,original,2110.png,2110.png,glioma brain tumor seen in the center region on this MRI scan,0.6907785753727222,0.7713247797100614,1444,2178,0,512,512,20269921,30
+BTMRI,BTMRI,original,2118.png,2118.png,image highlights a glioma tumor centered in the center left region,0.7790883009244501,0.863731031925144,1289,1848,0,512,512,20269921,30
+BTMRI,BTMRI,original,2127.png,2127.png,image highlights a glioma tumor centered in the bottom center region,0.6783458266655437,0.7356481680027371,7725,4148,0,512,512,20269921,30
+BTMRI,BTMRI,original,2136.png,2136.png,MRI shows a glioma tumor growing in the center region,0.5630324909747293,0.6125024656242631,3960,9890,0,512,512,20269921,30
+BTMRI,BTMRI,original,2137.png,2137.png,contrast-enhanced MRI reveals a glioma tumor in the top center region,0.5633838383838384,0.6087128618705311,4582,11258,0,512,512,20269921,30
+BTMRI,BTMRI,original,2148.png,2148.png,tumor identified as glioma in the center region on MRI scan,0.9111801242236025,0.9740283673989815,1644,1576,0,512,512,20269921,30
+BTMRI,BTMRI,original,217.png,217.png,tumor identified as meningioma in the center right region on MRI scan,0.7254305977710233,0.7865821141859064,3115,4781,0,512,512,20269921,30
+BTMRI,BTMRI,original,2170.png,2170.png,an abnormality consistent with a glioma tumor seen in the center right region,0.2669379937754369,0.3140671626540743,1870,6484,0,512,512,20269921,30
+BTMRI,BTMRI,original,2176.png,2176.png,structural distortion from a glioma tumor seen in the bottom center region,0.036036036036036036,0.06002929750088995,5014,92,0,512,512,20269921,30
+BTMRI,BTMRI,original,2178.png,2178.png,image highlights a glioma tumor centered in the bottom center region,0.0,0.0,10161,1652,0,512,512,20269921,30
+BTMRI,BTMRI,original,2182.png,2182.png,a brain MRI image with a glioma tumor located in the center region,0.7348607684173423,0.7737717680704784,5706,8479,0,512,512,20269921,30
+BTMRI,BTMRI,original,2188.png,2188.png,scan confirms the presence of a glioma brain tumor in the center right region,0.9174741602067183,0.9596895966240668,6002,6382,0,512,512,20269921,30
+BTMRI,BTMRI,original,2208.png,2208.png,a glioma brain tumor visible on MRI in the center region,0.8471709510705416,0.8905687218748348,8015,6884,0,512,512,20269921,30
+BTMRI,BTMRI,original,2211.png,2211.png,MRI displaying a glioma tumor in the center region,0.6901796250163892,0.7396226609909037,7088,8166,0,512,512,20269921,30
+BTMRI,BTMRI,original,2213.png,2213.png,MRI indicates abnormal mass consistent with a glioma in the center region,0.6207734974546008,0.6840484575719076,6285,6876,0,512,512,20270921,30
+BTMRI,BTMRI,original,2214.png,2214.png,MRI indicates abnormal mass consistent with a glioma in the center region,0.8442528735632184,0.9073309606946567,3461,3499,0,512,512,20270921,30
+BTMRI,BTMRI,original,2221.png,2221.png,high signal intensity indicates a glioma tumor in the center left region,0.7680977980705501,0.8205271237861687,6582,6997,0,512,512,20270921,30
+BTMRI,BTMRI,original,2226.png,2226.png,an abnormality consistent with a glioma tumor seen in the center right region,0.8970601456441607,0.9374023067067326,5834,5289,0,512,512,20270921,30
+BTMRI,BTMRI,original,2227.png,2227.png,MRI scan reveals presence of a glioma tumor in the center right region,0.8626575923239986,0.9126123466462309,4593,4370,0,512,512,20270921,30
+BTMRI,BTMRI,original,223.png,223.png,MRI indicates abnormal mass consistent with a meningioma in the top center region,0.9572029783101327,0.9911248465111875,7402,8043,0,512,512,20270921,30
+BTMRI,BTMRI,original,2237.png,2237.png,glioma brain tumor seen in the bottom right region on this MRI scan,0.8643966547192353,0.9363202759311741,1584,1764,0,512,512,20270921,30
+BTMRI,BTMRI,original,2241.png,2241.png,a glioma brain tumor visible on MRI in the center left region,0.923805527246568,0.9601958000377689,7945,8736,0,512,512,20270921,30
+BTMRI,BTMRI,original,2244.png,2244.png,MRI image displays a glioma brain tumor in the center region,0.3951996689426857,0.4518751985949609,1235,3598,0,512,512,20270921,30
+BTMRI,BTMRI,original,2245.png,2245.png,diagnostic MRI confirms a glioma brain tumor in the center region,0.6101069715971966,0.6942364083955898,1684,1027,0,512,512,20270921,30
+BTMRI,BTMRI,original,2246.png,2246.png,MRI shows a glioma tumor growing in the center region,0.7604227833235467,0.8340469872117074,1781,1625,0,512,512,20270921,30
+BTMRI,BTMRI,original,2248.png,2248.png,a brain MRI image with a glioma tumor located in the top center region,0.8793428494478858,0.9311337464392511,3501,3925,0,512,512,20270921,30
+BTMRI,BTMRI,original,2259.png,2259.png,high signal intensity indicates a glioma tumor in the top center region,0.7544753691362864,0.8167272241212324,4149,3504,0,512,512,20270921,30
+BTMRI,BTMRI,original,2272.png,2272.png,abnormal tissue indicating a glioma is present in the top center region,0.5183456123714348,0.5546299940705596,3898,9811,0,512,512,20270921,30
+BTMRI,BTMRI,original,2277.png,2277.png,MRI suggests early-stage glioma tumor in the top center region,0.5225225225225225,0.6093038138121404,2706,957,0,512,512,20270921,30
+BTMRI,BTMRI,original,2278.png,2278.png,contrast-enhanced MRI reveals a glioma tumor in the top center region,0.6198292843072882,0.7664776015800145,1051,472,0,512,512,20270921,30
+BTMRI,BTMRI,original,228.png,228.png,structural distortion from a meningioma tumor seen in the center region,0.8401069518716577,0.9087821472245823,2148,1592,0,512,512,20270921,30
+BTMRI,BTMRI,original,2293.png,2293.png,a glioma tumor is visible in the center region part of the brain,0.36555303276029844,0.448712833715033,4649,1517,0,512,512,20270921,30
+BTMRI,BTMRI,original,2326.png,2326.png,an abnormality consistent with a glioma tumor seen in the top right region,0.8892914653784219,0.9572765570259638,2634,2334,0,512,512,20270921,30
+BTMRI,BTMRI,original,233.png,233.png,MRI findings suggest a meningioma tumor in the center region,0.9669626429885609,0.9959864587813866,6224,6277,0,512,512,20270921,30
+BTMRI,BTMRI,original,234.png,234.png,tumor identified as meningioma in the center region on MRI scan,0.956166359483933,0.991316967090916,6202,6277,0,512,512,20270921,30
+BTMRI,BTMRI,original,2344.png,2344.png,a glioma tumor can be seen on the MRI in the center left region,0.9670515850015605,0.9936050088685061,10966,11463,0,512,512,20270921,30
+BTMRI,BTMRI,original,2353.png,2353.png,MRI findings suggest a glioma tumor in the top right region,0.7830359451771399,0.8397838468988206,4193,3541,0,512,512,20270921,30
+BTMRI,BTMRI,original,2364.png,2364.png,a glioma tumor is visible in the bottom right region part of the brain,0.6794871794871795,0.7912108775103813,998,1030,0,512,512,20270921,30
+BTMRI,BTMRI,original,238.png,238.png,a clear meningioma tumor appears in the center region on MRI,0.8067647979956154,0.897870212361997,1794,1399,0,512,512,20270921,30
+BTMRI,BTMRI,original,2384.png,2384.png,a brain MRI image with a glioma tumor located in the top center region,0.0,0.0,4382,0,0,512,512,20270921,30
+BTMRI,BTMRI,original,2386.png,2386.png,MRI suggests early-stage glioma tumor in the top center region,0.9172887069588249,0.9556911258959344,8953,7659,0,512,512,20270921,30
+BTMRI,BTMRI,original,2388.png,2388.png,MRI-based detection of a glioma in the top center region,0.6758354755784062,0.7103290786268074,15436,7904,0,512,512,20270921,30
+BTMRI,BTMRI,original,2389.png,2389.png,a visible glioma brain tumor in the top center region of the MRI,0.8916503769896676,0.926956779843667,11510,9976,0,512,512,20270921,30
+BTMRI,BTMRI,original,2392.png,2392.png,a clear glioma tumor appears in the top center region on MRI,0.8445895629260468,0.8803566147406368,9000,8457,0,512,512,20270921,30
+BTMRI,BTMRI,original,2395.png,2395.png,MRI indicates abnormal mass consistent with a glioma in the center left region,0.7596180081855389,0.8164146569915557,6652,4343,0,512,512,20270921,30
+BTMRI,BTMRI,original,2399.png,2399.png,MRI findings suggest a glioma tumor in the center left region,0.7003891050583657,0.7401723522268773,12191,6570,0,512,512,20270921,30
+BTMRI,BTMRI,original,2400.png,2400.png,scan confirms the presence of a glioma brain tumor in the center left region,0.7378122308354866,0.7822947217414006,5542,6068,0,512,512,20271921,30
+BTMRI,BTMRI,original,2401.png,2401.png,image highlights a glioma tumor centered in the center left region,0.7920136090966067,0.8431889218675377,6680,4489,0,512,512,20271921,30
+BTMRI,BTMRI,original,2406.png,2406.png,a clear glioma tumor appears in the center left region on MRI,0.9202406862117527,0.9720800507019408,3740,4071,0,512,512,20271921,30
+BTMRI,BTMRI,original,2423.png,2423.png,diagnostic MRI confirms a glioma brain tumor in the center right region,0.8969014084507042,0.9435362031928024,7558,6642,0,512,512,20271921,30
+BTMRI,BTMRI,original,2424.png,2424.png,high signal intensity indicates a glioma tumor in the center region,0.8924078472772059,0.9274513675522024,12233,10501,0,512,512,20271921,30
+BTMRI,BTMRI,original,2430.png,2430.png,MRI suggests early-stage glioma tumor in the top center region,0.8337684943429069,0.8808078119229912,5748,5742,0,512,512,20271921,30
+BTMRI,BTMRI,original,2442.png,2442.png,MRI image displays a glioma brain tumor in the top center region,0.9185333143101726,0.974983422136289,3741,3268,0,512,512,20271921,30
+BTMRI,BTMRI,original,2459.png,2459.png,high signal intensity indicates a glioma tumor in the center region,0.8686540198735321,0.9096569554033593,12348,9792,0,512,512,20271921,30
+BTMRI,BTMRI,original,246.png,246.png,diagnostic MRI confirms a meningioma brain tumor in the center region,0.8268446421950315,0.9253466205903279,1292,1405,0,512,512,20271921,30
+BTMRI,BTMRI,original,2472.png,2472.png,a clear glioma tumor appears in the top right region on MRI,0.6755248471963858,0.7305955138057487,4863,2663,0,512,512,20271921,30
+BTMRI,BTMRI,original,2474.png,2474.png,MRI shows a glioma tumor growing in the top right region,0.659038278163738,0.7152576836230198,4922,2419,0,512,512,20271921,30
+BTMRI,BTMRI,original,2486.png,2486.png,MRI slice shows a glioma mass located in the center region,0.8735796908588391,0.9323500323584636,4543,5226,0,512,512,20271921,30
+BTMRI,BTMRI,original,2489.png,2489.png,tumor identified as glioma in the top center region on MRI scan,0.9528550512445095,0.9807691891957433,12310,11595,0,512,512,20271921,30
+BTMRI,BTMRI,original,25.png,25.png,the center region of the brain shows a meningioma tumor on MRI,0.7519818799546999,0.8025058124088925,3400,3664,0,512,512,20271921,30
+BTMRI,BTMRI,original,2503.png,2503.png,a glioma tumor is visible in the top right region part of the brain,0.8784740203694114,0.9397294045860803,5596,5990,0,512,512,20271921,30
+BTMRI,BTMRI,original,2504.png,2504.png,MRI displaying a glioma tumor in the top right region,0.8252820544785888,0.8750714291319083,8714,7329,0,512,512,20271921,30
+BTMRI,BTMRI,original,2511.png,2511.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.8460741661487466,0.9143544240110519,2046,2781,0,512,512,20271921,30
+BTMRI,BTMRI,original,2520.png,2520.png,a glioma tumor can be seen on the MRI in the center region,0.7542181884631785,0.8046320144740353,10222,6195,0,512,512,20271921,30
+BTMRI,BTMRI,original,2522.png,2522.png,the center region of the brain shows a glioma tumor on MRI,0.7005752346351801,0.7614856463146351,2570,4036,0,512,512,20271921,30
+BTMRI,BTMRI,original,2523.png,2523.png,image highlights a glioma tumor centered in the center region,0.7734040383438711,0.8450279385792491,2057,2846,0,512,512,20271921,30
+BTMRI,BTMRI,original,2532.png,2532.png,the MRI scan reveals a glioma tumor in the top left region,0.7773662551440329,0.8244151918735946,8242,11198,0,512,512,20271921,30
+BTMRI,BTMRI,original,2533.png,2533.png,the MRI scan reveals a glioma tumor in the top left region,0.8560944479897894,0.9036123989496233,8970,9834,0,512,512,20271921,30
+BTMRI,BTMRI,original,2537.png,2537.png,diagnostic MRI confirms a glioma brain tumor in the top center region,0.8707948243992606,0.9402375360360644,5626,5194,0,512,512,20271921,30
+BTMRI,BTMRI,original,2542.png,2542.png,MRI indicates abnormal mass consistent with a glioma in the top center region,0.877847604084839,0.9304623265045033,2605,2487,0,512,512,20271921,30
+BTMRI,BTMRI,original,2545.png,2545.png,diagnostic MRI confirms a glioma brain tumor in the top center region,0.8731501057082452,0.9415153470199854,2772,2904,0,512,512,20271921,30
+BTMRI,BTMRI,original,2555.png,2555.png,MRI shows a glioma tumor growing in the center region,0.0,0.0,2279,482,0,512,512,20271921,30
+BTMRI,BTMRI,original,2556.png,2556.png,MRI section shows a glioma mass in the center region,0.9274755927475593,0.9577150289173758,7560,8214,0,512,512,20271921,30
+BTMRI,BTMRI,original,2557.png,2557.png,diagnostic MRI confirms a glioma brain tumor in the center right region,0.8440428380187416,0.8738625656417719,6447,8493,0,512,512,20271921,30
+BTMRI,BTMRI,original,256.png,256.png,MRI image displays a meningioma brain tumor in the center region,0.9419230238653608,0.9896542933634661,3545,3704,0,512,512,20271921,30
+BTMRI,BTMRI,original,2565.png,2565.png,a clear glioma tumor appears in the center region on MRI,0.9334963138393368,0.9691175473894768,13705,12474,0,512,512,20271921,30
+BTMRI,BTMRI,original,2575.png,2575.png,a glioma brain tumor visible on MRI in the top center region,0.8843754533584797,0.9219822353412965,7055,6731,0,512,512,20271921,30
+BTMRI,BTMRI,original,2577.png,2577.png,abnormal tissue indicating a glioma is present in the top center region,0.8982608695652174,0.9452438574398164,6008,5492,0,512,512,20271921,30
+BTMRI,BTMRI,original,2581.png,2581.png,MRI image displays a glioma brain tumor in the top center region,0.8539951293053462,0.9132214911772217,3760,4863,0,512,512,20272921,30
+BTMRI,BTMRI,original,2582.png,2582.png,MRI suggests early-stage glioma tumor in the top center region,0.8592608984288559,0.9150802795570608,4104,4934,0,512,512,20272921,30
+BTMRI,BTMRI,original,2589.png,2589.png,a glioma tumor can be seen on the MRI in the center region,0.8097560975609757,0.8828288167151277,2249,1646,0,512,512,20272921,30
+BTMRI,BTMRI,original,2590.png,2590.png,MRI image displays a glioma brain tumor in the center region,0.8967382657120128,0.9559426049208584,3303,2982,0,512,512,20272921,30
+BTMRI,BTMRI,original,2591.png,2591.png,high signal intensity indicates a glioma tumor in the center region,0.8742129155073949,0.9346274452412702,3678,3151,0,512,512,20272921,30
+BTMRI,BTMRI,original,2592.png,2592.png,abnormal tissue indicating a glioma is present in the center region,0.7916666666666666,0.8466570246606175,4304,3184,0,512,512,20272921,30
+BTMRI,BTMRI,original,2593.png,2593.png,an MRI scan showing a glioma brain tumor in the center region,0.7753719251730741,0.8484304144391064,3843,2946,0,512,512,20272921,30
+BTMRI,BTMRI,original,2594.png,2594.png,MRI displaying a glioma tumor in the center region,0.779245283018868,0.8502864654286237,3024,3336,0,512,512,20272921,30
+BTMRI,BTMRI,original,2602.png,2602.png,MRI slice shows a glioma mass located in the top center region,0.7539419328562286,0.7962288373590218,8429,8758,0,512,512,20272921,30
+BTMRI,BTMRI,original,2605.png,2605.png,a glioma tumor is visible in the top center region part of the brain,0.7902549424216202,0.8366746256680393,6959,8064,0,512,512,20272921,30
+BTMRI,BTMRI,original,2608.png,2608.png,a glioma tumor is visible in the center region part of the brain,0.0,0.0,7693,0,0,512,512,20272921,30
+BTMRI,BTMRI,original,2609.png,2609.png,a clear glioma tumor appears in the center region on MRI,0.0,0.0,4132,39,0,512,512,20272921,30
+BTMRI,BTMRI,original,262.png,262.png,MRI image displays a meningioma brain tumor in the center region,0.8653342522398346,0.9279131293471937,3468,3787,0,512,512,20272921,30
+BTMRI,BTMRI,original,2623.png,2623.png,structural distortion from a glioma tumor seen in the center right region,0.8747310074991849,0.9140226013106909,7370,7965,0,512,512,20272921,30
+BTMRI,BTMRI,original,263.png,263.png,meningioma brain tumor seen in the center region on this MRI scan,0.9116623150565709,0.9710470733453179,2253,2343,0,512,512,20272921,30
+BTMRI,BTMRI,original,2656.png,2656.png,MRI indicates abnormal mass consistent with a glioma in the center left region,0.8569359677252508,0.9046154605541907,4186,5481,0,512,512,20272921,30
+BTMRI,BTMRI,original,2660.png,2660.png,the MRI scan reveals a glioma tumor in the top center region,0.9037745879851143,0.9512471809143348,7511,7537,0,512,512,20272921,30
+BTMRI,BTMRI,original,2680.png,2680.png,MRI image displays a glioma brain tumor in the top right region,0.842946490618485,0.9305904765680932,1539,1339,0,512,512,20272921,30
+BTMRI,BTMRI,original,2685.png,2685.png,structural distortion from a glioma tumor seen in the center region,0.891645988420182,0.9615638879225187,1931,1696,0,512,512,20272921,30
+BTMRI,BTMRI,original,2701.png,2701.png,an abnormality consistent with a glioma tumor seen in the top center region,0.93802290634392,0.9744048164708726,5888,6423,0,512,512,20272921,30
+BTMRI,BTMRI,original,2703.png,2703.png,MRI-based detection of a glioma in the center right region,0.9019399415360085,0.9653893670573748,1715,2048,0,512,512,20272921,30
+BTMRI,BTMRI,original,2705.png,2705.png,MRI scan reveals presence of a glioma tumor in the center right region,0.8194076038903625,0.8720595147929616,5315,3733,0,512,512,20272921,30
+BTMRI,BTMRI,original,2706.png,2706.png,a brain MRI image with a glioma tumor located in the center right region,0.7979237937949747,0.8583020014966474,4581,3896,0,512,512,20272921,30
+BTMRI,BTMRI,original,2716.png,2716.png,abnormal tissue indicating a glioma is present in the center region,0.6918298192771084,0.7402245168930769,4220,6404,0,512,512,20272921,30
+BTMRI,BTMRI,original,2720.png,2720.png,MRI findings suggest a glioma tumor in the center region,0.8684614073947862,0.9182696602862722,6523,5215,0,512,512,20272921,30
+BTMRI,BTMRI,original,2721.png,2721.png,MRI findings suggest a glioma tumor in the center region,0.8295625942684767,0.886004772329578,6316,5618,0,512,512,20272921,30
+BTMRI,BTMRI,original,2723.png,2723.png,MRI slice shows a glioma mass located in the center right region,0.8240433621875253,0.8714273593992561,6493,5868,0,512,512,20272921,30
+BTMRI,BTMRI,original,2740.png,2740.png,glioma brain tumor seen in the center region on this MRI scan,0.9502907129013671,0.979672201423566,9301,9790,0,512,512,20272921,30
+BTMRI,BTMRI,original,2752.png,2752.png,a glioma brain tumor visible on MRI in the top right region,0.7229862475442044,0.8516855763325938,595,423,0,512,512,20272921,30
+BTMRI,BTMRI,original,2754.png,2754.png,a glioma brain tumor visible on MRI in the center region,0.8755432635322007,0.9592241977202018,1411,1120,0,512,512,20272921,30
+BTMRI,BTMRI,original,2766.png,2766.png,abnormal tissue indicating a glioma is present in the center region,0.8813774162881589,0.9281184639113405,9449,9485,0,512,512,20272921,30
+BTMRI,BTMRI,original,2768.png,2768.png,an MRI scan showing a glioma brain tumor in the center region,0.2860612751863097,0.32897299632138205,15094,3021,0,512,512,20272921,30
+BTMRI,BTMRI,original,2771.png,2771.png,MRI displaying a glioma tumor in the center right region,0.8323111443530292,0.87722452260369,6592,6778,0,512,512,20273921,30
+BTMRI,BTMRI,original,2781.png,2781.png,MRI scan reveals presence of a glioma tumor in the center region,0.8109461037877523,0.8760324649714247,2479,3514,0,512,512,20273921,30
+BTMRI,BTMRI,original,2782.png,2782.png,MRI findings suggest a glioma tumor in the center region,0.7671082886236724,0.8217690193203241,3698,5435,0,512,512,20273921,30
+BTMRI,BTMRI,original,2784.png,2784.png,scan confirms the presence of a glioma brain tumor in the center region,0.7267653482164523,0.7815080521781077,5054,3188,0,512,512,20273921,30
+BTMRI,BTMRI,original,2787.png,2787.png,MRI image displays a glioma brain tumor in the center region,0.7964715088567973,0.8482691641740107,6309,7748,0,512,512,20273921,30
+BTMRI,BTMRI,original,2794.png,2794.png,glioma brain tumor seen in the center region on this MRI scan,0.675531914893617,0.758139580844288,1825,1559,0,512,512,20273921,30
+BTMRI,BTMRI,original,28.png,28.png,scan confirms the presence of a meningioma brain tumor in the center left region,0.855098389982111,0.9391476577868246,2117,1796,0,512,512,20273921,30
+BTMRI,BTMRI,original,2801.png,2801.png,MRI section shows a glioma mass in the top right region,0.8066370715377338,0.8660969468132562,5817,7924,0,512,512,20273921,30
+BTMRI,BTMRI,original,2807.png,2807.png,scan confirms the presence of a glioma brain tumor in the top center region,0.8888093106535363,0.9478083827051518,2547,3038,0,512,512,20273921,30
+BTMRI,BTMRI,original,2810.png,2810.png,MRI suggests early-stage glioma tumor in the top center region,0.6753419200637365,0.7270652403101661,2675,4856,0,512,512,20273921,30
+BTMRI,BTMRI,original,2816.png,2816.png,high signal intensity indicates a glioma tumor in the center region,0.5883852175496086,0.6196617761426788,3396,7590,0,512,512,20273921,30
+BTMRI,BTMRI,original,2825.png,2825.png,the top right region of the brain shows a glioma tumor on MRI,0.907563025210084,0.9638062900357575,1523,1333,0,512,512,20273921,30
+BTMRI,BTMRI,original,2827.png,2827.png,MRI image displays a glioma brain tumor in the top right region,0.8695118206938901,0.9524574576000308,1577,1680,0,512,512,20273921,30
+BTMRI,BTMRI,original,2835.png,2835.png,an abnormality consistent with a glioma tumor seen in the center region,0.4685273159144893,0.545570381301465,789,2579,0,512,512,20273921,30
+BTMRI,BTMRI,original,284.png,284.png,the top right region of the brain shows a meningioma tumor on MRI,0.62875,0.7439187947455154,980,620,0,512,512,20273921,30
+BTMRI,BTMRI,original,2846.png,2846.png,MRI findings suggest a glioma tumor in the top center region,0.5843214756258235,0.657196114453187,2058,978,0,512,512,20273921,30
+BTMRI,BTMRI,original,2866.png,2866.png,MRI indicates abnormal mass consistent with a glioma in the center region,0.06434108527131784,0.10086997923463593,2265,315,0,512,512,20273921,30
+BTMRI,BTMRI,original,2871.png,2871.png,a visible glioma brain tumor in the center region of the MRI,0.9018554444610257,0.9459056481836432,10413,9690,0,512,512,20273921,30
+BTMRI,BTMRI,original,2875.png,2875.png,diagnostic MRI confirms a glioma brain tumor in the center region,0.6633540372670808,0.7723172514474308,1614,801,0,512,512,20273921,30
+BTMRI,BTMRI,original,2877.png,2877.png,a glioma tumor can be seen on the MRI in the top center region,0.7381010895387892,0.783667284311824,4729,7478,0,512,512,20273921,30
+BTMRI,BTMRI,original,2878.png,2878.png,a glioma tumor can be seen on the MRI in the top center region,0.8537746806039489,0.88708423382625,7461,9759,0,512,512,20273921,30
+BTMRI,BTMRI,original,2882.png,2882.png,a glioma brain tumor visible on MRI in the top center region,0.6187410139401138,0.6645174041503731,11020,4977,0,512,512,20273921,30
+BTMRI,BTMRI,original,2883.png,2883.png,a glioma tumor can be seen on the MRI in the top center region,0.695677570093458,0.7902245196607474,1222,2202,0,512,512,20273921,30
+BTMRI,BTMRI,original,2884.png,2884.png,scan confirms the presence of a glioma brain tumor in the top center region,0.8560289612921191,0.9283438221110488,1638,1953,0,512,512,20273921,30
+BTMRI,BTMRI,original,2885.png,2885.png,the center region of the brain shows a glioma tumor on MRI,0.5684950013509862,0.6488000647273318,1112,2589,0,512,512,20273921,30
+BTMRI,BTMRI,original,2886.png,2886.png,image highlights a glioma tumor centered in the top right region,0.6093189964157706,0.657543698614477,2992,6773,0,512,512,20273921,30
+BTMRI,BTMRI,original,2891.png,2891.png,a brain MRI image with a glioma tumor located in the top center region,0.8875,0.9428434301252021,3051,3349,0,512,512,20273921,30
+BTMRI,BTMRI,original,2895.png,2895.png,abnormal tissue indicating a glioma is present in the center region,0.4063701263042284,0.4534683740231976,1168,4295,0,512,512,20273921,30
+BTMRI,BTMRI,original,2897.png,2897.png,the MRI scan reveals a glioma tumor in the center region,0.8754763368162262,0.9340200377969358,4275,3860,0,512,512,20273921,30
+BTMRI,BTMRI,original,2898.png,2898.png,the center region of the brain shows a glioma tumor on MRI,0.9140625,0.965296309021685,3320,3080,0,512,512,20273921,30
+BTMRI,BTMRI,original,2910.png,2910.png,diagnostic MRI confirms a glioma brain tumor in the center right region,0.6132926972218966,0.6883541161019935,3972,4559,0,512,512,20273921,30
+BTMRI,BTMRI,original,2912.png,2912.png,structural distortion from a glioma tumor seen in the center right region,0.5680071492403932,0.6411400739808542,2695,2900,0,512,512,20273921,30
+BTMRI,BTMRI,original,2916.png,2916.png,image highlights a glioma tumor centered in the top center region,0.7101208817255273,0.7949238330696747,1605,2614,0,512,512,20274921,30
+BTMRI,BTMRI,original,2920.png,2920.png,MRI slice shows a glioma mass located in the top center region,0.9298026763438422,0.9633741035930313,9257,8379,0,512,512,20274921,30
+BTMRI,BTMRI,original,2924.png,2924.png,tumor identified as glioma in the top center region on MRI scan,0.85512256442489,0.9219427711706941,2814,3550,0,512,512,20274921,30
+BTMRI,BTMRI,original,2927.png,2927.png,the top left region of the brain shows a glioma tumor on MRI,0.7015416594491599,0.7658615435603481,2084,3689,0,512,512,20274921,30
+BTMRI,BTMRI,original,2933.png,2933.png,the center left region of the brain shows a glioma tumor on MRI,0.7934452761480882,0.8687226818777986,2080,2863,0,512,512,20274921,30
+BTMRI,BTMRI,original,2940.png,2940.png,structural distortion from a glioma tumor seen in the top center region,0.862620020598691,0.8887172207230772,15771,14328,0,512,512,20274921,30
+BTMRI,BTMRI,original,2941.png,2941.png,image highlights a glioma tumor centered in the center region,0.9262739288081406,0.9619663596040804,13371,12278,0,512,512,20274921,30
+BTMRI,BTMRI,original,2943.png,2943.png,a glioma tumor is visible in the center region part of the brain,0.8632304159224292,0.9215688429430117,4203,3635,0,512,512,20274921,30
+BTMRI,BTMRI,original,2947.png,2947.png,MRI section shows a glioma mass in the top center region,0.9208551606965879,0.9732237558566335,3592,3471,0,512,512,20274921,30
+BTMRI,BTMRI,original,2951.png,2951.png,MRI-based detection of a glioma in the top center region,0.9482291721977381,0.9810829935382972,9121,9712,0,512,512,20274921,30
+BTMRI,BTMRI,original,2955.png,2955.png,a glioma brain tumor visible on MRI in the top center region,0.4114625574479589,0.48990936040482563,2564,1135,0,512,512,20274921,30
+BTMRI,BTMRI,original,2957.png,2957.png,the MRI scan reveals a glioma tumor in the top center region,0.8015031315240083,0.845741111556866,5387,6588,0,512,512,20274921,30
+BTMRI,BTMRI,original,2958.png,2958.png,scan confirms the presence of a glioma brain tumor in the top left region,0.855294825511432,0.9075220166837512,6010,7286,0,512,512,20274921,30
+BTMRI,BTMRI,original,2959.png,2959.png,a visible glioma brain tumor in the top center region of the MRI,0.8767317380352645,0.9286944900299278,5845,6859,0,512,512,20274921,30
+BTMRI,BTMRI,original,296.png,296.png,image highlights a meningioma tumor centered in the top center region,0.9365238572861442,0.986135453041432,3633,3346,0,512,512,20274921,30
+BTMRI,BTMRI,original,2961.png,2961.png,the tumor in the center region is identified as a glioma,0.8914012738853503,0.9519743351309703,3163,3117,0,512,512,20274921,30
+BTMRI,BTMRI,original,2968.png,2968.png,MRI findings suggest a glioma tumor in the center right region,0.8609794628751974,0.9142126181683794,4251,3345,0,512,512,20274921,30
+BTMRI,BTMRI,original,2969.png,2969.png,high signal intensity indicates a glioma tumor in the center region,0.4059331012562434,0.45204107511350716,5243,1364,0,512,512,20274921,30
+BTMRI,BTMRI,original,2977.png,2977.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.8059701492537313,0.8705131560804389,1862,2627,0,512,512,20274921,30
+BTMRI,BTMRI,original,2978.png,2978.png,the tumor in the center region is identified as a glioma,0.8991069732091963,0.9599117862121079,2759,2504,0,512,512,20274921,30
+BTMRI,BTMRI,original,2979.png,2979.png,high signal intensity indicates a glioma tumor in the center region,0.8873981792046,0.9436126985912776,3185,3076,0,512,512,20274921,30
+BTMRI,BTMRI,original,2980.png,2980.png,an MRI scan showing a glioma brain tumor in the center region,0.9171974522292994,0.9699077484731232,3163,3588,0,512,512,20274921,30
+BTMRI,BTMRI,original,2981.png,2981.png,an MRI scan showing a glioma brain tumor in the center region,0.8714548802946593,0.9181756162066446,2486,2944,0,512,512,20274921,30
+BTMRI,BTMRI,original,2982.png,2982.png,a brain MRI image with a glioma tumor located in the center region,0.7478559176672385,0.8350352272967159,1194,1138,0,512,512,20274921,30
+BTMRI,BTMRI,original,2984.png,2984.png,MRI indicates abnormal mass consistent with a glioma in the top center region,0.866145251396648,0.9144854209744143,6041,7384,0,512,512,20274921,30
+BTMRI,BTMRI,original,2990.png,2990.png,MRI scan reveals presence of a glioma tumor in the center region,0.6023359895207947,0.6284331559516049,11110,16373,0,512,512,20274921,30
+BTMRI,BTMRI,original,2991.png,2991.png,MRI indicates abnormal mass consistent with a glioma in the center region,0.8420446491849752,0.8929431852997721,12492,10084,0,512,512,20274921,30
+BTMRI,BTMRI,original,3001.png,3001.png,an abnormality consistent with a glioma tumor seen in the center region,0.5444670739986422,0.5958152100634756,8209,3575,0,512,512,20274921,30
+BTMRI,BTMRI,original,3008.png,3008.png,a brain MRI image with a glioma tumor located in the center region,0.10620658749719919,0.1583127082255819,4220,243,0,512,512,20274921,30
+BTMRI,BTMRI,original,3015.png,3015.png,a glioma tumor can be seen on the MRI in the center region,0.9057890563045202,0.9510223797345568,6083,6527,0,512,512,20274921,30
+BTMRI,BTMRI,original,3016.png,3016.png,MRI-based detection of a glioma in the center region,0.9359543436905516,0.9734111263751871,6973,7220,0,512,512,20274921,30
+BTMRI,BTMRI,original,3018.png,3018.png,diagnostic MRI confirms a glioma brain tumor in the center region,0.8550677223058301,0.901112312298658,8686,6597,0,512,512,20274921,30
+BTMRI,BTMRI,original,3021.png,3021.png,tumor identified as glioma in the top center region on MRI scan,0.7897929303492993,0.8681597459940572,2475,2306,0,512,512,20275921,30
+BTMRI,BTMRI,original,3031.png,3031.png,a glioma brain tumor visible on MRI in the top center region,0.9615082956259426,0.9874691245089517,16899,16251,0,512,512,20275921,30
+BTMRI,BTMRI,original,3039.png,3039.png,structural distortion from a glioma tumor seen in the top right region,0.5462962962962963,0.7529694308325406,308,124,0,512,512,20275921,30
+BTMRI,BTMRI,original,304.png,304.png,MRI shows a meningioma tumor growing in the top right region,0.9528075507918733,0.9831747507696071,9124,9629,0,512,512,20275921,30
+BTMRI,BTMRI,original,3045.png,3045.png,MRI shows a glioma tumor growing in the center region,0.8004720808438445,0.8365192315974955,7876,5681,0,512,512,20275921,30
+BTMRI,BTMRI,original,3046.png,3046.png,a glioma brain tumor visible on MRI in the center right region,0.7087809769374015,0.7835026611212804,4376,2605,0,512,512,20275921,30
+BTMRI,BTMRI,original,3047.png,3047.png,a clear glioma tumor appears in the center region on MRI,0.761699064074874,0.8718886657366597,801,588,0,512,512,20275921,30
+BTMRI,BTMRI,original,3051.png,3051.png,MRI findings suggest a glioma tumor in the top left region,0.9192411924119241,0.9565365120083328,9404,9046,0,512,512,20275921,30
+BTMRI,BTMRI,original,3056.png,3056.png,the tumor in the top center region is identified as a glioma,0.8595101742415011,0.9118228491519111,4052,4155,0,512,512,20275921,30
+BTMRI,BTMRI,original,3063.png,3063.png,MRI slice shows a meningioma mass located in the center left region,0.8304784406379209,0.9238331796535516,1690,1696,0,512,512,20275921,30
+BTMRI,BTMRI,original,311.png,311.png,a meningioma brain tumor visible on MRI in the center region,0.9603538663171691,0.991559188119766,6108,6100,0,512,512,20275921,30
+BTMRI,BTMRI,original,32.png,32.png,abnormal tissue indicating a meningioma is present in the center region,0.7566315789473684,0.8066744196166724,2885,1865,0,512,512,20275921,30
+BTMRI,BTMRI,original,321.png,321.png,the tumor in the center region is identified as a meningioma,0.8813838550247117,0.9666857213263302,1920,1722,0,512,512,20275921,30
+BTMRI,BTMRI,original,323.png,323.png,meningioma brain tumor seen in the center region on this MRI scan,0.7778781038374718,0.8552373144469013,2274,2156,0,512,512,20275921,30
+BTMRI,BTMRI,original,324.png,324.png,the center left region of the brain shows a meningioma tumor on MRI,0.7625544817130946,0.8204389686534544,2100,3177,0,512,512,20275921,30
+BTMRI,BTMRI,original,332.png,332.png,a meningioma tumor can be seen on the MRI in the center region,0.7607257203842049,0.8299646859244575,2871,1814,0,512,512,20275921,30
+BTMRI,BTMRI,original,333.png,333.png,a visible meningioma brain tumor in the center region of the MRI,0.6742496050552923,0.7409474744914825,1137,2028,0,512,512,20275921,30
+BTMRI,BTMRI,original,350.png,350.png,a meningioma tumor is visible in the top right region part of the brain,0.9258384506376949,0.9789569558833828,2000,2234,0,512,512,20275921,30
+BTMRI,BTMRI,original,351.png,351.png,high signal intensity indicates a meningioma tumor in the top right region,0.9418319589926454,0.9853522088358999,2172,2315,0,512,512,20275921,30
+BTMRI,BTMRI,original,354.png,354.png,the center right region of the brain shows a meningioma tumor on MRI,0.841987965232895,0.8884345415906482,3992,4982,0,512,512,20275921,30
+BTMRI,BTMRI,original,404.png,404.png,MRI section shows a meningioma mass in the top right region,0.8786948513288309,0.9225625226477657,5102,6299,0,512,512,20275921,30
+BTMRI,BTMRI,original,41.png,41.png,the center region of the brain shows a meningioma tumor on MRI,0.9209720236879723,0.9859869012062321,2422,2475,0,512,512,20275921,30
+BTMRI,BTMRI,original,415.png,415.png,a visible meningioma brain tumor in the center region of the MRI,0.9315687540348612,0.9842682091578112,1505,1593,0,512,512,20275921,30
+BTMRI,BTMRI,original,429.png,429.png,a meningioma brain tumor visible on MRI in the top center region,0.9195917909610856,0.9723328685757019,4410,4507,0,512,512,20275921,30
+BTMRI,BTMRI,original,442.png,442.png,the MRI scan reveals a meningioma tumor in the center left region,0.8426434102699045,0.8904969717321897,5744,7557,0,512,512,20275921,30
+BTMRI,BTMRI,original,443.png,443.png,a brain MRI image with a meningioma tumor located in the center region,0.878000695813522,0.9234948364529139,9450,7796,0,512,512,20275921,30
+BTMRI,BTMRI,original,445.png,445.png,a meningioma brain tumor visible on MRI in the center region,0.9009592472658398,0.9440414665551532,8790,7577,0,512,512,20275921,30
+BTMRI,BTMRI,original,452.png,452.png,the center region of the brain shows a meningioma tumor on MRI,0.8924933987174651,0.9625707444672977,2700,2602,0,512,512,20275921,30
+BTMRI,BTMRI,original,457.png,457.png,MRI-based detection of a meningioma in the top center region,0.9758561358716767,0.9975202578531488,8936,9081,0,512,512,20275921,30
+BTMRI,BTMRI,original,472.png,472.png,MRI suggests early-stage meningioma tumor in the center right region,0.8585597240189737,0.9335460292625765,2185,2453,0,512,512,20275921,30
+BTMRI,BTMRI,original,473.png,473.png,MRI displaying a meningioma tumor in the center right region,0.8484848484848485,0.9295788011268257,1884,1977,0,512,512,20275921,30
+BTMRI,BTMRI,original,475.png,475.png,MRI displaying a meningioma tumor in the center region,0.8207429568686113,0.8917952985510847,1811,2200,0,512,512,20275921,30
+BTMRI,BTMRI,original,482.png,482.png,the tumor in the center region is identified as a meningioma,0.8985838282320694,0.9508395757643382,4162,4594,0,512,512,20276921,30
+BTMRI,BTMRI,original,483.png,483.png,scan confirms the presence of a meningioma brain tumor in the center left region,0.9184307084391758,0.9671700514769268,3635,3451,0,512,512,20276921,30
+BTMRI,BTMRI,original,484.png,484.png,MRI findings suggest a meningioma tumor in the center region,0.665083135391924,0.747921571098162,1039,1908,0,512,512,20276921,30
+BTMRI,BTMRI,original,486.png,486.png,a meningioma tumor is visible in the center region part of the brain,0.9178428168177091,0.9680343026023801,3138,3593,0,512,512,20276921,30
+BTMRI,BTMRI,original,494.png,494.png,a brain MRI image with a meningioma tumor located in the center left region,0.7809036658141517,0.8392801891973205,1394,2125,0,512,512,20276921,30
+BTMRI,BTMRI,original,500.png,500.png,the center region of the brain shows a meningioma tumor on MRI,0.8728606356968215,0.9371006017520023,3050,2676,0,512,512,20276921,30
+BTMRI,BTMRI,original,506.png,506.png,meningioma brain tumor seen in the top center region on this MRI scan,0.9171648163962425,0.951874402972262,5955,6926,0,512,512,20276921,30
+BTMRI,BTMRI,original,507.png,507.png,scan confirms the presence of a meningioma brain tumor in the top center region,0.9594541910331384,0.9914598507017259,7447,7943,0,512,512,20276921,30
+BTMRI,BTMRI,original,518.png,518.png,MRI slice shows a meningioma mass located in the top center region,0.8332397529477822,0.9329989556179279,1000,781,0,512,512,20276921,30
+BTMRI,BTMRI,original,519.png,519.png,a visible meningioma brain tumor in the top center region of the MRI,0.8577291381668947,0.9711677248157209,728,734,0,512,512,20276921,30
+BTMRI,BTMRI,original,543.png,543.png,a meningioma tumor is visible in the center right region part of the brain,0.9351868568333634,0.9783171609419685,5591,5487,0,512,512,20276921,30
+BTMRI,BTMRI,original,55.png,55.png,the center right region of the brain shows a meningioma tumor on MRI,0.8038922155688623,0.8967140718058231,1294,1378,0,512,512,20276921,30
+BTMRI,BTMRI,original,550.png,550.png,MRI findings suggest a meningioma tumor in the top center region,0.7423312883435583,0.8630985156667408,764,540,0,512,512,20276921,30
+BTMRI,BTMRI,original,551.png,551.png,meningioma brain tumor seen in the center region on this MRI scan,0.9451679232350926,0.9894169844443271,2961,2875,0,512,512,20276921,30
+BTMRI,BTMRI,original,558.png,558.png,a brain MRI image with a meningioma tumor located in the center region,0.8949717346027968,0.9776290908480335,1753,1608,0,512,512,20276921,30
+BTMRI,BTMRI,original,56.png,56.png,a meningioma tumor is visible in the bottom right region part of the brain,0.7965367965367965,0.8957011059485728,1044,804,0,512,512,20276921,30
+BTMRI,BTMRI,original,561.png,561.png,meningioma brain tumor seen in the center right region on this MRI scan,0.9332867969684883,0.9694153788550169,10454,9602,0,512,512,20276921,30
+BTMRI,BTMRI,original,562.png,562.png,the tumor in the center right region is identified as a meningioma,0.9292966586671589,0.9660141533624711,7906,8345,0,512,512,20276921,30
+BTMRI,BTMRI,original,563.png,563.png,MRI image displays a meningioma brain tumor in the center right region,0.875827664399093,0.9226282751088742,5543,5482,0,512,512,20276921,30
+BTMRI,BTMRI,original,579.png,579.png,MRI image displays a meningioma brain tumor in the top center region,0.8144876325088339,0.9300800399155673,480,652,0,512,512,20276921,30
+BTMRI,BTMRI,original,581.png,581.png,a meningioma brain tumor visible on MRI in the center region,0.9440032170503669,0.9865733301378715,5019,4928,0,512,512,20276921,30
+BTMRI,BTMRI,original,589.png,589.png,MRI indicates abnormal mass consistent with a meningioma in the center region,0.7925542122433314,0.8611028622528385,3142,2069,0,512,512,20276921,30
+BTMRI,BTMRI,original,590.png,590.png,a visible meningioma brain tumor in the center region of the MRI,0.9145822245875466,0.9615382399006905,3891,3625,0,512,512,20276921,30
+BTMRI,BTMRI,original,592.png,592.png,meningioma brain tumor seen in the center region on this MRI scan,0.8846960167714885,0.9383452775324181,2853,2871,0,512,512,20276921,30
+BTMRI,BTMRI,original,593.png,593.png,a brain MRI image with a meningioma tumor located in the top center region,0.9344624447717231,0.9776883679666676,4103,4045,0,512,512,20276921,30
+BTMRI,BTMRI,original,601.png,601.png,MRI slice shows a meningioma mass located in the top left region,0.9500426580718552,0.9865468700323098,5266,5283,0,512,512,20276921,30
+BTMRI,BTMRI,original,604.png,604.png,diagnostic MRI confirms a meningioma brain tumor in the top right region,0.9396012225294716,0.9862133969800166,3429,3442,0,512,512,20276921,30
+BTMRI,BTMRI,original,614.png,614.png,MRI-based detection of a meningioma in the top center region,0.8881909547738693,0.9513845159983279,3956,4004,0,512,512,20276921,30
+BTMRI,BTMRI,original,616.png,616.png,MRI-based detection of a meningioma in the center region,0.8554599003171727,0.9177074788994989,3285,3336,0,512,512,20276921,30
+BTMRI,BTMRI,original,621.png,621.png,a brain MRI image with a meningioma tumor located in the center region,0.9334735734946095,0.9777284400522996,5448,5961,0,512,512,20276921,30
+BTMRI,BTMRI,original,623.png,623.png,the center region of the brain shows a meningioma tumor on MRI,0.9034783250867735,0.9411722156871835,7168,6373,0,512,512,20276921,30
+BTMRI,BTMRI,original,630.png,630.png,the top center region of the brain shows a meningioma tumor on MRI,0.838569880823402,0.8803684714376684,5911,7011,0,512,512,20276921,30
+BTMRI,BTMRI,original,633.png,633.png,abnormal tissue indicating a meningioma is present in the top center region,0.9144295302013423,0.9761934599565671,2283,2485,0,512,512,20277921,30
+BTMRI,BTMRI,original,66.png,66.png,a meningioma brain tumor visible on MRI in the top center region,0.9051075268817205,0.9637313005381458,3852,3588,0,512,512,20277921,30
+BTMRI,BTMRI,original,67.png,67.png,an MRI scan showing a meningioma brain tumor in the bottom center region,0.8114285714285714,0.8761982013433545,2326,2574,0,512,512,20277921,30
+BTMRI,BTMRI,original,670.png,670.png,MRI image displays a meningioma brain tumor in the top center region,0.9649179971760616,0.9971782280334655,4599,4608,0,512,512,20277921,30
+BTMRI,BTMRI,original,675.png,675.png,structural distortion from a meningioma tumor seen in the center right region,0.8643396905361641,0.9257010724719621,3130,2428,0,512,512,20277921,30
+BTMRI,BTMRI,original,681.png,681.png,meningioma brain tumor seen in the top center region on this MRI scan,0.9572419298508207,0.9885991252387323,9987,10056,0,512,512,20277921,30
+BTMRI,BTMRI,original,687.png,687.png,MRI-based detection of a meningioma in the center region,0.9403854773644106,0.9933616186595103,2198,2264,0,512,512,20277921,30
+BTMRI,BTMRI,original,694.png,694.png,MRI section shows a meningioma mass in the top left region,0.9369951534733441,0.9831256165161388,3462,3347,0,512,512,20277921,30
+BTMRI,BTMRI,original,695.png,695.png,a meningioma tumor can be seen on the MRI in the top left region,0.7428011753183154,0.8035417888644757,1990,3115,0,512,512,20277921,30
+BTMRI,BTMRI,original,7.png,7.png,meningioma brain tumor seen in the center region on this MRI scan,0.8403024911032029,0.9098623566578175,2360,2136,0,512,512,20277921,30
+BTMRI,BTMRI,original,70.png,70.png,meningioma brain tumor seen in the bottom center region on this MRI scan,0.7776502104860313,0.8833484172162895,1404,1209,0,512,512,20277921,30
+BTMRI,BTMRI,original,712.png,712.png,high signal intensity indicates a pituitary tumor in the center region,0.9030492572322126,0.9674894242299167,2671,2445,0,512,512,20277921,30
+BTMRI,BTMRI,original,713.png,713.png,MRI findings suggest a pituitary tumor in the center region,0.9342629482071713,0.9840160071967176,2935,3089,0,512,512,20277921,30
+BTMRI,BTMRI,original,714.png,714.png,a pituitary brain tumor visible on MRI in the center region,0.9357130479986138,0.9880396028118589,2701,3070,0,512,512,20277921,30
+BTMRI,BTMRI,original,723.png,723.png,an abnormality consistent with a glioma tumor seen in the center left region,0.920139697322468,0.9720089805232762,1990,2305,0,512,512,20277921,30
+BTMRI,BTMRI,original,727.png,727.png,a glioma tumor can be seen on the MRI in the center region,0.7929387932281869,0.8658402364261926,4159,2752,0,512,512,20277921,30
+BTMRI,BTMRI,original,729.png,729.png,image highlights a glioma tumor centered in the center left region,0.7994207096307024,0.869966435452382,2684,2840,0,512,512,20277921,30
+BTMRI,BTMRI,original,761.png,761.png,the tumor in the center left region is identified as a glioma,0.8806641300588032,0.9744595293715601,1505,1386,0,512,512,20277921,30
+BTMRI,BTMRI,original,762.png,762.png,a glioma brain tumor visible on MRI in the center left region,0.9010815088367186,0.9698508193767542,1874,1917,0,512,512,20277921,30
+BTMRI,BTMRI,original,764.png,764.png,a glioma tumor is visible in the center region part of the brain,0.7135135135135136,0.7828523313919816,3682,2053,0,512,512,20277921,30
+BTMRI,BTMRI,original,769.png,769.png,abnormal tissue indicating a glioma is present in the center left region,0.8511994334779145,0.9039830212920985,4873,6424,0,512,512,20277921,30
+BTMRI,BTMRI,original,776.png,776.png,an MRI scan showing a glioma brain tumor in the top center region,0.760425604942509,0.8149432463507635,7223,4431,0,512,512,20277921,30
+BTMRI,BTMRI,original,780.png,780.png,MRI suggests early-stage glioma tumor in the center region,0.38900939985538685,0.4428824025024442,812,3337,0,512,512,20277921,30
+BTMRI,BTMRI,original,781.png,781.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.6597251145356101,0.7265214467385849,5146,4458,0,512,512,20277921,30
+BTMRI,BTMRI,original,782.png,782.png,contrast-enhanced MRI reveals a glioma tumor in the center region,0.8247101105309554,0.8647320372042772,6608,8139,0,512,512,20277921,30
+BTMRI,BTMRI,original,794.png,794.png,MRI section shows a glioma mass in the center left region,0.9153419862913811,0.9490513174515577,13184,14244,0,512,512,20277921,30
+BTMRI,BTMRI,original,828.png,828.png,structural distortion from a glioma tumor seen in the top right region,0.8608695652173913,0.9383282625560161,1161,909,0,512,512,20277921,30
+BTMRI,BTMRI,original,837.png,837.png,image highlights a glioma tumor centered in the center region,0.0,0.0,1701,0,0,512,512,20277921,30
+BTMRI,BTMRI,original,847.png,847.png,the MRI scan reveals a glioma tumor in the center region,0.8225076895241542,0.8889832252258294,3163,2364,0,512,512,20277921,30
+BTMRI,BTMRI,original,856.png,856.png,a glioma brain tumor visible on MRI in the top center region,0.7668373375344624,0.8169862786610061,6096,4060,0,512,512,20277921,30
+BTMRI,BTMRI,original,86.png,86.png,MRI section shows a meningioma mass in the center right region,0.8745240714104409,0.9214845842403416,5454,6365,0,512,512,20277921,30
+BTMRI,BTMRI,original,865.png,865.png,tumor identified as glioma in the top center region on MRI scan,0.5536772777167948,0.6073961876503209,6588,2522,0,512,512,20277921,30
+BTMRI,BTMRI,original,867.png,867.png,MRI findings suggest a glioma tumor in the center region,0.8787927128864499,0.9059700691356669,13907,17436,0,512,512,20278921,30
+BTMRI,BTMRI,original,868.png,868.png,MRI findings suggest a glioma tumor in the top center region,0.9048696996466431,0.9359826036299035,17868,18356,0,512,512,20278921,30
+BTMRI,BTMRI,original,900.png,900.png,MRI section shows a glioma mass in the top center region,0.44638890758564986,0.48891210302413957,11541,3316,0,512,512,20278921,30
+BTMRI,BTMRI,original,915.png,915.png,MRI shows a glioma tumor growing in the center region,0.7773531493276716,0.8202826627953859,8397,5733,0,512,512,20278921,30
+BTMRI,BTMRI,original,921.png,921.png,abnormal tissue indicating a pituitary is present in the center region,0.5886402753872634,0.6672488031178891,825,1499,0,512,512,20278921,30
+BTMRI,BTMRI,original,922.png,922.png,a pituitary brain tumor visible on MRI in the center region,0.9463373083475298,0.9838794575669225,3409,3635,0,512,512,20278921,30
+BTMRI,BTMRI,original,929.png,929.png,abnormal tissue indicating a pituitary is present in the center region,0.8762322015334063,0.9462166855088241,1654,1998,0,512,512,20278921,30
+BTMRI,BTMRI,original,93.png,93.png,MRI-based detection of a meningioma in the center region,0.672606512230682,0.7408710821600183,2541,3632,0,512,512,20278921,30
+BTMRI,BTMRI,original,933.png,933.png,an abnormality consistent with a pituitary tumor seen in the center region,0.9076702695663498,0.9611796329015457,3763,3916,0,512,512,20278921,30
+BTMRI,BTMRI,original,935.png,935.png,an abnormality consistent with a pituitary tumor seen in the center region,0.9472270713038807,0.9879409976949715,3874,3573,0,512,512,20278921,30
+BTMRI,BTMRI,original,939.png,939.png,MRI suggests early-stage pituitary tumor in the center region,0.8458715596330275,0.9156265941086603,1844,2516,0,512,512,20278921,30
+BTMRI,BTMRI,original,942.png,942.png,pituitary brain tumor seen in the center region on this MRI scan,0.8416253716551041,0.9113746776050161,2193,2852,0,512,512,20278921,30
+BTMRI,BTMRI,original,943.png,943.png,MRI scan reveals presence of a pituitary tumor in the center region,0.886034255599473,0.9669495738914463,1596,1440,0,512,512,20278921,30
+BTMRI,BTMRI,original,944.png,944.png,MRI displaying a pituitary tumor in the center region,0.8948616600790514,0.9748672860757958,1263,1267,0,512,512,20278921,30
+BTMRI,BTMRI,original,945.png,945.png,the center region of the brain shows a pituitary tumor on MRI,0.8936170212765957,0.982674119300793,941,798,0,512,512,20278921,30
+BTMRI,BTMRI,original,954.png,954.png,high signal intensity indicates a pituitary tumor in the center region,0.8410852713178295,0.9381099456406665,660,888,0,512,512,20278921,30
+BTMRI,BTMRI,original,956.png,956.png,high signal intensity indicates a pituitary tumor in the center region,0.8315334773218143,0.9509034754128552,492,434,0,256,256,20278921,30
+BTMRI,BTMRI,original,958.png,958.png,a brain MRI image with a pituitary tumor located in the center region,0.8575757575757575,0.9298770884531999,1793,2167,0,512,512,20278921,30
+BTMRI,BTMRI,original,960.png,960.png,a pituitary tumor can be seen on the MRI in the center region,0.8066448801742919,0.8849791025436065,2069,1603,0,512,512,20278921,30
+BTMRI,BTMRI,original,963.png,963.png,MRI shows a pituitary tumor growing in the center region,0.8699088145896656,0.9431905441732199,1533,1757,0,512,512,20278921,30
+BTMRI,BTMRI,original,982.png,982.png,contrast-enhanced MRI reveals a pituitary tumor in the center region,0.8682077454217952,0.9238733253248161,3601,3061,0,512,512,20278921,30
+BTMRI,BTMRI,original,99.png,99.png,abnormal tissue indicating a meningioma is present in the center region,0.8018659464767984,0.8970432907700344,2400,1673,0,512,512,20278921,30
+BTMRI,BTMRI,original,992.png,992.png,the tumor in the center region is identified as a pituitary,0.9198717948717948,0.9910634093866562,1238,1258,0,512,512,20278921,30
+BTMRI,BTMRI,original,994.png,994.png,a brain MRI image with a pituitary tumor located in the center region,0.9180591906583451,0.9779077284016953,2585,2382,0,512,512,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0000.png,Te-noTr_0000.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0001.png,Te-noTr_0001.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,260,236,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0002.png,Te-noTr_0002.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,258,314,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0003.png,Te-noTr_0003.png,brain imaging within normal limits,1.0,1.0,0,0,1,259,225,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0004.png,Te-noTr_0004.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,262,224,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0005.png,Te-noTr_0005.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,260,314,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0006.png,Te-noTr_0006.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,253,278,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0007.png,Te-noTr_0007.png,no evidence of disease on brain MRI,1.0,1.0,0,0,1,236,236,20278921,30
+BTMRI,BTMRI,original,Te-noTr_0008.png,Te-noTr_0008.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,original,Te-noTr_0009.png,Te-noTr_0009.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0010.png,Te-no_0010.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,249,205,20279921,30
+BTMRI,BTMRI,original,Te-no_0011.png,Te-no_0011.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0012.png,Te-no_0012.png,MRI confirms absence of any abnormal growth,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0013.png,Te-no_0013.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,270,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0014.png,Te-no_0014.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,261,235,20279921,30
+BTMRI,BTMRI,original,Te-no_0015.png,Te-no_0015.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0016.png,Te-no_0016.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,218,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0017.png,Te-no_0017.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,236,212,20279921,30
+BTMRI,BTMRI,original,Te-no_0018.png,Te-no_0018.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0019.png,Te-no_0019.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,262,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0020.png,Te-no_0020.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0021.png,Te-no_0021.png,brain scan appears completely normal,1.0,1.0,0,0,1,231,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0022.png,Te-no_0022.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,290,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0023.png,Te-no_0023.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,original,Te-no_0024.png,Te-no_0024.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,234,209,20279921,30
+BTMRI,BTMRI,original,Te-no_0025.png,Te-no_0025.png,unremarkable brain scan with no visible pathology,1.0,1.0,0,0,1,217,208,20279921,30
+BTMRI,BTMRI,original,Te-no_0026.png,Te-no_0026.png,brain imaging within normal limits,1.0,1.0,0,0,1,228,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0027.png,Te-no_0027.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,295,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0028.png,Te-no_0028.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,234,234,20279921,30
+BTMRI,BTMRI,original,Te-no_0029.png,Te-no_0029.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0030.png,Te-no_0030.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,257,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0031.png,Te-no_0031.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,260,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0032.png,Te-no_0032.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,224,234,20279921,30
+BTMRI,BTMRI,original,Te-no_0033.png,Te-no_0033.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,213,227,20279921,30
+BTMRI,BTMRI,original,Te-no_0034.png,Te-no_0034.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,249,201,20279921,30
+BTMRI,BTMRI,original,Te-no_0035.png,Te-no_0035.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,263,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0036.png,Te-no_0036.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0037.png,Te-no_0037.png,no evidence of disease on brain MRI,1.0,1.0,0,0,1,227,235,20279921,30
+BTMRI,BTMRI,original,Te-no_0038.png,Te-no_0038.png,everything appears normal on the MRI scan,1.0,1.0,0,0,1,236,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0039.png,Te-no_0039.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,300,236,20279921,30
+BTMRI,BTMRI,original,Te-no_0040.png,Te-no_0040.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0041.png,Te-no_0041.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,original,Te-no_0042.png,Te-no_0042.png,brain scan free of lesions or masses,1.0,1.0,0,0,1,225,208,20280921,30
+BTMRI,BTMRI,original,Te-no_0043.png,Te-no_0043.png,MRI does not show any abnormal signals,1.0,1.0,0,0,1,214,205,20280921,30
+BTMRI,BTMRI,original,Te-no_0044.png,Te-no_0044.png,brain scan falls within normal variation,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0045.png,Te-no_0045.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0046.png,Te-no_0046.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,228,235,20280921,30
+BTMRI,BTMRI,original,Te-no_0047.png,Te-no_0047.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,218,234,20280921,30
+BTMRI,BTMRI,original,Te-no_0048.png,Te-no_0048.png,standard MRI with expected normal features,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0049.png,Te-no_0049.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,280,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0050.png,Te-no_0050.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0051.png,Te-no_0051.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,309,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0052.png,Te-no_0052.png,brain imaging results are within normal range,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0053.png,Te-no_0053.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0054.png,Te-no_0054.png,brain scan falls within normal variation,1.0,1.0,0,0,1,251,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0055.png,Te-no_0055.png,no evidence of disease on brain MRI,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0056.png,Te-no_0056.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0057.png,Te-no_0057.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,248,200,20280921,30
+BTMRI,BTMRI,original,Te-no_0058.png,Te-no_0058.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0059.png,Te-no_0059.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,225,207,20280921,30
+BTMRI,BTMRI,original,Te-no_0060.png,Te-no_0060.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,229,235,20280921,30
+BTMRI,BTMRI,original,Te-no_0061.png,Te-no_0061.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0062.png,Te-no_0062.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,262,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0063.png,Te-no_0063.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,243,200,20280921,30
+BTMRI,BTMRI,original,Te-no_0064.png,Te-no_0064.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,original,Te-no_0065.png,Te-no_0065.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,257,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0066.png,Te-no_0066.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,225,234,20280921,30
+BTMRI,BTMRI,original,Te-no_0067.png,Te-no_0067.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,260,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0068.png,Te-no_0068.png,a normal brain MRI scan with no signs of abnormality,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0069.png,Te-no_0069.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0070.png,Te-no_0070.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,236,236,20280921,30
+BTMRI,BTMRI,original,Te-no_0071.png,Te-no_0071.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,233,235,20280921,30
+BTMRI,BTMRI,original,Te-no_0072.png,Te-no_0072.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,231,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0073.png,Te-no_0073.png,brain imaging within normal limits,1.0,1.0,0,0,1,262,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0074.png,Te-no_0074.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,236,211,20281921,30
+BTMRI,BTMRI,original,Te-no_0075.png,Te-no_0075.png,a normal brain MRI scan with no signs of abnormality,1.0,1.0,0,0,1,290,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0076.png,Te-no_0076.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,229,235,20281921,30
+BTMRI,BTMRI,original,Te-no_0077.png,Te-no_0077.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,218,234,20281921,30
+BTMRI,BTMRI,original,Te-no_0078.png,Te-no_0078.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,226,233,20281921,30
+BTMRI,BTMRI,original,Te-no_0079.png,Te-no_0079.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,234,210,20281921,30
+BTMRI,BTMRI,original,Te-no_0080.png,Te-no_0080.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,275,220,20281921,30
+BTMRI,BTMRI,original,Te-no_0081.png,Te-no_0081.png,brain scan falls within normal variation,1.0,1.0,0,0,1,263,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0082.png,Te-no_0082.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,224,234,20281921,30
+BTMRI,BTMRI,original,Te-no_0083.png,Te-no_0083.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0084.png,Te-no_0084.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,260,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0085.png,Te-no_0085.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0086.png,Te-no_0086.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,295,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0087.png,Te-no_0087.png,standard MRI with expected normal features,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0088.png,Te-no_0088.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0089.png,Te-no_0089.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,234,218,20281921,30
+BTMRI,BTMRI,original,Te-no_0090.png,Te-no_0090.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,268,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0091.png,Te-no_0091.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,280,212,20281921,30
+BTMRI,BTMRI,original,Te-no_0092.png,Te-no_0092.png,MRI does not show any abnormal signals,1.0,1.0,0,0,1,300,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0093.png,Te-no_0093.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,243,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0094.png,Te-no_0094.png,stable and healthy brain imaging,1.0,1.0,0,0,1,315,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0095.png,Te-no_0095.png,brain scan shows complete normality,1.0,1.0,0,0,1,252,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0096.png,Te-no_0096.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0097.png,Te-no_0097.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,228,228,20281921,30
+BTMRI,BTMRI,original,Te-no_0098.png,Te-no_0098.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,236,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0099.png,Te-no_0099.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,208,233,20281921,30
+BTMRI,BTMRI,original,Te-no_0100.png,Te-no_0100.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,273,236,20281921,30
+BTMRI,BTMRI,original,Te-no_0101.png,Te-no_0101.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,351,321,20281921,30
+BTMRI,BTMRI,original,Te-no_0102.png,Te-no_0102.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,257,221,20281921,30
+BTMRI,BTMRI,original,Te-no_0103.png,Te-no_0103.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,252,222,20281921,30
+BTMRI,BTMRI,original,Te-no_0104.png,Te-no_0104.png,brain imaging within normal limits,1.0,1.0,0,0,1,251,236,20282921,30
+BTMRI,BTMRI,original,Te-no_0105.png,Te-no_0105.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,194,259,20282921,30
+BTMRI,BTMRI,original,Te-no_0106.png,Te-no_0106.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,530,380,20282921,30
+BTMRI,BTMRI,original,Te-no_0107.png,Te-no_0107.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0108.png,Te-no_0108.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,192,192,20282921,30
+BTMRI,BTMRI,original,Te-no_0109.png,Te-no_0109.png,MRI consistent with a healthy brain,1.0,1.0,0,0,1,251,201,20282921,30
+BTMRI,BTMRI,original,Te-no_0110.png,Te-no_0110.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,252,200,20282921,30
+BTMRI,BTMRI,original,Te-no_0111.png,Te-no_0111.png,brain scan appears completely normal,1.0,1.0,0,0,1,168,300,20282921,30
+BTMRI,BTMRI,original,Te-no_0112.png,Te-no_0112.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,183,275,20282921,30
+BTMRI,BTMRI,original,Te-no_0113.png,Te-no_0113.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,259,194,20282921,30
+BTMRI,BTMRI,original,Te-no_0114.png,Te-no_0114.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0115.png,Te-no_0115.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,original,Te-no_0116.png,Te-no_0116.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,original,Te-no_0117.png,Te-no_0117.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,231,218,20282921,30
+BTMRI,BTMRI,original,Te-no_0118.png,Te-no_0118.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,242,208,20282921,30
+BTMRI,BTMRI,original,Te-no_0119.png,Te-no_0119.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0120.png,Te-no_0120.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0121.png,Te-no_0121.png,no evidence of disease on brain MRI,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,original,Te-no_0122.png,Te-no_0122.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0123.png,Te-no_0123.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,442,441,20282921,30
+BTMRI,BTMRI,original,Te-no_0124.png,Te-no_0124.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0125.png,Te-no_0125.png,MRI does not show any abnormal signals,1.0,1.0,0,0,1,222,227,20282921,30
+BTMRI,BTMRI,original,Te-no_0126.png,Te-no_0126.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,original,Te-no_0127.png,Te-no_0127.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,262,227,20282921,30
+BTMRI,BTMRI,original,Te-no_0128.png,Te-no_0128.png,everything appears normal on the MRI scan,1.0,1.0,0,0,1,326,276,20282921,30
+BTMRI,BTMRI,original,Te-no_0129.png,Te-no_0129.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,417,428,20282921,30
+BTMRI,BTMRI,original,Te-no_0130.png,Te-no_0130.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,225,225,20282921,30
+BTMRI,BTMRI,original,Te-no_0131.png,Te-no_0131.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,217,232,20282921,30
+BTMRI,BTMRI,original,Te-no_0132.png,Te-no_0132.png,standard MRI with expected normal features,1.0,1.0,0,0,1,630,630,20282921,30
+BTMRI,BTMRI,original,Te-no_0133.png,Te-no_0133.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,361,642,20282921,30
+BTMRI,BTMRI,original,Te-no_0134.png,Te-no_0134.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,221,228,20282921,30
+BTMRI,BTMRI,original,Te-no_0135.png,Te-no_0135.png,brain scan shows complete normality,1.0,1.0,0,0,1,244,206,20282921,30
+BTMRI,BTMRI,original,Te-no_0136.png,Te-no_0136.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,442,442,20283921,30
+BTMRI,BTMRI,original,Te-no_0137.png,Te-no_0137.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,340,339,20283921,30
+BTMRI,BTMRI,original,Te-no_0138.png,Te-no_0138.png,routine MRI scan with no abnormal findings,1.0,1.0,0,0,1,454,442,20283921,30
+BTMRI,BTMRI,original,Te-no_0139.png,Te-no_0139.png,MRI confirms absence of any abnormal growth,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0140.png,Te-no_0140.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,449,359,20283921,30
+BTMRI,BTMRI,original,Te-no_0141.png,Te-no_0141.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0142.png,Te-no_0142.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,original,Te-no_0143.png,Te-no_0143.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,original,Te-no_0144.png,Te-no_0144.png,unremarkable brain scan with no visible pathology,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0145.png,Te-no_0145.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,original,Te-no_0146.png,Te-no_0146.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0147.png,Te-no_0147.png,brain scan falls within normal variation,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,original,Te-no_0148.png,Te-no_0148.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,201,173,20283921,30
+BTMRI,BTMRI,original,Te-no_0149.png,Te-no_0149.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0150.png,Te-no_0150.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,282,230,20283921,30
+BTMRI,BTMRI,original,Te-no_0151.png,Te-no_0151.png,brain scan appears completely normal,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0152.png,Te-no_0152.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,630,630,20283921,30
+BTMRI,BTMRI,original,Te-no_0153.png,Te-no_0153.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0154.png,Te-no_0154.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,442,441,20283921,30
+BTMRI,BTMRI,original,Te-no_0155.png,Te-no_0155.png,brain imaging results are within normal range,1.0,1.0,0,0,1,680,680,20283921,30
+BTMRI,BTMRI,original,Te-no_0156.png,Te-no_0156.png,brain scan falls within normal variation,1.0,1.0,0,0,1,444,468,20283921,30
+BTMRI,BTMRI,original,Te-no_0157.png,Te-no_0157.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,original,Te-no_0158.png,Te-no_0158.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,221,228,20283921,30
+BTMRI,BTMRI,original,Te-no_0159.png,Te-no_0159.png,everything appears normal on the MRI scan,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0160.png,Te-no_0160.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,original,Te-no_0161.png,Te-no_0161.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,201,173,20283921,30
+BTMRI,BTMRI,original,Te-no_0162.png,Te-no_0162.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,198,150,20283921,30
+BTMRI,BTMRI,original,Te-no_0163.png,Te-no_0163.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0164.png,Te-no_0164.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,222,227,20283921,30
+BTMRI,BTMRI,original,Te-no_0165.png,Te-no_0165.png,standard MRI with expected normal features,1.0,1.0,0,0,1,251,201,20283921,30
+BTMRI,BTMRI,original,Te-no_0166.png,Te-no_0166.png,brain imaging within normal limits,1.0,1.0,0,0,1,262,227,20283921,30
+BTMRI,BTMRI,original,Te-no_0167.png,Te-no_0167.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,225,225,20283921,30
+BTMRI,BTMRI,original,Te-no_0168.png,Te-no_0168.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0169.png,Te-no_0169.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,original,Te-no_0170.png,Te-no_0170.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,361,642,20284921,30
+BTMRI,BTMRI,original,Te-no_0171.png,Te-no_0171.png,brain imaging within normal limits,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,original,Te-no_0172.png,Te-no_0172.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0173.png,Te-no_0173.png,stable and healthy brain imaging,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,original,Te-no_0174.png,Te-no_0174.png,MRI confirms absence of any abnormal growth,1.0,1.0,0,0,1,400,393,20284921,30
+BTMRI,BTMRI,original,Te-no_0175.png,Te-no_0175.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,454,442,20284921,30
+BTMRI,BTMRI,original,Te-no_0176.png,Te-no_0176.png,MRI does not show any abnormal signals,1.0,1.0,0,0,1,262,227,20284921,30
+BTMRI,BTMRI,original,Te-no_0177.png,Te-no_0177.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,326,276,20284921,30
+BTMRI,BTMRI,original,Te-no_0178.png,Te-no_0178.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,192,192,20284921,30
+BTMRI,BTMRI,original,Te-no_0179.png,Te-no_0179.png,brain scan appears completely normal,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0180.png,Te-no_0180.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,original,Te-no_0181.png,Te-no_0181.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,280,420,20284921,30
+BTMRI,BTMRI,original,Te-no_0182.png,Te-no_0182.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,442,400,20284921,30
+BTMRI,BTMRI,original,Te-no_0183.png,Te-no_0183.png,normal neurological imaging with stable features,1.0,1.0,0,0,1,168,300,20284921,30
+BTMRI,BTMRI,original,Te-no_0184.png,Te-no_0184.png,a normal brain MRI scan with no signs of abnormality,1.0,1.0,0,0,1,183,275,20284921,30
+BTMRI,BTMRI,original,Te-no_0185.png,Te-no_0185.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,221,228,20284921,30
+BTMRI,BTMRI,original,Te-no_0186.png,Te-no_0186.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,259,194,20284921,30
+BTMRI,BTMRI,original,Te-no_0187.png,Te-no_0187.png,standard MRI with expected normal features,1.0,1.0,0,0,1,243,207,20284921,30
+BTMRI,BTMRI,original,Te-no_0188.png,Te-no_0188.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,214,235,20284921,30
+BTMRI,BTMRI,original,Te-no_0189.png,Te-no_0189.png,routine MRI scan with no abnormal findings,1.0,1.0,0,0,1,217,232,20284921,30
+BTMRI,BTMRI,original,Te-no_0190.png,Te-no_0190.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,234,215,20284921,30
+BTMRI,BTMRI,original,Te-no_0191.png,Te-no_0191.png,brain scan falls within normal variation,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0192.png,Te-no_0192.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0193.png,Te-no_0193.png,a normal brain MRI scan with no signs of abnormality,1.0,1.0,0,0,1,213,236,20284921,30
+BTMRI,BTMRI,original,Te-no_0194.png,Te-no_0194.png,standard MRI with expected normal features,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0195.png,Te-no_0195.png,brain scan appears completely normal,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0196.png,Te-no_0196.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,225,225,20284921,30
+BTMRI,BTMRI,original,Te-no_0197.png,Te-no_0197.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,630,630,20284921,30
+BTMRI,BTMRI,original,Te-no_0198.png,Te-no_0198.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,530,380,20284921,30
+BTMRI,BTMRI,original,Te-no_0199.png,Te-no_0199.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,222,227,20284921,30
+BTMRI,BTMRI,original,Te-no_0200.png,Te-no_0200.png,standard MRI with expected normal features,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,original,Te-no_0201.png,Te-no_0201.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,168,300,20285921,30
+BTMRI,BTMRI,original,Te-no_0202.png,Te-no_0202.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,original,Te-no_0203.png,Te-no_0203.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,original,Te-no_0204.png,Te-no_0204.png,a normal brain MRI scan with no signs of abnormality,1.0,1.0,0,0,1,214,235,20285921,30
+BTMRI,BTMRI,original,Te-no_0205.png,Te-no_0205.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,original,Te-no_0206.png,Te-no_0206.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,original,Te-no_0207.png,Te-no_0207.png,MRI confirms absence of any abnormal growth,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,original,Te-no_0208.png,Te-no_0208.png,stable and healthy brain imaging,1.0,1.0,0,0,1,252,200,20285921,30
+BTMRI,BTMRI,original,Te-no_0209.png,Te-no_0209.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,198,150,20285921,30
+BTMRI,BTMRI,original,Te-no_0210.png,Te-no_0210.png,brain imaging within normal limits,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,original,Te-no_0211.png,Te-no_0211.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,original,Te-no_0212.png,Te-no_0212.png,normal neurological imaging with stable features,1.0,1.0,0,0,1,417,428,20285921,30
+BTMRI,BTMRI,original,Te-no_0213.png,Te-no_0213.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,original,Te-no_0214.png,Te-no_0214.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,222,227,20285921,30
+BTMRI,BTMRI,original,Te-no_0215.png,Te-no_0215.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,251,201,20285921,30
+BTMRI,BTMRI,original,Te-no_0216.png,Te-no_0216.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,326,276,20285921,30
+BTMRI,BTMRI,original,Te-no_0217.png,Te-no_0217.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,630,630,20285921,30
+BTMRI,BTMRI,original,Te-no_0218.png,Te-no_0218.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,217,232,20285921,30
+BTMRI,BTMRI,original,Te-no_0219.png,Te-no_0219.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,225,225,20285921,30
+BTMRI,BTMRI,original,Te-no_0220.png,Te-no_0220.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,361,642,20285921,30
+BTMRI,BTMRI,original,Te-no_0221.png,Te-no_0221.png,stable and healthy brain imaging,1.0,1.0,0,0,1,280,420,20285921,30
+BTMRI,BTMRI,original,Te-no_0222.png,Te-no_0222.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,244,206,20285921,30
+BTMRI,BTMRI,original,Te-no_0223.png,Te-no_0223.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,442,442,20285921,30
+BTMRI,BTMRI,original,Te-no_0224.png,Te-no_0224.png,standard MRI with expected normal features,1.0,1.0,0,0,1,512,512,20285921,30
+BTMRI,BTMRI,original,Te-no_0225.png,Te-no_0225.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,680,680,20285921,30
+BTMRI,BTMRI,original,Te-no_0226.png,Te-no_0226.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,444,468,20285921,30
+BTMRI,BTMRI,original,Te-no_0227.png,Te-no_0227.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,449,359,20285921,30
+BTMRI,BTMRI,original,Te-no_0228.png,Te-no_0228.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,393,350,20285921,30
+BTMRI,BTMRI,original,Te-no_0229.png,Te-no_0229.png,routine MRI scan with no abnormal findings,1.0,1.0,0,0,1,248,208,20285921,30
+BTMRI,BTMRI,original,Te-no_0230.png,Te-no_0230.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,250,201,20285921,30
+BTMRI,BTMRI,original,Te-no_0231.png,Te-no_0231.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,257,196,20285921,30
+BTMRI,BTMRI,original,Te-no_0232.png,Te-no_0232.png,everything appears normal on the MRI scan,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,original,Te-no_0233.png,Te-no_0233.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,original,Te-no_0234.png,Te-no_0234.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,361,642,20286921,30
+BTMRI,BTMRI,original,Te-no_0235.png,Te-no_0235.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,original,Te-no_0236.png,Te-no_0236.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,244,206,20286921,30
+BTMRI,BTMRI,original,Te-no_0237.png,Te-no_0237.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,282,230,20286921,30
+BTMRI,BTMRI,original,Te-no_0238.png,Te-no_0238.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,262,227,20286921,30
+BTMRI,BTMRI,original,Te-no_0239.png,Te-no_0239.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,original,Te-no_0240.png,Te-no_0240.png,stable and healthy brain imaging,1.0,1.0,0,0,1,217,232,20286921,30
+BTMRI,BTMRI,original,Te-no_0241.png,Te-no_0241.png,brain imaging within normal limits,1.0,1.0,0,0,1,417,428,20286921,30
+BTMRI,BTMRI,original,Te-no_0242.png,Te-no_0242.png,brain imaging within normal limits,1.0,1.0,0,0,1,361,642,20286921,30
+BTMRI,BTMRI,original,Te-no_0243.png,Te-no_0243.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,280,420,20286921,30
+BTMRI,BTMRI,original,Te-no_0244.png,Te-no_0244.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,original,Te-no_0245.png,Te-no_0245.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,442,442,20286921,30
+BTMRI,BTMRI,original,Te-no_0246.png,Te-no_0246.png,brain scan free of lesions or masses,1.0,1.0,0,0,1,400,393,20286921,30
+BTMRI,BTMRI,original,Te-no_0247.png,Te-no_0247.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,454,442,20286921,30
+BTMRI,BTMRI,original,Te-no_0248.png,Te-no_0248.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,449,359,20286921,30
+BTMRI,BTMRI,original,Te-no_0249.png,Te-no_0249.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,221,228,20286921,30
+BTMRI,BTMRI,original,Te-no_0250.png,Te-no_0250.png,no evidence of disease on brain MRI,1.0,1.0,0,0,1,252,200,20286921,30
+BTMRI,BTMRI,original,Te-no_0251.png,Te-no_0251.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,234,215,20286921,30
+BTMRI,BTMRI,original,Te-no_0252.png,Te-no_0252.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,198,150,20286921,30
+BTMRI,BTMRI,original,Te-no_0253.png,Te-no_0253.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,original,Te-no_0254.png,Te-no_0254.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,192,192,20286921,30
+BTMRI,BTMRI,original,Te-no_0255.png,Te-no_0255.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,original,Te-no_0256.png,Te-no_0256.png,brain imaging within normal limits,1.0,1.0,0,0,1,630,630,20286921,30
+BTMRI,BTMRI,original,Te-no_0257.png,Te-no_0257.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,231,218,20286921,30
+BTMRI,BTMRI,original,Te-no_0258.png,Te-no_0258.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,original,Te-no_0259.png,Te-no_0259.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,222,227,20286921,30
+BTMRI,BTMRI,original,Te-no_0260.png,Te-no_0260.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,444,468,20286921,30
+BTMRI,BTMRI,original,Te-no_0261.png,Te-no_0261.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,201,173,20286921,30
+BTMRI,BTMRI,original,Te-no_0262.png,Te-no_0262.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,326,276,20286921,30
+BTMRI,BTMRI,original,Te-no_0263.png,Te-no_0263.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,225,225,20286921,30
+BTMRI,BTMRI,original,Te-no_0264.png,Te-no_0264.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,original,Te-no_0265.png,Te-no_0265.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,original,Te-no_0266.png,Te-no_0266.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,442,400,20287921,30
+BTMRI,BTMRI,original,Te-no_0267.png,Te-no_0267.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,512,512,20287921,30
+BTMRI,BTMRI,original,Te-no_0268.png,Te-no_0268.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,454,442,20287921,30
+BTMRI,BTMRI,original,Te-no_0269.png,Te-no_0269.png,no irregularities detected on MRI scan,1.0,1.0,0,0,1,630,630,20287921,30
+BTMRI,BTMRI,original,Te-no_0270.png,Te-no_0270.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,original,Te-no_0271.png,Te-no_0271.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,original,Te-no_0272.png,Te-no_0272.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,original,Te-no_0273.png,Te-no_0273.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,original,Te-no_0274.png,Te-no_0274.png,brain scan appears completely normal,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,original,Te-no_0275.png,Te-no_0275.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,original,Te-no_0276.png,Te-no_0276.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,417,428,20287921,30
+BTMRI,BTMRI,original,Te-no_0277.png,Te-no_0277.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,201,173,20287921,30
+BTMRI,BTMRI,original,Te-no_0278.png,Te-no_0278.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,221,228,20287921,30
+BTMRI,BTMRI,original,Te-no_0279.png,Te-no_0279.png,brain imaging within normal limits,1.0,1.0,0,0,1,234,215,20287921,30
+BTMRI,BTMRI,original,Te-no_0280.png,Te-no_0280.png,MRI confirms absence of any abnormal growth,1.0,1.0,0,0,1,252,200,20287921,30
+BTMRI,BTMRI,original,Te-no_0281.png,Te-no_0281.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,198,150,20287921,30
+BTMRI,BTMRI,original,Te-no_0282.png,Te-no_0282.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,original,Te-no_0283.png,Te-no_0283.png,brain scan falls within normal variation,1.0,1.0,0,0,1,168,300,20287921,30
+BTMRI,BTMRI,original,Te-no_0284.png,Te-no_0284.png,brain scan appears completely normal,1.0,1.0,0,0,1,222,227,20287921,30
+BTMRI,BTMRI,original,Te-no_0285.png,Te-no_0285.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,251,201,20287921,30
+BTMRI,BTMRI,original,Te-no_0286.png,Te-no_0286.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,original,Te-no_0287.png,Te-no_0287.png,brain scan free of lesions or masses,1.0,1.0,0,0,1,326,276,20287921,30
+BTMRI,BTMRI,original,Te-no_0288.png,Te-no_0288.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,217,232,20287921,30
+BTMRI,BTMRI,original,Te-no_0289.png,Te-no_0289.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,236,214,20287921,30
+BTMRI,BTMRI,original,Te-no_0290.png,Te-no_0290.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,361,642,20287921,30
+BTMRI,BTMRI,original,Te-no_0291.png,Te-no_0291.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,original,Te-no_0292.png,Te-no_0292.png,brain scan appears completely normal,1.0,1.0,0,0,1,400,393,20287921,30
+BTMRI,BTMRI,original,Te-no_0293.png,Te-no_0293.png,no indication of pathology on MRI review,1.0,1.0,0,0,1,449,359,20287921,30
+BTMRI,BTMRI,original,Te-no_0294.png,Te-no_0294.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,262,227,20287921,30
+BTMRI,BTMRI,original,Te-no_0295.png,Te-no_0295.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,225,225,20287921,30
+BTMRI,BTMRI,original,Te-no_0296.png,Te-no_0296.png,unremarkable brain scan with no visible pathology,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,original,Te-no_0297.png,Te-no_0297.png,MRI indicates a healthy and intact brain,1.0,1.0,0,0,1,540,504,20288921,30
+BTMRI,BTMRI,original,Te-no_0298.png,Te-no_0298.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,244,206,20288921,30
+BTMRI,BTMRI,original,Te-no_0299.png,Te-no_0299.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,original,Te-no_0300.png,Te-no_0300.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,original,Te-no_0301.png,Te-no_0301.png,healthy brain MRI with no suspicious findings,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,original,Te-no_0302.png,Te-no_0302.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,217,232,20288921,30
+BTMRI,BTMRI,original,Te-no_0303.png,Te-no_0303.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,original,Te-no_0304.png,Te-no_0304.png,stable and healthy brain imaging,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,original,Te-no_0305.png,Te-no_0305.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,252,200,20288921,30
+BTMRI,BTMRI,original,Te-no_0306.png,Te-no_0306.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,198,150,20288921,30
+BTMRI,BTMRI,original,Te-no_0307.png,Te-no_0307.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,original,Te-no_0308.png,Te-no_0308.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,168,300,20288921,30
+BTMRI,BTMRI,original,Te-no_0309.png,Te-no_0309.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,original,Te-no_0310.png,Te-no_0310.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,222,227,20288921,30
+BTMRI,BTMRI,original,Te-no_0311.png,Te-no_0311.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,201,173,20288921,30
+BTMRI,BTMRI,original,Te-no_0312.png,Te-no_0312.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,183,275,20288921,30
+BTMRI,BTMRI,original,Te-no_0313.png,Te-no_0313.png,brain scan free of lesions or masses,1.0,1.0,0,0,1,630,630,20288921,30
+BTMRI,BTMRI,original,Te-no_0314.png,Te-no_0314.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,original,Te-no_0315.png,Te-no_0315.png,routine MRI scan with no abnormal findings,1.0,1.0,0,0,1,243,207,20288921,30
+BTMRI,BTMRI,original,Te-no_0316.png,Te-no_0316.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,original,Te-no_0317.png,Te-no_0317.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,234,215,20288921,30
+BTMRI,BTMRI,original,Te-no_0318.png,Te-no_0318.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,original,Te-no_0319.png,Te-no_0319.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,221,228,20288921,30
+BTMRI,BTMRI,original,Te-no_0320.png,Te-no_0320.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,225,225,20288921,30
+BTMRI,BTMRI,original,Te-no_0321.png,Te-no_0321.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,474,356,20288921,30
+BTMRI,BTMRI,original,Te-no_0322.png,Te-no_0322.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,530,380,20288921,30
+BTMRI,BTMRI,original,Te-no_0323.png,Te-no_0323.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,442,400,20288921,30
+BTMRI,BTMRI,original,Te-no_0324.png,Te-no_0324.png,brain imaging within normal limits,1.0,1.0,0,0,1,197,177,20288921,30
+BTMRI,BTMRI,original,Te-no_0325.png,Te-no_0325.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,259,194,20288921,30
+BTMRI,BTMRI,original,Te-no_0326.png,Te-no_0326.png,standard MRI with expected normal features,1.0,1.0,0,0,1,417,428,20288921,30
+BTMRI,BTMRI,original,Te-no_0327.png,Te-no_0327.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,231,218,20288921,30
+BTMRI,BTMRI,original,Te-no_0328.png,Te-no_0328.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,242,208,20289921,30
+BTMRI,BTMRI,original,Te-no_0329.png,Te-no_0329.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,251,201,20289921,30
+BTMRI,BTMRI,original,Te-no_0330.png,Te-no_0330.png,non-contrast MRI revealing normal results,1.0,1.0,0,0,1,221,228,20289921,30
+BTMRI,BTMRI,original,Te-no_0331.png,Te-no_0331.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,168,300,20289921,30
+BTMRI,BTMRI,original,Te-no_0332.png,Te-no_0332.png,no signs of tumor or lesion in this brain MRI,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,original,Te-no_0333.png,Te-no_0333.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,417,428,20289921,30
+BTMRI,BTMRI,original,Te-no_0334.png,Te-no_0334.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,183,275,20289921,30
+BTMRI,BTMRI,original,Te-no_0335.png,Te-no_0335.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,221,228,20289921,30
+BTMRI,BTMRI,original,Te-no_0336.png,Te-no_0336.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,243,207,20289921,30
+BTMRI,BTMRI,original,Te-no_0337.png,Te-no_0337.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,252,200,20289921,30
+BTMRI,BTMRI,original,Te-no_0338.png,Te-no_0338.png,clear and symmetrical brain scan,1.0,1.0,0,0,1,234,215,20289921,30
+BTMRI,BTMRI,original,Te-no_0339.png,Te-no_0339.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,original,Te-no_0340.png,Te-no_0340.png,brain scan appears completely normal,1.0,1.0,0,0,1,449,359,20289921,30
+BTMRI,BTMRI,original,Te-no_0341.png,Te-no_0341.png,brain scan free of lesions or masses,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,original,Te-no_0342.png,Te-no_0342.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,530,380,20289921,30
+BTMRI,BTMRI,original,Te-no_0343.png,Te-no_0343.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,222,227,20289921,30
+BTMRI,BTMRI,original,Te-no_0344.png,Te-no_0344.png,brain scan shows complete normality,1.0,1.0,0,0,1,238,212,20289921,30
+BTMRI,BTMRI,original,Te-no_0345.png,Te-no_0345.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,250,201,20289921,30
+BTMRI,BTMRI,original,Te-no_0346.png,Te-no_0346.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,217,232,20289921,30
+BTMRI,BTMRI,original,Te-no_0347.png,Te-no_0347.png,uncomplicated and clear MRI results,1.0,1.0,0,0,1,361,642,20289921,30
+BTMRI,BTMRI,original,Te-no_0348.png,Te-no_0348.png,MRI shows no evidence of tumor or structural changes,1.0,1.0,0,0,1,442,442,20289921,30
+BTMRI,BTMRI,original,Te-no_0349.png,Te-no_0349.png,brain imaging within normal limits,1.0,1.0,0,0,1,400,393,20289921,30
+BTMRI,BTMRI,original,Te-no_0350.png,Te-no_0350.png,normal gray and white matter distribution on MRI,1.0,1.0,0,0,1,238,212,20289921,30
+BTMRI,BTMRI,original,Te-no_0351.png,Te-no_0351.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,244,206,20289921,30
+BTMRI,BTMRI,original,Te-no_0352.png,Te-no_0352.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,original,Te-no_0353.png,Te-no_0353.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,236,214,20289921,30
+BTMRI,BTMRI,original,Te-no_0354.png,Te-no_0354.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,original,Te-no_0355.png,Te-no_0355.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,original,Te-no_0356.png,Te-no_0356.png,brain scan free of lesions or masses,1.0,1.0,0,0,1,262,227,20289921,30
+BTMRI,BTMRI,original,Te-no_0357.png,Te-no_0357.png,no focal or diffuse abnormalities observed,1.0,1.0,0,0,1,250,201,20289921,30
+BTMRI,BTMRI,original,Te-no_0358.png,Te-no_0358.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,225,225,20289921,30
+BTMRI,BTMRI,original,Te-no_0359.png,Te-no_0359.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,540,504,20289921,30
+BTMRI,BTMRI,original,Te-no_0360.png,Te-no_0360.png,brain imaging within normal limits,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,original,Te-no_0361.png,Te-no_0361.png,no clinical or radiological concerns evident,1.0,1.0,0,0,1,512,512,20290921,30
+BTMRI,BTMRI,original,Te-no_0362.png,Te-no_0362.png,normal brain structures seen throughout the scan,1.0,1.0,0,0,1,444,468,20290921,30
+BTMRI,BTMRI,original,Te-no_0363.png,Te-no_0363.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,original,Te-no_0364.png,Te-no_0364.png,MRI confirms absence of any abnormal growth,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,original,Te-no_0365.png,Te-no_0365.png,clean MRI scan showing no deviations from normal,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,original,Te-no_0366.png,Te-no_0366.png,no visible masses or distortions in this brain scan,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,original,Te-no_0367.png,Te-no_0367.png,healthy brain function suggested by imaging,1.0,1.0,0,0,1,449,359,20290921,30
+BTMRI,BTMRI,original,Te-no_0368.png,Te-no_0368.png,radiological findings indicate no concerns,1.0,1.0,0,0,1,198,150,20290921,30
+BTMRI,BTMRI,original,Te-no_0369.png,Te-no_0369.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,original,Te-no_0370.png,Te-no_0370.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,192,192,20290921,30
+BTMRI,BTMRI,original,Te-no_0371.png,Te-no_0371.png,clear structural integrity of the brain on MRI,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,original,Te-no_0372.png,Te-no_0372.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,221,228,20290921,30
+BTMRI,BTMRI,original,Te-no_0373.png,Te-no_0373.png,MRI does not show any abnormal signals,1.0,1.0,0,0,1,417,428,20290921,30
+BTMRI,BTMRI,original,Te-no_0374.png,Te-no_0374.png,no evidence of disease on brain MRI,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,original,Te-no_0375.png,Te-no_0375.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,244,206,20290921,30
+BTMRI,BTMRI,original,Te-no_0376.png,Te-no_0376.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,242,208,20290921,30
+BTMRI,BTMRI,original,Te-no_0377.png,Te-no_0377.png,well-preserved brain structure with no anomalies,1.0,1.0,0,0,1,262,227,20290921,30
+BTMRI,BTMRI,original,Te-no_0378.png,Te-no_0378.png,overall impression: normal brain MRI,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,original,Te-no_0379.png,Te-no_0379.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,442,442,20290921,30
+BTMRI,BTMRI,original,Te-no_0380.png,Te-no_0380.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,540,504,20290921,30
+BTMRI,BTMRI,original,Te-no_0381.png,Te-no_0381.png,structurally normal brain observed on MRI,1.0,1.0,0,0,1,630,630,20290921,30
+BTMRI,BTMRI,original,Te-no_0382.png,Te-no_0382.png,routine MRI scan with no abnormal findings,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,original,Te-no_0383.png,Te-no_0383.png,nothing abnormal detected on brain imaging,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,original,Te-no_0384.png,Te-no_0384.png,brain scan demonstrates normal morphology,1.0,1.0,0,0,1,217,232,20290921,30
+BTMRI,BTMRI,original,Te-no_0385.png,Te-no_0385.png,standard MRI with expected normal features,1.0,1.0,0,0,1,231,218,20290921,30
+BTMRI,BTMRI,original,Te-no_0386.png,Te-no_0386.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,original,Te-no_0387.png,Te-no_0387.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,225,225,20290921,30
+BTMRI,BTMRI,original,Te-no_0388.png,Te-no_0388.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,168,300,20290921,30
+BTMRI,BTMRI,original,Te-no_0389.png,Te-no_0389.png,healthy neuroanatomy visualized on MRI,1.0,1.0,0,0,1,222,227,20290921,30
+BTMRI,BTMRI,original,Te-no_0390.png,Te-no_0390.png,MRI shows normal brain signal intensity,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,original,Te-no_0391.png,Te-no_0391.png,brain scan appears completely normal,1.0,1.0,0,0,1,251,201,20290921,30
+BTMRI,BTMRI,original,Te-no_0392.png,Te-no_0392.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,168,300,20291921,30
+BTMRI,BTMRI,original,Te-no_0393.png,Te-no_0393.png,scan shows no evidence of neurological disorder,1.0,1.0,0,0,1,183,275,20291921,30
+BTMRI,BTMRI,original,Te-no_0394.png,Te-no_0394.png,a normal brain MRI scan with no signs of abnormality,1.0,1.0,0,0,1,259,194,20291921,30
+BTMRI,BTMRI,original,Te-no_0395.png,Te-no_0395.png,brain scan is free of any abnormalities,1.0,1.0,0,0,1,243,207,20291921,30
+BTMRI,BTMRI,original,Te-no_0396.png,Te-no_0396.png,typical brain appearance with no concerning features,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,original,Te-no_0397.png,Te-no_0397.png,neuroimaging shows no cause for concern,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,original,Te-no_0398.png,Te-no_0398.png,clear brain MRI with unremarkable findings,1.0,1.0,0,0,1,231,218,20291921,30
+BTMRI,BTMRI,original,Te-no_0399.png,Te-no_0399.png,normal imaging findings with no clinical concern,1.0,1.0,0,0,1,242,208,20291921,30
+BTMRI,BTMRI,original,Te-no_0400.png,Te-no_0400.png,brain scan shows complete normality,1.0,1.0,0,0,1,252,200,20291921,30
+BTMRI,BTMRI,original,Te-no_0401.png,Te-no_0401.png,stable and healthy brain imaging,1.0,1.0,0,0,1,213,236,20291921,30
+BTMRI,BTMRI,original,Te-no_0402.png,Te-no_0402.png,standard MRI revealing normal brain anatomy,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,original,Te-no_0403.png,Te-no_0403.png,no enhancement or unusual findings present,1.0,1.0,0,0,1,225,225,20291921,30
+BTMRI,BTMRI,original,Te-no_0404.png,Te-no_0404.png,no abnormalities detected in this MRI scan,1.0,1.0,0,0,1,168,300,20291921,30

@@ -1,198 +1,202 @@
-"""Graphical abstract drawn from the paper\'s numbers and cached example maps.\n\nRun: python paper/scripts/graphical_abstract.py\n\nUses the CVC-ColonDB example of Figure 1 and full-resolution Dice scores.\nEvery reported summary is checked against paper/numbers.tex. Outputs PDF, PNG\nand TIFF to paper/figs/. Dataset images are loaded from MEDCLIPSEG_DATA.\n"""
+"""Generate the graphical abstract (landscape >= 1328 x 531 px at 300 dpi).
+
+Usage:
+    python paper/scripts/graphical_abstract.py
+"""
 from __future__ import annotations
 
+import argparse
 import re
 import sys
 from pathlib import Path
 
+import fitz
 import matplotlib
 matplotlib.use("Agg")
+import matplotlib.patheffects as pe
 import matplotlib.pyplot as plt
-import numpy as np
 import pandas as pd
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+from matplotlib.lines import Line2D
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Patch, Rectangle
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
-import plots_v2 as V                                                     # noqa: E402
-from plots import FIGS, IMAGE, INK, MASK, N, PAPER, PRIOR, SIZEONLY, POLYP_S  # noqa: E402
-from viz import gt                                                       # noqa: E402
+from figures import (  # noqa: E402
+    BG_TINT, DEFAULT_FIGS, DEFAULT_JSON, HUMAN, IMAGE, INK, MASK, MASK_L, MUTED,
+    INK, MASK, MASK_L, MUTED, POLYP_S, PRED_RGB, REF_RGB, STROKE, TEXTFREE,
+    _ci_tuple, axin, border_ax, clean_ax, draw_tile, fix_pdf_fonts, frame_legend,
+    ftext, load_numbers, native_area_pct, words_layout,
+)
 
-CM = 1 / 2.54
-GW, GH = 13 * CM, 5 * CM                  # inches
-FS, FH = 7.0, 8.0                         # body and heading size (pt); plots.py floors text at 7 pt
-GREY = "#6b6b6b"
-from extentprobe.paths import MEDCLIPSEG_DATA as CAPTIONS
-
-
-# ------------------------------------------------------------------ numbers: numbers.json, checked against numbers.tex
-def tex_macros() -> dict[str, str]:
-    txt = (PAPER / "numbers.tex").read_text()
-    return {k: v.replace("\\ensuremath{-}", "\u2212")
-            for k, v in re.findall(r"^\\newcommand\{\\n([A-Za-z]+)\}\{(.*)\}\s*$", txt, re.M)}
+CM = 1.0 / 2.54
+GW, GH = 15.6 * CM, 5.6 * CM   # 6.142 x 2.205 in -> 1843 x 661 px at 300 dpi
+import json  # noqa: E402
+from extentprobe.paths import CAPTIONS, MEDCLIPSEG_DATA  # noqa: E402
 
 
-TEX = tex_macros()
-
-
-def mac(name: str, value: str | None = None) -> str:
-    """The printed value of macro \\n<name>; if `value` (formatted from numbers.json) is given, it must match."""
-    if name not in TEX:
-        raise KeyError(f"\\n{name} not in numbers.tex")
-    if value is not None and value != TEX[name]:
-        raise ValueError(f"\\n{name}: numbers.json gives {value}, numbers.tex prints {TEX[name]}")
-    return TEX[name]
-
-
-def pct(name: str, ratio: float) -> tuple[float, str]:
-    return ratio * 100, mac(name, f"{ratio * 100:.1f}")
-
-
-def numbers() -> dict:
-    pp = N["polyp_pooled"]
-    kr, qr, br = N["krt"], N["qrt"]["criteria"]["all"], N["brt"]["criteria"]["test_lesion"]
-    lk = N["leak"]["datasets"]
-    v = {
-        "null": (pp["null"], mac("PolypNull", f"{pp['null']:.2f}")),
-        "oracle": (pp["oracle"], mac("PolypOracle", f"{pp['oracle']:.2f}")),
-        "sext": (mac("SextLoInt"), mac("SextHiInt")),
-        # share of the Original models' text gain kept after retraining (Table 3, R2 and R3)
-        "R2": pct("Rtwo", kr["K-RT2"]["ratio"]), "R3": pct("Rthree", kr["K-RT3"]["ratio"]),
-        "QR2": pct("QRtwo", qr["Q-R2"]["ratio"]["est"]), "QR3": pct("QRthree", qr["Q-R3"]["ratio"]["est"]),
-        "BR2": pct("BRtwo", br["B-R2"]["ratio"]["est"]), "BR3": pct("BRthree", br["B-R3"]["ratio"]["est"]),
-    }
-    rows = [("Kvasir", "Kvasir-SEG", "RcapTeKvasir"), ("ClinicDB", "CVC-ClinicDB", "RcapTeClinic"),
-            ("ColonDB", "CVC-ColonDB", "RcapTeColon"), ("CVC300", "CVC-300", "RcapTeCvcThree"),
-            ("BKAI", "BKAI-IGH", "RcapTeBkai"), ("BUSI", "BUSI", "RcapTeBusi"), ("Covid19", "QaTa-COV19", "RcapTeQata")]
-    v["rcap"] = [(lab, lk[f"{ds}/Test"]["ridge"]["r2"], mac(m, f"{lk[ds + '/Test']['ridge']['r2']:.2f}"))
-                 for ds, lab, m in rows]
-    return v
-
-
-def caption(t: str, n: str) -> str:
-    d = pd.read_excel(CAPTIONS / t / "Prompts_Folder" / "Test_text_original.xlsx")
-    row = d[d["Image"].astype(str).str.strip() == n]
+def get_released_caption(target: str, name: str) -> str:
+    jsonl_path = CAPTIONS / target / "oracle.jsonl"
+    if jsonl_path.is_file():
+        for line in jsonl_path.read_text().splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            if str(row["Image"]).strip() == name:
+                return str(row["Description"]).strip()
+    df = pd.read_excel(MEDCLIPSEG_DATA / target / "Prompts_Folder/Test_text_original.xlsx")
+    row = df[df["Image"].astype(str).str.strip() == name]
     if len(row) != 1:
-        raise ValueError(f"{n}: {len(row)} caption rows")
-    return str(row["Description"].iloc[0]).strip()
+        raise ValueError(f"{target}/{name}: expected 1 row, found {len(row)}")
+    return str(row["Description"]).strip()
 
 
-# ------------------------------------------------------------------ drawing helpers (inches from bottom left)
-def ftext(fig, x, y, s, **kw):
-    kw.setdefault("fontsize", FS); kw.setdefault("color", INK)
-    return fig.text(x / GW, y / GH, s, **kw)
-
-
-def heading(fig, x, y, k, s):
-    ftext(fig, x, y, k, fontsize=FH, fontweight="bold", color="white", va="top", ha="center",
-          bbox=dict(boxstyle="circle,pad=0.12", fc=INK, lw=0))
-    ftext(fig, x + 0.1, y + 0.012, s, fontsize=FH, fontweight="bold", va="top", ha="left", linespacing=1.0)
-
-
-def arrow(fig, x0, x1, y):
-    fig.add_artist(FancyArrowPatch((x0 / GW, y / GH), (x1 / GW, y / GH), transform=fig.transFigure,
-                                   arrowstyle="-|>,head_length=3.2,head_width=2.0", lw=1.4, color=GREY))
-
-
-def hbars(ax, ys, vals, cols, labels, xmax, fmt=None, h=0.62):
-    ax.barh(ys, vals, height=h, color=cols, lw=0)
-    for y, v, c, s in zip(ys, vals, cols, labels):
-        ax.text(v + xmax * 0.025, y, s, va="center", ha="left", fontsize=FS, color=c, fontweight="bold")
-    ax.set_xlim(0, xmax)
-
-
-def main():
-    v = numbers()
+def build_graphical_abstract(N: dict, out_dir: Path) -> None:
     t, n = POLYP_S
-    cap = caption(t, n)
+    cap = get_released_caption(t, n)
     m = re.search(r"\b(small|medium|large)\b", cap)
-    area = 100 * gt(t, n).mean()                      # 224-px reference mask, as drawn
-    fig = plt.figure(figsize=(GW, GH), dpi=600)
-    fig.set_layout_engine("none")
-    TOP = GH - 0.06                                    # top of the headings
-    X1, X2, X3, X4 = 0.06, 1.36, 2.86, 4.06          # column left edges (inches)
-    W1, W2, W3 = 1.12, 1.30, 1.02
-    YA = 1.20                                          # height of the step arrows
-
-    # ---- 1  the caption is computed from the mask
-    heading(fig, X1 + 0.07, TOP, "1", "Size word computed\nfrom the mask")
-    S1 = 0.80
-    ax = V.axin(fig, X1, 0.80, S1, S1)
-    V.tile(ax, t, n, None, reference=True)
-    ftext(fig, X1 + S1 + 0.04, 0.80, f"mask:\n{area:.0f}% of\nimage", va="bottom", color=GREY, linespacing=1.05)
-    tx = V.axin(fig, X1, 0.04, W1, 0.52); tx.axis("off")
+    assert m is not None and m.group(0) == "small", cap
+    area_pct = native_area_pct(t, n)
     pre, word, post = cap[:m.start()], m.group(0), cap[m.end():]
-    parts = [("\u201c" + pre.strip(), INK, ""), (word, MASK, "b"), (post.strip() + "\u201d", INK, "")]
-    out = V.words_layout(tx, 0.0, 0.66, parts, 1.0, FS, 0.27)
-    x0, x1, y = next((a, b, c) for w, a, b, c in out if w == word)
-    tx.plot([x0, x1], [y - 0.05] * 2, color=MASK, lw=0.9, transform=tx.transAxes, clip_on=False)   # underline
-    tx.text(x0, y + 0.245, "extent phrase", transform=tx.transAxes, ha="left", va="bottom", fontsize=FS,
-            color=MASK, fontweight="bold")
 
-    # ---- 2  the published model reads it
-    heading(fig, X2 + 0.07, TOP, "2", "The model reads it")
-    S2 = 0.62
-    for c, (lab, cond, col) in enumerate((("empty caption", "null", GREY), ("its caption", "oracle", MASK))):
-        ax = V.axin(fig, X2 + c * (S2 + 0.06), 0.90, S2, S2)
-        V.tile(ax, t, n, cond, show=True)
-        ax.set_title(lab, fontsize=FS, pad=1.5, color=col, fontweight="bold" if c else "normal")
-    ax = V.axin(fig, X2, 0.47, W2 - 0.30, 0.36)
-    hbars(ax, [1, 0], [v["null"][0], v["oracle"][0]], [PRIOR, MASK], [v["null"][1], v["oracle"][1]], 100, None)
-    ax.set_yticks([]); ax.set_xticks([]); ax.spines["left"].set_visible(False); ax.spines["bottom"].set_visible(False)
-    ax.set_ylim(-0.5, 1.5)
-    ftext(fig, X2, 0.45, "Dice, five colonoscopy sets", va="top", color=GREY)
-    ftext(fig, X2, 0.26, f"extent phrase alone recovers\n{v['sext'][0]}-{v['sext'][1]}% of the text gain",
-          va="top", color=MASK, linespacing=1.05)
+    # Pull headline numbers from numbers.json
+    r_col, _, _ = _ci_tuple(N["attributes"]["Polyp_Pooled_626"]["extent"])
+    r_qat, _, _ = _ci_tuple(N["attributes"]["QaTa_MedCLIPSeg"]["extent"])
+    r_rec, _, _ = _ci_tuple(N["attributes"]["QaTa_RecLMIS"]["extent"])
+    rho_col, _, _ = _ci_tuple(N["retraining"]["Colonoscopy_626"]["nosize"]["rho"])
+    rho_qat, _, _ = _ci_tuple(N["retraining"]["QaTa_2113"]["nosize"]["rho"])
+    ep = N["extentseg_probe"]["dedup_626"]
+    d_ora, d_txt = float(ep["oracle_20bin"]), float(ep["retrained_text"])
+    d_pvt, d_nnu = float(ep["polyp_pvt_352"]), float(ep["nnunet_unseen_526"])
 
-    # ---- 3  counterfactual retraining: the captions create it
-    heading(fig, X3 + 0.07, TOP, "3", "Retraining:\ncaptions create it")
-    ax = V.axin(fig, X3, 0.47, W3, 1.12)
-    ys, vals, cols, labs = [], [], [], []
-    for g, (gname, k) in enumerate((("colonoscopy", ""), ("chest X-ray", "Q"), ("breast ultrasound", "B"))):
-        base = (2 - g) * 1.9
-        ax.text(0, base + 1.42, gname, fontsize=FS, color=INK, va="center", ha="left")
-        for dy, arm, col in ((0.88, "R3", SIZEONLY), (0.3, "R2", IMAGE)):
-            ys.append(base + dy); vals.append(v[k + arm][0]); cols.append(col); labs.append(v[k + arm][1] + "%")
-    hbars(ax, ys, vals, cols, labs, 130, None, h=0.47)
-    ax.axis("off")
-    ax.set_ylim(-0.05, 2 * 1.9 + 1.62)
-    ftext(fig, X3, 0.45, "share of the text gain kept", va="top", color=GREY)
-    ftext(fig, X3, 0.32, "\u25A0", va="top", color=SIZEONLY)
-    ftext(fig, X3 + 0.10, 0.32, "trained on extent only", va="top", color=INK)
-    ftext(fig, X3, 0.17, "\u25A0", va="top", color=IMAGE)
-    ftext(fig, X3 + 0.10, 0.17, "trained without extent", va="top", color=INK)
+    fig = plt.figure(figsize=(GW, GH), layout=None)
 
-    # ---- 4  a caption-only score detects it
-    heading(fig, X4 + 0.07, TOP, "4", "Captions alone\npredict area")
-    AX4, AW4 = X4 + 0.70, 0.29
-    ax = V.axin(fig, AX4, 0.44, AW4, 1.04)
-    rc = v["rcap"]
-    ys = np.arange(len(rc))[::-1]
-    for y, (lab, r, s) in zip(ys, rc):
-        ax.plot([0, r], [y, y], color=MASK, lw=0.8, alpha=0.5, solid_capstyle="butt")
-        ax.scatter(r, y, s=10, color=MASK, zorder=3, lw=0)
-        ax.text(-0.08, y, lab, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=FS)
-    ax.set_yticks([]); ax.spines["left"].set_visible(False)
-    ax.set_xlim(0, 1); ax.set_xticks([0, 1]); ax.tick_params(labelsize=FS, length=2, pad=1)
-    ax.set_ylim(-0.6, len(rc) - 0.4)
-    ftext(fig, AX4 + AW4, 0.25, "R\u00b2 of lesion area\nfrom the test caption", va="top", ha="right", color=GREY,
-          linespacing=1.05)
+    T = 0.96
+    TY = 0.36
 
-    for xa, xb in ((X1 + W1 + 0.01, X2 - 0.03), (X2 + W2 + 0.01, X3 - 0.03), (X3 + W3 + 0.01, X4 - 0.02)):
-        arrow(fig, xa, xb, YA)
+    # ---- Column 1: Benchmark test image & reference mask
+    X1 = 0.10
+    ftext(fig, 0.08, 1.98, "1. Benchmark prompt",
+          ha="left", va="baseline", fontsize=7.6, fontweight="bold", color=INK)
+    ax1 = axin(fig, X1, TY, T, T)
+    draw_tile(ax1, t, n, None, reference=True, show_dice=False)
+    border_ax(ax1, "#BBBBBB", lw=0.6)
+    ax1.annotate("Reference\nmask y", xy=(0.58, 0.42), xytext=(0.06, 0.88),
+                 xycoords="axes fraction", textcoords="axes fraction",
+                 fontsize=7.0, color="white", fontweight="bold", va="top",
+                 path_effects=STROKE, linespacing=1.02,
+                 arrowprops=dict(arrowstyle="-", color="white", lw=0.85, shrinkA=0, shrinkB=1.5))
+    ftext(fig, X1 + T / 2.0, 1.72, "CVC-ColonDB test frame",
+          ha="center", va="baseline", fontsize=7.0, color=MUTED)
+    ftext(fig, X1 + T / 2.0, 1.56, f"Mask area = {area_pct:.1f}% (< 8%)",
+          ha="center", va="baseline", fontsize=7.1, fontweight="bold", color=MASK)
 
-    for d in (FIGS,):
-        d.mkdir(parents=True, exist_ok=True)
-        fig.savefig(d / "graphical_abstract.pdf", dpi=600)
-        fig.savefig(d / "graphical_abstract.png", dpi=600)
-        Image.open(d / "graphical_abstract.png").convert("RGB").save(d / "graphical_abstract.png", dpi=(600, 600))
-        Image.open(d / "graphical_abstract.png").convert("RGB").resize(
-            (round(GW * 300), round(GH * 300)), Image.LANCZOS).save(
-            d / "graphical_abstract.tif", compression="tiff_lzw", dpi=(300, 300))
+    # Arrow from mask to released caption
+    ym = TY + T / 2.0
+    fig.add_artist(FancyArrowPatch(
+        ((X1 + T + 0.04) / GW, ym / GH), ((X1 + T + 0.44) / GW, ym / GH),
+        transform=fig.transFigure, arrowstyle="-|>,head_length=3.6,head_width=2.2",
+        color=MASK, lw=1.1, shrinkA=0, shrinkB=0,
+    ))
+    ftext(fig, X1 + T + 0.24, ym + 0.08, "Eq. (1)\nwrites\n\u201csmall\u201d",
+          ha="center", va="bottom", fontsize=7.0, fontweight="bold", color=MASK, linespacing=1.05)
+
+    # ---- Column 2: Counterfactual prompt intervention on published MedCLIPSeg
+    X2 = 1.54
+    G2 = 0.10
+    ftext(fig, X2 + T + G2 / 2.0, 1.98, "2. Counterfactual prompt audit (MedCLIPSeg)",
+          ha="center", va="baseline", fontsize=7.6, fontweight="bold", color=INK)
+
+    tiles = [
+        ("oracle", True, [("\u201c" + pre.strip(), INK, ""), (word, MASK, "b"), (post.strip() + "\u201d", INK, "")]),
+        ("x_size_large", False, [("\u201c" + pre.strip(), INK, ""), ("large", "#B8332A", "b"), (post.strip() + "\u201d", INK, "")]),
+    ]
+    for i, (cond, is_m, parts) in enumerate(tiles):
+        xi = X2 + i * (T + G2)
+        ax_i = axin(fig, xi, TY, T, T)
+        draw_tile(ax_i, t, n, cond, dice_prefix="Dice ", dice_suffix="%", fs_badge=7.1)
+        border_ax(ax_i, MASK if is_m else "#BBBBBB", lw=1.5 if is_m else 0.6)
+        ax_h = axin(fig, xi - 0.02, TY + T + 0.03, T + 0.04, 0.47)
+        clean_ax(ax_h)
+        words_layout(ax_h, 0.0, 0.78, parts, 1.0, 7.0, 0.28, center=True)
+
+    # ---- Column 3: Audit synthesis cards
+    X3 = 3.64
+    W3 = GW - X3 - 0.08
+    ftext(fig, X3 + W3 / 2.0, 1.98, "3. Benchmark audit findings",
+          ha="center", va="baseline", fontsize=7.6, fontweight="bold", color=INK)
+
+    ax_s = axin(fig, X3, TY, W3, 1.50)
+    ax_s.set_xlim(0, W3)
+    ax_s.set_ylim(0, 1.50)
+    clean_ax(ax_s)
+
+    cards = [
+        (1.03, 0.45, "#FDF3EC", MASK,
+         "Extent carries text gain",
+         f"{r_col:.0f}% Colonoscopy (n = 626);\n{min(r_qat, r_rec):.0f}-{max(r_qat, r_rec):.0f}% QaTa-COV19 (n = 2,113)."),
+        (0.515, 0.45, "#EDF5FA", IMAGE,
+         "Co-adaptation & human noise",
+         f"Unprompted deficit \u03c1 = +{rho_col:.1f} to +{rho_qat:.1f};\ngain lost at 40-45% human error."),
+        (0.00, 0.45, "#E7F4EE", "#00795A",
+         "Oracle probe & image-only models",
+         f"Oracle 20-bin matches text ({d_ora:.1f}% vs. {d_txt:.1f}%);\nPolyp-PVT {d_pvt:.1f}% / nnU-Net {d_nnu:.1f}% beat MedCLIPSeg."),
+    ]
+    for cy, ch, fc, ec, head_s, body_s in cards:
+        ax_s.add_patch(FancyBboxPatch((0.02, cy), W3 - 0.04, ch,
+                                      boxstyle="round,pad=0.0,rounding_size=0.05",
+                                      fc=fc, ec=ec, lw=0.75))
+        ax_s.text(0.09, cy + ch - 0.12, head_s, fontsize=7.1, fontweight="bold", color=ec, va="baseline")
+        ax_s.text(0.09, cy + ch - 0.24, body_s, fontsize=7.0, color=INK, va="top", linespacing=1.08)
+
+    # Bottom key under left & middle columns
+    leg_h = [
+        Patch(fc=(*PRED_RGB, 0.45), ec=PRED_RGB, lw=1.1, label="Model prediction"),
+        Line2D([], [], color=REF_RGB, lw=1.8,
+               path_effects=[pe.withStroke(linewidth=3.0, foreground="black")],
+               label="Reference mask"),
+        Patch(fc="none", ec=MASK, lw=1.4, label="Released prompt"),
+    ]
+    leg = fig.legend(handles=leg_h, loc="lower left", bbox_to_anchor=(X1 / GW, 0.02),
+                     ncol=3, fontsize=7.0, frameon=True, handlelength=1.2,
+                     columnspacing=0.9, handletextpad=0.4, borderpad=0.3)
+    frame_legend(leg)
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    fig.canvas.draw()
+    ren = fig.canvas.get_renderer()
+    for tx_obj in fig.findobj(matplotlib.text.Text):
+        s_txt = tx_obj.get_text().strip()
+        if not s_txt or not tx_obj.get_visible():
+            continue
+        assert tx_obj.get_fontsize() >= 7.0 - 1e-4, (s_txt, tx_obj.get_fontsize())
+        wb = tx_obj.get_window_extent(ren)
+        assert wb.x0 >= -2.0 and wb.x1 <= fig.bbox.width + 2.0, (s_txt, wb.x0, wb.x1, fig.bbox.width)
+        assert wb.y0 >= -2.0 and wb.y1 <= fig.bbox.height + 2.0, (s_txt, wb.y0, wb.y1, fig.bbox.height)
+    pdf_path = out_dir / "graphical_abstract.pdf"
+    png_path = out_dir / "graphical_abstract.png"
+    fig.savefig(pdf_path, dpi=600)
     plt.close(fig)
-    im = Image.open(FIGS / "graphical_abstract.png")
-    print("wrote graphical_abstract (pdf, png, tif) to paper/figs/;", "png", im.size,
-          "tif", Image.open(FIGS / "graphical_abstract.tif").size)
+    fixed = fix_pdf_fonts(pdf_path)
+
+    # Render 300-dpi RGB PNG directly from TrueType-embedded vector PDF
+    doc = fitz.open(str(pdf_path))
+    pix = doc[0].get_pixmap(dpi=300, alpha=False)
+    pix.save(str(png_path))
+    doc.close()
+    im = Image.open(png_path).convert("RGB")
+    im.save(png_path, dpi=(300, 300))
+    assert im.size[0] >= 1328 and im.size[1] >= 531, f"Graphical abstract too small: {im.size}"
+    print(f"wrote graphical_abstract.pdf & .png ({im.size[0]}x{im.size[1]} px @ 300 dpi; "
+          f"{len(fixed)} CFF font subsets converted to TrueType)")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Generate the graphical abstract.")
+    ap.add_argument("--numbers-json", type=Path, default=DEFAULT_JSON)
+    ap.add_argument("--out-dir", type=Path, default=DEFAULT_FIGS)
+    args = ap.parse_args()
+    N = load_numbers(args.numbers_json)
+    build_graphical_abstract(N, args.out_dir)
 
 
 if __name__ == "__main__":

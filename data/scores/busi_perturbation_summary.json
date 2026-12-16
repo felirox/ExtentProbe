@@ -1,0 +1,149 @@
+{
+ "device": "cpu",
+ "num_samples": 1,
+ "cpu_workers": 4,
+ "busi": {
+  "parse_stats": {
+   "n_total": 78,
+   "n_lesion": 65,
+   "n_normal": 13,
+   "ml_size_changed_count": 43,
+   "ml_shape_changed_count": 53,
+   "ml_shape_redrawn_to_irregular_on_benign": 6,
+   "od_size_changed_count": 38,
+   "od_loc_changed_count": 17
+  },
+  "unique_image_caption_pairs_scored": 483,
+  "total_condition_rows": 702,
+  "conditions": {
+   "orig_rerun": {
+    "n": 78,
+    "dice_all": 85.63182073024129,
+    "dice_lesion": 82.75818487628959,
+    "n_empty": 13,
+    "fp_empty": 0,
+    "num_samples": 1,
+    "cpu_minus_gpu30mc_pts": -0.1054
+   },
+   "missing_location": {
+    "n": 78,
+    "dice_all": 78.18933655531161,
+    "dice_lesion": 73.82720386637392,
+    "n_empty": 13,
+    "fp_empty": 0,
+    "num_samples": 1,
+    "cpu_minus_gpu30mc_pts": -0.1117
+   },
+   "ml_restored_size": {
+    "n": 78,
+    "dice_all": 84.30476913654911,
+    "dice_lesion": 81.16572296385895,
+    "n_empty": 13,
+    "fp_empty": 0,
+    "num_samples": 1
+   },
+   "ml_restored_shape": {
+    "n": 78,
+    "dice_all": 77.80285663243409,
+    "dice_lesion": 73.36342795892091,
+    "n_empty": 13,
+    "fp_empty": 0,
+    "num_samples": 1
+   },
+   "ml_restored_size_shape": {
+    "n": 78,
+    "dice_all": 84.1785174350519,
+    "dice_lesion": 81.01422092206228,
+    "n_empty": 13,
+    "fp_empty": 0,
+    "num_samples": 1
+   },
+   "overdescriptive": {
+    "n": 78,
+    "dice_all": 70.84140316358133,
+    "dice_lesion": 74.24045302706682,
+    "n_empty": 13,
+    "fp_empty": 6,
+    "num_samples": 1,
+    "cpu_minus_gpu30mc_pts": 1.3064
+   },
+   "od_restored_size": {
+    "n": 78,
+    "dice_all": 77.10097513266125,
+    "dice_lesion": 81.75193938996273,
+    "n_empty": 13,
+    "fp_empty": 6,
+    "num_samples": 1
+   },
+   "od_stripped_irreg_suffix": {
+    "n": 78,
+    "dice_all": 72.08273186594305,
+    "dice_lesion": 75.73004746990091,
+    "n_empty": 13,
+    "fp_empty": 6,
+    "num_samples": 1
+   },
+   "od_restored_size_and_no_irreg": {
+    "n": 78,
+    "dice_all": 77.9059238313616,
+    "dice_lesion": 82.71787782840315,
+    "n_empty": 13,
+    "fp_empty": 6,
+    "num_samples": 1
+   }
+  }
+ },
+ "val_rule_selection": {
+  "BUSI": {
+   "split": "BUSI Val_Folder",
+   "n": 78,
+   "null_dsc_pct": 71.06353638513202,
+   "gt_area_cut_dsc_pct": 87.72525389295478,
+   "best_cut_dsc_pct": 88.67538671868192,
+   "selected_rule": "otsu",
+   "selected_rule_val_dsc_pct": 66.59799911473624,
+   "ranked_rules_pct": {
+    "otsu": 66.59799911473624,
+    "half": 65.57968553633732,
+    "agree": 65.53993528975394,
+    "grad": 65.09482247268592,
+    "gradwin": 64.9344152730349,
+    "gradcomp": 64.43265612977488,
+    "gdrop": 64.04888447352272,
+    "gradimg": 63.540380300206344,
+    "drop": 62.26458523776435,
+    "contrast": 60.49587498280944,
+    "compact": 58.774475760931956,
+    "plateau": 8.106735570607748
+   },
+   "num_samples_barepool": 1,
+   "seconds": 820.91
+  },
+  "Kvasir": {
+   "split": "Kvasir Val_Folder",
+   "n": 100,
+   "null_dsc_pct": 80.3771888979107,
+   "gt_area_cut_dsc_pct": 89.39265577678124,
+   "best_cut_dsc_pct": 90.42250515613192,
+   "selected_rule": "gradcomp",
+   "selected_rule_val_dsc_pct": 85.87425419116767,
+   "ranked_rules_pct": {
+    "gradcomp": 85.87425419116767,
+    "agree": 84.70890194396515,
+    "half": 84.66321889080095,
+    "grad": 84.08151234986533,
+    "gradwin": 83.29402228658473,
+    "gdrop": 81.4037128985305,
+    "otsu": 81.40044923288731,
+    "drop": 79.01112876304349,
+    "compact": 77.88406156775329,
+    "contrast": 76.20616918089891,
+    "gradimg": 69.18671477163815,
+    "plateau": 2.834421286487626
+   },
+   "num_samples_barepool": 1,
+   "seconds": 1188.14
+  }
+ },
+ "wall_seconds": 1201.0
+}

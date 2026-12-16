@@ -1,47 +1,17 @@
-# Submission synchronization check
+# Release synchronization check
 
-Verified 25 October 2026 against the current Medical Image Analysis submission.
-
-The repository's numerical source, figure generators, cached example maps and
-displayed images match that manuscript. All ten figures and the graphical abstract
-were rebuilt with the repository code. Each resulting PDF renders pixel-identically
-to its corresponding submission figure at 220 dpi. The README/gallery PNGs were
-then rendered from those rebuilt PDFs; their source and image hashes are recorded
-in [assets/manifest.json](assets/manifest.json).
+Verified 17 December 2026 against *Benchmark Prompt Leakage in Text-Guided Medical Image Segmentation: Counterfactual Audit and Evaluation Protocol* ([arXiv:2611.13970](https://arxiv.org/abs/2611.13970)). The shipped per-image score tables and precomputed prompt and group tables are synchronized with the revised manuscript, alongside the quantitative macro pipeline, figure generators and rendered gallery images. All nine manuscript figures and the graphical abstract are rendered at 220 dpi into `docs/assets/`, with source PDF and PNG SHA-256 digests recorded in [assets/manifest.json](assets/manifest.json).
 
 ## Reproduction checks
 
-- All 281 shipped per-image score tables were compared with the study's source
-  tables after joining by image and caption condition. Dice, surface Dice, mask
-  counts and the available boundary metrics agree exactly. Source tables can also
-  contain exploratory conditions outside the released paper; those are not required
-  to reproduce the manuscript.
-- `paper/numbers.tex` matches the submission byte for byte: 686 main-result macros
-  and 2161 sensitivity macros, with 350 asserted reference values.
-- `make reproduce` succeeded in an isolated copy. Recomputed audits, sensitivity
-  analyses and numbers regenerate exactly the same `paper/numbers.tex`.
-- The identity, SHA-256 digest and byte size of all 55 recorded checkpoints agree
-  with the manuscript's records. The multi-gigabyte weight files were not rehashed
-  or re-downloaded in this synchronization pass.
-- `make figures` now builds all ten manuscript figures, including the standalone
-  architecture diagram, and the graphical abstract. It uses cached probability
-  maps and original dataset files; it does not retrain models.
-- A built wheel includes `extentprobe.common`, which the inference modules import.
-
-## Changes in this update
-
-The example frames and captions follow the revised paper: the caption-edit example
-uses CVC-ClinicDB, and the colonoscopy examples use frames without burned-in scanner
-text. Displayed Dice scores use the native-resolution per-image score tables.
-The architecture diagram and caption-generation figure follow the current layout.
-The cached maps needed for the new examples are included.
-
-All ten figures and the graphical abstract are available in the gallery. Existing
-README image URLs are preserved. The README's example description, registration
-timing explanation and manuscript status are corrected. `make docs-assets` refreshes
-the gallery after a figure rebuild; the Tectonic executable is configurable.
-
-This check covers the paper-related release files. It does not constitute a new
-training run, a fresh external bibliography audit or confirmation that the paper
-has been submitted. No dataset images, model checkpoints, internal correspondence
-or journal submission forms are added to the code repository.
+- `make check` (`python paper/scripts/paper_numbers.py`) succeeded in an isolated clean checkout outside the development workspace with no access to raw dataset images or external directories. All `2,620` quantitative LaTeX macros in `paper/numbers.tex` match the manuscript's macro table byte for byte.
+- When `MEDCLIPSEG_DATA` is absent, `paper/scripts/paper_numbers.py` reads the shipped prompt and mask-area table (`data/scores/prompt_split_table.parquet`) and cross-validation group assignments (`data/scores/split_cv_groups.parquet`); when `MEDCLIPSEG_DATA` is present, it recomputes them directly from the dataset folders.
+- Shipped per-image evaluation tables in `data/scores/` cover all analyses in the revised manuscript:
+  - primary deduplicated splits (`626` pooled colonoscopy frames across `273` `clu06` sequence clusters, `58` BUSI frames separated into `50` lesion and `8` normal images, and `2,113` QaTa-COV19 radiographs across `474` patient subjects) alongside unfiltered raw sensitivity splits;
+  - grouped `GroupKFold(5)` `R^2_cap` and permutation-standardized `I_ext` across the benchmark splits and counterfactual retraining arms, as well as on `1,000` pixel-matched Kvasir-VQA clinician descriptions (`data/scores/kvasir_vqa/`);
+  - three-reference prompt decompositions (unprompted, extent-emptied grammatical frame, and distinct-text mismatched, including zero-collision native-register `shuffled_lvit` for RecLMIS in `data/scores/reclmis_micro1_scores.parquet`) and unconfounded BUSI lesion size vs diagnosis channels (`scores_BUSI__BUSI__p1fix_busi.parquet`);
+  - SAM ViT-B and MedSAM ViT-B spatial-prompt baselines (`P0`, `P2`, `P3`, `P4`) on Kvasir-SEG and BUSI (`data/scores/spatial_prompts/`);
+  - four-dataset + unseen-colonoscopy rescoring of released perturbation spreadsheets (`data/scores/perturbation_audit/`) and single-attribute word restoration on BUSI (`data/scores/medclipseg_busi_restoration.parquet`);
+  - validation-selected label-free threshold rules (`kvasir_val_area_rules_barepool.parquet`, `busi_val_area_rules_barepool.parquet`) and five-seed image-only baselines (`Polyp-PVT`, `nnU-Net 2D`, `PraNet` at 224 and 352, and `UNet-ResNet50`).
+- `paper/scripts/figures.py` and `paper/scripts/graphical_abstract.py` read `paper/data/numbers.json` and the cached probability maps in `data/maps/` (including the non-duplicate `BUSI/199_malignant` example maps). Existing `README.md` image paths (`docs/assets/captions_protocol.png`, `docs/assets/extentseg.png`) remain unchanged, and obsolete v1 figure assets (`area_axis.png`, `extent_steering.png`) have been removed.
+- `bash scripts/audit_public_repo.sh` passed with zero private paths, internal notes, credentials, model weights, dataset images, or files above 5 MB.

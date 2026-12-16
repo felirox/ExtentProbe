@@ -37,7 +37,7 @@ ln -sfn "$src/label" "$dst/labelcol"
 
 mkdir -p "Covid19/RecLMIS/$SESSION/models"
 ln -sfn "$CK/reclmis/covid19.pth" "Covid19/RecLMIS/$SESSION/models/best_model-RecLMIS.pth.tar"
-# RecLMIS loads OpenAI's CLIP ViT-B/32 from nets/
+# RecLMIS loads CLIP ViT-B/32 from nets/
 [ -f nets/ViT-B-32.pt ] || curl -fL -o nets/ViT-B-32.pt \
   https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt
 echo "RecLMIS ready at $DEST (test session '$SESSION')"

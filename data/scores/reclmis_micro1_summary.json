@@ -1,0 +1,13 @@
+{
+ "device": "cpu",
+ "missing_keys": [],
+ "unexpected_keys": [],
+ "shuffled_lvit_seed": 0,
+ "shuffled_lvit_same_text_collisions": 0,
+ "spot_check_32_x_lvit_original_mean_abs_diff_pct": 0.0,
+ "shuffled_lvit_n": 2113,
+ "shuffled_lvit_mean_dice_pct": 68.5831251635277,
+ "shuffled_lvit_mean_dsc_exact_pct": 68.58312518881229,
+ "shuffled_lvit_mean_iou_pct": 56.91743864472247,
+ "wall_seconds": 1850.41
+}
